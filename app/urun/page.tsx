@@ -2,6 +2,7 @@ import { SiteShell } from "@/components/website/shared";
 import { ProductPage } from "@/components/website/product";
 import { BUSINESS_ID, WEBSITE_ID, discoveryMetadata } from "@/lib/discovery";
 import { siteConfig } from "@/lib/site";
+import { getCourierState } from "@/lib/commerce-state";
 
 const description = "Yıkat’ın resmi iPhone uygulamasını indir. Android yayın durumu, uygulama desteği ve Bakırköy ayakkabı temizleme dükkânı bilgileri.";
 export const metadata = discoveryMetadata("Yıkat Uygulaması: iPhone ve Android", description, "/urun");
@@ -21,11 +22,15 @@ const pageJsonLd = {
   // An official link identifies the app without claiming a software rich result
   // (which would require a visible, rights-cleared app review or rating).
 };
-export default function Product() {
+// Static page regenerated every five minutes: courier sentences follow the live switch.
+export const revalidate = 300;
+
+export default async function Product() {
+  const courier = await getCourierState();
   return (
     <SiteShell>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(pageJsonLd).replace(/</g, "\\u003c") }} />
-      <ProductPage />
+      <ProductPage courier={courier} />
     </SiteShell>
   );
 }

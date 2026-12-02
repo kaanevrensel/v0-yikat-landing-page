@@ -15,13 +15,16 @@ import { ServiceArt } from "./service-art";
 import { useSceneSequence } from "./motion";
 import { CareGlyph, TimeDial, type CareGlyphKind } from "./brand-art";
 import { siteConfig } from "@/lib/site";
+import { byCourier, courierCopy, type CourierState } from "@/lib/courier-copy";
 
-export function ProductPage() {
+// courier: the live courier switch read on the server (null = unknown).
+export function ProductPage({ courier = null }: { courier?: CourierState }) {
+  const pick = (copy: { on: string; off: string; unknown: string }) => byCourier(courier, copy.on, copy.off, copy.unknown);
   return (
     <main id="main" className="marketing-main centered-site">
-      <AppStage />
-      <OrderDemo />
-      <TrackingDemo />
+      <AppStage courier={courier} />
+      <OrderDemo note={pick(courierCopy.orderDemoNote)} />
+      <TrackingDemo note={pick(courierCopy.trackingNote)} />
       <section className="product-service-section wide section-space">
         <h2 className="sr-only">Hizmetleri keşfet</h2>
         <div className="product-service-strip">
@@ -49,15 +52,15 @@ export function ProductPage() {
           {[
             [
               "Adresime hizmet geliyor mu?",
-              "Kapıdan alım ve teslim henüz başlamadı. Şu an ayakkabı temizliği için Bakırköy dükkânına gelebilirsin. Kuru temizleme, ütü, çamaşır ve yorgan hizmetleri hazırlanıyor.",
+              pick(courierCopy.productAddressFaq),
             ],
             [
               "Üye olmadan inceleyebilir miyim?",
-              "Evet. Hizmetlere ve fiyatlara üye olmadan göz atabilirsin. Uygulamadan yeni sipariş alımı şu an duraklatılmış durumda; mevcut siparişlerini giriş yaparak takip edebilirsin.",
+              pick(courierCopy.productBrowseFaq),
             ],
             [
               "Alım ve teslim zamanı nasıl belirleniyor?",
-              "Kapıdan alım açıldığında uygun gün ve saatler uygulamada gösterilecek. Sayfadaki akış, uygulamanın işleyişini anlatan bir örnektir.",
+              pick(courierCopy.productTimingFaq),
             ],
             [
               "Nasıl ödeme yapabilirim?",
@@ -85,7 +88,7 @@ export function ProductPage() {
   );
 }
 
-function OrderDemo() {
+function OrderDemo({ note }: { note: string }) {
   const [step, setStep] = useState(0);
   const [service, setService] = useState(0);
   const [address, setAddress] = useState(0);
@@ -95,7 +98,7 @@ function OrderDemo() {
   return (
     <section id="urun-deneyimi" className="order-demo-section section-space">
       <div className="wide">
-        <h2 className="experience-heading">Nasıl Çalışır?</h2><p className="product-demo-note">Örnek sipariş akışı. Kapıdan alım başladığında kullanılabilecek.</p>
+        <h2 className="experience-heading">Nasıl Çalışır?</h2><p className="product-demo-note">{note}</p>
         <div className="order-demo">
           <div
             className="demo-step-tabs"
@@ -219,13 +222,13 @@ const statuses = [
     art: "ready" as CareGlyphKind,
   },
 ];
-function TrackingDemo() {
+function TrackingDemo({ note }: { note: string }) {
   const { ref, playing, active, select } = useSceneSequence(4, 1500);
   const [instant, setInstant] = useState(false);
   return (
     <section className="tracking-section care-tracking section-space" aria-labelledby="care-steps-title">
       <div className="wide motion-scene" data-playing={playing} data-instant={instant}>
-        <h2 id="care-steps-title" className="experience-heading">4 Adımda Yıkat</h2><p className="product-demo-note">Kapıdan alım ve teslim için hazırladığımız akış.</p>
+        <h2 id="care-steps-title" className="experience-heading">4 Adımda Yıkat</h2><p className="product-demo-note">{note}</p>
         <div className="care-stage" ref={ref} aria-label={statuses[active].label}>
           <span className="care-stage-halo" aria-hidden="true" />
           {statuses.map(({ label, art }, i) => <div key={art} className="care-stage-layer" data-active={active === i} aria-hidden={active !== i}>

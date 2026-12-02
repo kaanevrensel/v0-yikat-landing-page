@@ -14,6 +14,7 @@ import { AppInvitation } from "./app-invitation";
 import { PartnerInvitation } from "./partner-invitation";
 import { WashingProcess } from "./washing-process";
 import { GoogleReviews } from "./google-reviews";
+import { byCourier, courierCopy, type CourierState } from "@/lib/courier-copy";
 
 const choices = [
   { name: "Kuru temizleme", image: "dry-cleaning", key: "dry-cleaning", tilt: -9, rise: 35 },
@@ -25,7 +26,8 @@ const choices = [
 type Choice = (typeof choices)[number];
 
 // caseLink: the server-rendered way into the before/after gallery (nothing while no pair is published).
-export function HomePage({ googleReviewsEnabled = false, caseLink }: { googleReviewsEnabled?: boolean; caseLink?: ReactNode }) {
+// courier: the live courier switch read on the server (null = unknown).
+export function HomePage({ googleReviewsEnabled = false, caseLink, courier = null }: { googleReviewsEnabled?: boolean; caseLink?: ReactNode; courier?: CourierState }) {
   const [selected, setSelected] = useState<Choice>(choices[2]);
   const [instant, setInstant] = useState(false);
   const [night, setNight] = useState(false);
@@ -151,7 +153,7 @@ export function HomePage({ googleReviewsEnabled = false, caseLink }: { googleRev
             <ServiceArt kind={selected.key} className="service-sheet-image" />
             <h2 id="service-action-title">{selected.name}</h2>
           </div>
-          <p className="service-availability-note">{selected.key === "ayakkabi" ? "Ayakkabını Bakırköy dükkânına getirebilirsin. Kapıdan alım henüz başlamadı." : "Bu hizmet için hazırlıklarımız sürüyor. Şu an Bakırköy dükkânında ayakkabı temizliği yapıyoruz."}</p>
+          <p className="service-availability-note">{selected.key === "ayakkabi" ? byCourier(courier, courierCopy.homeShoeNote.on, courierCopy.homeShoeNote.off, courierCopy.homeShoeNote.unknown) : "Bu hizmet için hazırlıklarımız sürüyor. Şu an Bakırköy dükkânında ayakkabı temizliği yapıyoruz."}</p>
           <div className="ticket-perforation" aria-hidden="true" />
           <div className="service-ticket-actions">
             {selected.key === "ayakkabi" && <a className="ticket-action" href={directions} target="_blank" rel="noopener noreferrer"><CareGlyph kind="place" /><span>Dükkâna getir</span><ChevronRight aria-hidden="true" size={20} /></a>}

@@ -2,6 +2,7 @@ import { test, expect } from "@playwright/test"
 import AxeBuilder from "@axe-core/playwright"
 import { androidTest } from "../lib/android-test"
 import { siteConfig } from "../lib/site"
+import { courierCopy } from "../lib/courier-copy"
 
 // /android is the closed-test join page behind the counter card. It must work
 // without JavaScript, point at the exact constants, stay out of search and never
@@ -42,8 +43,10 @@ test("android test page renders without JavaScript with the exact join links", a
   // Three numbered steps, honest scope, staying until the app is public, the
   // right to leave at any time, and privacy.
   await expect(main.locator("ol.discovery-steps > li")).toHaveCount(3)
-  await expect(main).toContainText("Kapıdan alım ve teslim henüz başlamadı")
-  await expect(main).toContainText("uygulamadan sipariş veremezsin")
+  // The courier sentence follows the live switch. The test server has no Supabase
+  // configuration, so it shows the wording that claims neither state.
+  await expect(main.locator("#neler-var + p")).toHaveText(courierCopy.androidApp.unknown.join(courierCopy.androidAppLink))
+  await expect(main.locator("#neler-var + p").getByRole("link", { name: courierCopy.androidAppLink })).toHaveAttribute("href", "/bakirkoy-ayakkabi-temizleme")
   await expect(main).toContainText("en az 14 gün")
   await expect(main).toContainText("herkese açılana kadar testte kalman")
   await expect(main).toContainText("İstediğin zaman")

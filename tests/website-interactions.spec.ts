@@ -1,4 +1,5 @@
 import { test, expect } from "@playwright/test"
+import { courierCopy } from "../lib/courier-copy"
 
 test("home water keeps moving without a pointer and stops for reduced motion", async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 })
@@ -48,7 +49,7 @@ test("reduced motion preserves hydration and keyboard service exploration", asyn
     const sheet = page.getByRole("dialog", { name, exact: true })
     await expect(sheet).toBeVisible()
     await expect(sheet).toHaveAttribute("data-instant", "true")
-    await expect(sheet.locator(".service-availability-note")).toContainText(name === "Ayakkabı" ? "Kapıdan alım henüz başlamadı" : "hazırlıklarımız sürüyor")
+    await expect(sheet.locator(".service-availability-note")).toContainText(name === "Ayakkabı" ? courierCopy.homeShoeNote.unknown : "hazırlıklarımız sürüyor")
     const url = new URL((await sheet.getByRole("link", { name: "WhatsApp’tan sor" }).getAttribute("href"))!)
     expect(url.pathname).toBe("/908503033193")
     expect(url.searchParams.get("text")).toBe(`Merhaba, ${name.toLocaleLowerCase("tr-TR")} için bilgi almak istiyorum.`)
