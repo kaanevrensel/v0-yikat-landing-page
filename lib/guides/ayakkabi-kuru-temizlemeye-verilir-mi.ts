@@ -9,7 +9,7 @@ export const ayakkabiKuruTemizlemeyeVerilirMi: CareGuide = {
   category: "Ayakkabı",
   topic: "Yıkama ve kurutma",
   published: "2026-10-16",
-  updated: "2026-11-02",
+  updated: "2026-12-02",
   answer: "Ayakkabı kuru temizlemeye verilebilir, ama her kuru temizlemeci ayakkabı kabul etmez. Nike’a göre ayakkabıyla çalışan yerler evdeki temizliğe benzer bir yol izler; ellerinde leke çıkarıcılar ve başka özel ürünler de bulunur. Tabelada “kuru temizleme” yazması, ayakkabına ne yapılacağını söylemez. Bırakmadan önce malzemeyi, yöntemi ve hangi bölümlerin temizleneceğini sor.",
   sections: [
     {
@@ -129,7 +129,7 @@ export const ayakkabiKuruTemizlemeyeVerilirMi: CareGuide = {
       id: "bakirkoy",
       title: "Bakırköy’de hangi hizmeti alabilirsin?",
       paragraphs: [
-        "Şu an Bakırköy dükkânında ayakkabı temizliği ve bakımı yapıyoruz; giysi kuru temizleme hizmetimiz henüz başlamadı. Ayakkabını dükkâna bırakıp buradan teslim alabilirsin. Kapıdan alım henüz başlamadı.",
+        "Şu an Bakırköy dükkânında ayakkabı temizliği ve bakımı yapıyoruz; giysi kuru temizleme hizmetimiz henüz başlamadı. Ayakkabını dükkâna bırakıp buradan teslim alabilirsin. Uygulamadan sipariş verirsen kuryenin adresine gelip gelemeyeceğini uygulama gösterir.",
         "Evde fırçalayıp sildiğin hâlde kir yerinden oynamıyorsa ya da malzemeden emin değilsen ayakkabıyı bir de görerek değerlendirmek gerekir. Fotoğrafla ön değerlendirme yapabiliriz; uygun yöntemi, ücreti ve teslim zamanını ayakkabıyı dükkânda gördükten sonra netleştiriyoruz.",
         "Yöntemi malzemeye göre seçiyoruz ve temizlikten sonra ayakkabıyı kontrollü biçimde kurutuyoruz. Boyama, onarım veya taban işi yapmıyoruz; yalnızca temizlik ve bakım yapıyoruz.",
       ],

@@ -4,6 +4,8 @@ import Image from "next/image"
 import { ArrowUpRight, Mail } from "lucide-react"
 import { DiscoveryShell } from "@/components/discovery/shared"
 import { androidTest } from "@/lib/android-test"
+import { getCourierState } from "@/lib/commerce-state"
+import { byCourier, courierCopy } from "@/lib/courier-copy"
 import "@/app/local-growth.css"
 
 // Utility page for the Google Play closed test. Like /yorum it is noindex and
@@ -15,12 +17,17 @@ export const metadata: Metadata = {
   robots: { index: false, follow: true },
 }
 
+// Static page regenerated every five minutes: the courier sentence follows the live switch.
+export const revalidate = 300
+
 // Every external link opens a new tab; one shared visually hidden note tells
 // screen-reader users so without changing the links' accessible names.
 const newTabNote = "android-yeni-sekme"
 const external = { target: "_blank", rel: "noopener noreferrer", "aria-describedby": newTabNote } as const
 
-export default function AndroidTestPage() {
+export default async function AndroidTestPage() {
+  const courier = await getCourierState()
+  const [beforeShopLink, afterShopLink] = byCourier(courier, courierCopy.androidApp.on, courierCopy.androidApp.off, courierCopy.androidApp.unknown)
   return <DiscoveryShell crumbs={[{ name: "Android testi", path: "/android" }]}>
     <header className="discovery-heading android-test-heading">
       <h1>Android’in varsa bir ricamız var.</h1>
@@ -52,7 +59,7 @@ export default function AndroidTestPage() {
 
     <section className="discovery-narrow android-test-section" aria-labelledby="neler-var">
       <h2 id="neler-var">Uygulamada şimdilik neler var?</h2>
-      <p>Hizmetlere ve fiyatlara bakabilir, giriş yapıp uygulamayı gezebilirsin. Kapıdan alım ve teslim henüz başlamadı, bu yüzden uygulamadan sipariş veremezsin. Şu an ayakkabı temizliği için <Link href="/bakirkoy-ayakkabi-temizleme">Bakırköy dükkânına</Link> gelebilirsin.</p>
+      <p>{beforeShopLink}<Link href="/bakirkoy-ayakkabi-temizleme">{courierCopy.androidAppLink}</Link>{afterShopLink}</p>
     </section>
 
     <section className="discovery-narrow android-test-section" aria-labelledby="on-dort-gun">

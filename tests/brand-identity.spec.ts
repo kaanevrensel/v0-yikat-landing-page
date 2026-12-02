@@ -1,5 +1,6 @@
 import { test, expect } from "@playwright/test"
 import AxeBuilder from "@axe-core/playwright"
+import { courierCopy } from "../lib/courier-copy"
 
 const origin = "https://www.yikat.tech"
 const store = "https://apps.apple.com/tr/app/id6806875753"
@@ -38,7 +39,8 @@ test("official app links and honest availability work on a small screen without 
   const context = await browser.newContext({ javaScriptEnabled: false, viewport: { width: 320, height: 900 } })
   const page = await context.newPage()
   await page.goto("/urun")
-  await expect(page.locator("main")).toContainText("Uygulamadan yeni sipariş alımı ve kapıdan alım henüz açık değil")
+  // Courier copy follows the live switch; without Supabase configuration the test server shows the unknown wording.
+  await expect(page.locator(".product-availability")).toHaveText(courierCopy.productAvailability.unknown)
   await page.locator("summary").filter({ hasText: "Yıkat uygulamasını nereden indirebilirim?" }).click()
   await expect(page.locator("main").getByRole("link", { name: "Yıkat’ı App Store’dan indir" })).toHaveAttribute("href", store)
   await expect(page.locator(".faq-list")).toContainText("AHMET KAAN EVRENSEL")

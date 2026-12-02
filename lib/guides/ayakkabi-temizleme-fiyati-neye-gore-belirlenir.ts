@@ -10,7 +10,7 @@ export const ayakkabiTemizlemeFiyatiNeyeGoreBelirlenir: CareGuide = {
   category: "Ayakkabı",
   topic: "Bakım, saklama ve fiyat",
   published: "2026-10-15",
-  updated: "2026-11-02",
+  updated: "2026-12-02",
   answer: "Ayakkabı temizleme fiyatlarını en çok dört şey belirler: ayakkabının malzemesi ve kategorisi (bez, deri, süet, bot), kirin ve lekenin türü, işin kapsamı ve kaç çift getirdiğin. Hizmet sayfamızdaki menüde her kategori için bir çiftin baz ücreti yazıyor. Son ücreti ve teslim zamanını, ayakkabını Bakırköy’deki dükkânda gördükten sonra netleştiriyoruz; istersen önce fotoğrafla ön değerlendirme de yapabiliriz.",
   sections: [
     {
@@ -67,7 +67,7 @@ export const ayakkabiTemizlemeFiyatiNeyeGoreBelirlenir: CareGuide = {
           ["Lostra, boyalı cila ve parlatma", "Yok."],
           ["Boyama veya renk yenileme", "Yok."],
           ["Onarım, taban yenileme", "Yok."],
-          ["Kapıdan alım ve teslim", "Yok."],
+          ["Kapıdan alım ve teslim", "Uygulamadan sipariş verirken adresine göre görürsün."],
         ],
       },
       links: [
@@ -104,7 +104,7 @@ export const ayakkabiTemizlemeFiyatiNeyeGoreBelirlenir: CareGuide = {
       id: "sorular",
       title: "Ayakkabıyı bırakmadan önce ne sormalısın?",
       paragraphs: [
-        "Ücretin neyi kapsadığını, çıkmayabilecek izleri ve teslim zamanını kabulde netleştir. Belirli bir güne yetişmesi gerekiyorsa bunu baştan söyle; aynı gün hazır olacağını varsayma. Kapıdan alım ve teslim yok; ayakkabını dükkâna bırakıp yine dükkândan alıyorsun.",
+        "Ücretin neyi kapsadığını, çıkmayabilecek izleri ve teslim zamanını kabulde netleştir. Belirli bir güne yetişmesi gerekiyorsa bunu baştan söyle; aynı gün hazır olacağını varsayma. Dükkâna bıraktığın ayakkabıyı yine dükkândan alıyorsun; kuryeyle kapıdan alım ve teslimin adresine olup olmadığını uygulamada görebilirsin.",
       ],
       steps: [
         "Ücretin bir çift için olup olmadığını ve ayakkabının hangi kategoriye girdiğini sor.",

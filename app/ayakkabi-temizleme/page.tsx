@@ -8,6 +8,8 @@ import { PhotoEnquiryLink, ShopActions } from "@/components/discovery/actions"
 import { CareAssessment } from "@/components/discovery/care-assessment"
 import { ServiceExpectations } from "@/components/discovery/service-expectations"
 import { CustomerCases } from "@/components/discovery/customer-cases"
+import { getCourierState } from "@/lib/commerce-state"
+import { byCourier, courierCopy } from "@/lib/courier-copy"
 import "@/app/local-growth.css"
 
 export const metadata = discoveryMetadata("Ayakkabı Temizleme ve Yıkama Hizmetleri", "Sneaker, deri, süet ve nubuk için ayakkabı temizleme seçenekleri. Malzemeye göre yöntem, işlem kapsamı, ücret ve Bakırköy dükkân bilgileri.", "/ayakkabi-temizleme")
@@ -21,7 +23,11 @@ const readFirst = [
   { slug: "ayakkabi-kokusu-nasil-giderilir", title: "Ayakkabı kokusunda nem ve kurutma" },
 ]
 
-export default function Page() {
+// Static page regenerated every five minutes: the courier FAQ answer follows the live switch.
+export const revalidate = 300
+
+export default async function Page() {
+  const courier = await getCourierState()
   return <DiscoveryShell crumbs={[{ name: "Ayakkabı temizleme", path: "/ayakkabi-temizleme" }]}>
     <JsonLd data={{ "@context": "https://schema.org", "@type": "Service", "@id": `${siteConfig.url}/ayakkabi-temizleme#service`, name: "Ayakkabı temizleme ve bakım", serviceType: "Ayakkabı temizleme", url: `${siteConfig.url}/ayakkabi-temizleme`, provider: { "@id": BUSINESS_ID }, availableChannel: { "@type": "ServiceChannel", serviceLocation: { "@id": BUSINESS_ID } } }}/>
     <header className="discovery-heading"><h1>Malzemeye göre<br/>ayakkabı temizleme.</h1><p className="discovery-answer">Ayakkabı yıkamada yöntem, yalnız lekeye değil malzemeye ve ayakkabının mevcut durumuna göre seçilir. Sneaker, deri, süet ve nubuk için seçenekleri incele; Bakırköy dükkânına gelmeden önce aklındakini sor.</p><ShopActions/></header>
@@ -65,7 +71,7 @@ export default function Page() {
       { q: "Ayakkabı temizleme ile yıkama aynı şey mi?", a: "Günlük kullanımda benzer hizmeti anlatabilir; fakat uygulanacak işlem malzemeye göre değişir. Süet, deri ve kumaşa aynı yıkama yöntemi uygulanmaz." },
       { q: "Aynı gün teslim alabilir miyim?", a: "Uygunluğu ayakkabının durumuna, işlem ve kuruma ihtiyacına göre netleştirelim. Belirli bir saate ihtiyacın varsa önceden paylaş." },
       { q: "Her leke ve sararma çıkar mı?", a: "Hayır; her iz kir değildir. Boya kaybı, aşınma, çatlak ve malzemenin renk değişimi temizlikten farklı değerlendirilir." },
-      { q: "İstanbul’un her yerinden teslim alıyor musunuz?", a: "Kapıdan alım henüz başlamadı. Şu an ayakkabını Bakırköy Sakızağacı’ndaki dükkâna bırakıp buradan teslim alabilirsin. Kargo göndermeden önce kabul koşullarını doğrudan dükkânla netleştir." },
+      { q: "İstanbul’un her yerinden teslim alıyor musunuz?", a: byCourier(courier, courierCopy.shoeHubFaq.on, courierCopy.shoeHubFaq.off, courierCopy.shoeHubFaq.unknown) },
     ]}/></div>
     <RelatedLinks title="Yıkamadan önce oku" links={readFirst.map(link => ({ href: `/rehber/${link.slug}`, title: link.title }))}/>
     <ShopInvitation/>

@@ -7,6 +7,7 @@ import { CareObject } from "./care-objects";
 import { TimeDial } from "./brand-art";
 import { MotionScene } from "./motion";
 import { DownloadButton } from "./shared";
+import { byCourier, courierCopy, type CourierState } from "@/lib/courier-copy";
 
 const views = [
   { mode: "photos", label: "Fotoğraflar", object: "camera" },
@@ -14,12 +15,12 @@ const views = [
   { mode: "track", label: "Sipariş takibi", object: "parcel" },
 ] as const;
 
-export function AppStage() {
+export function AppStage({ courier = null }: { courier?: CourierState }) {
   const [mode, setMode] = useState<PhoneMode>("home");
   const [instant, setInstant] = useState(false);
   return <section className="app-object-section app-object-product" aria-labelledby="product-title">
     <h1 id="product-title" className="sr-only">Yıkat uygulaması</h1>
-    <p className="product-availability">Yıkat iPhone’da yayında. Uygulamadan yeni sipariş alımı ve kapıdan alım henüz açık değil; ayakkabını Bakırköy dükkânına getirebilirsin.</p>
+    <p className="product-availability">{byCourier(courier, courierCopy.productAvailability.on, courierCopy.productAvailability.off, courierCopy.productAvailability.unknown)}</p>
     <MotionScene className="app-object-scene">
       <div className="app-orbit" aria-hidden="true"><span/><span/><span/></div>
       <div className="app-preview-holder" data-instant={instant}>
