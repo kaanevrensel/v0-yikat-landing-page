@@ -38,7 +38,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${siteConfig.url}/mesafeli-satis-sozlesmesi`, lastModified: new Date("2026-10-15") },
     { url: `${siteConfig.url}/gizlilik-politikasi`, lastModified: new Date("2026-10-15") },
     { url: `${siteConfig.url}/hesap-silme`, lastModified: new Date("2026-10-15") },
-    { url: `${siteConfig.url}/teslimat-ve-iade`, lastModified: new Date("2026-10-15") },
+    // 2026-12-02: İptal ve İade Koşulları synced with docs.ts (courier cancellation window).
+    { url: `${siteConfig.url}/teslimat-ve-iade`, lastModified: new Date("2026-12-02") },
     { url: `${siteConfig.url}/iletisim`, lastModified: new Date("2026-10-16") },
   ]
 }

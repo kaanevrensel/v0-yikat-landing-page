@@ -57,6 +57,7 @@ test("service selection guide is discoverable from the guide hub, price guide an
     ["/deri-ayakkabi-bakimi", withCases("2026-10-21")],
     ["", "2026-12-02"],
     ["/urun", "2026-12-02"],
+    ["/teslimat-ve-iade", "2026-12-02"],
     ["/rehber", guideRelease.hubUpdated],
     ["/rehber/ayakkabi-temizleme-fiyati-neye-gore-belirlenir", guideLastmod("ayakkabi-temizleme-fiyati-neye-gore-belirlenir", "2026-10-21")],
   ]) {
