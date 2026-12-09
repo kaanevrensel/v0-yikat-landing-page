@@ -84,6 +84,8 @@ test("yasal metinlerdeki atıflar sitedeki sayfalara ve bölümlere bağlanır",
   await expect(page.locator("main a[href='/gizlilik-ve-kvkk#bolum-c']").first()).toContainText("Bölüm C")
   await page.goto("/on-bilgilendirme-ve-mesafeli-hizmet-sozlesmesi")
   await expect(page.locator("main a[href='#bolum-d']").first()).toContainText("Bölüm D")
+  // "(Kullanım Koşulları, Bölüm B, 7. madde)" names Metin 1's Bölüm B, not this page's.
+  await expect(page.locator("main a[href='/kullanim-kosullari#bolum-b']").first()).toContainText("Bölüm B")
   await page.goto("/gizlilik-ve-kvkk")
   const main = page.locator("main")
   await expect(main.locator("a[href='#bolum-b']").first()).toContainText("Bölüm B")

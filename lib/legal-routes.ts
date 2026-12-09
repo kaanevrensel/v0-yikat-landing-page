@@ -54,8 +54,11 @@ const SECTION = "Bölüm [A-F]\\b"
 const referencePattern = new RegExp(`(${[...references.map((reference) => escape(reference.name)), SECTION].join("|")})`, "g")
 const sectionPattern = new RegExp(`^${SECTION}$`)
 
-/** "'nin ", "’ndaki ", "'nın " …: what may stand between a text's name and the Bölüm it names. */
-const POSSESSIVE = /^['’][a-zçğıöşü]{1,6} $/
+/**
+ * What may stand between a text's name and the Bölüm it names: a possessive ("'nin ", "’ndaki ",
+ * "'nın " …) or a comma ("Kullanım Koşulları, Bölüm B, 7. madde" in Metin 2 Bölüm C madde 11).
+ */
+const POSSESSIVE = /^(['’][a-zçğıöşü]{1,6} |, )$/
 
 export type LegalTextPart = { text: string; href?: string }
 
