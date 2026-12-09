@@ -586,7 +586,7 @@
   "kvkk": {
    "navTitle": "KVKK Aydınlatma",
    "heading": "KVKK Aydınlatma Metni",
-   "subtitle": "6698 sayılı Kişisel Verilerin Korunması Kanunu (\"KVKK\") kapsamında",
+   "subtitle": "6698 sayılı Kişisel Verilerin Korunması Kanunu (\"KVKK\") kapsamında · Güncelleme: 9 Aralık 2026",
    "blocks": [
     {
      "type": "section",
@@ -692,7 +692,7 @@
       "Hukuki yükümlülük (md. 5/2-ç): vergi/fatura ve mevzuattan doğan saklama.",
       "Meşru menfaat (md. 5/2-f): hizmet güvenliği, dolandırıcılığın önlenmesi, hizmetin iyileştirilmesi — uygulama içi kullanım analitiği ve hata/çökme kayıtları dâhil (ölçülü olarak).",
       "Bir hakkın tesisi/korunması (md. 5/2-e): uyuşmazlık ve taleplere karşı savunma.",
-      "Açık rıza (md. 5/1): yalnızca rızaya bağlı işlemler için. Mobil uygulamada ticari elektronik ileti/pazarlama bildirimi göndermiyoruz ve kart saklama özelliği kullanıma açılmamıştır. Bu işlemeler başladığında rızanız uygulama içinde ayrıca ve açıkça istenir, kayda alınır ve dilediğiniz zaman geri alabilirsiniz. Ayrıntı: Açık Rıza Metni. Mağaza kampanyalarına ilişkin reklam ölçümü §10'da ayrıca açıklanır."
+      "Açık rıza (md. 5/1): yalnızca rızaya bağlı işlemler için. Mobil uygulamada ticari elektronik ileti/pazarlama bildirimi göndermiyoruz; bu işleme başladığında rızanız uygulama içinde ayrıca ve açıkça istenir, kayda alınır ve dilediğiniz zaman geri alabilirsiniz. Kart saklama kullanıma açıktır: kartınızı kaydetmeyi ödeme sırasında iyzico'nun ödeme sayfasında siz seçersiniz; bu seçenek hiçbir zaman önceden işaretli gelmez. Ayrıntı: Açık Rıza Metni ve Kart Saklama Metni. Mağaza kampanyalarına ilişkin reklam ölçümü §10'da ayrıca açıklanır."
      ]
     },
     {
@@ -716,7 +716,7 @@
      "items": [
       "Kuru temizleme iş ortakları: kuru temizleme siparişlerinde ilgili bölgenin iş ortağına yalnızca bölge, sipariş kalemleri ve zaman aralıkları iletilir. Adınız, telefonunuz ve açık adresiniz iş ortağıyla paylaşılmaz.",
       "Ayakkabı hizmetini hazırlamakla görevlendirilen dükkân: çiftleri eşleştirmek ve hizmeti doğrulamak için sipariş kalemleri, kategorileri ve çift fotoğrafları; paketleme ve dönüş poşeti etiketi için alıcı adı, sipariş kodu ve çift sayısı paylaşılır.",
-      "Ödeme hizmeti sağlayıcısı (online kart): Online kart ile ödemeyi seçtiğinizde ad-soyadınız, e-posta adresiniz, telefon numaranız, sipariş adresiniz, IP adresiniz ile sipariş numaranız ve tutarı; ödemenin gerçekleştirilmesi, ödemenin doğrulanması ve dolandırıcılığın önlenmesi amacıyla iyzico (iyzi Ödeme ve Elektronik Para Hizmetleri A.Ş.) ile paylaşılır. Kart numaranız ve CVV Yıkat'a hiçbir aşamada ulaşmaz; bu bilgiler iyzico'nun PCI DSS sertifikalı altyapısında işlenir. Kart saklama özelliği kullanıma açılmamıştır.",
+      "Ödeme hizmeti sağlayıcısı (online kart): Online kart ile ödemeyi seçtiğinizde ad-soyadınız, e-posta adresiniz, telefon numaranız, sipariş adresiniz, IP adresiniz ile sipariş numaranız ve tutarı; ödemenin gerçekleştirilmesi, ödemenin doğrulanması ve dolandırıcılığın önlenmesi amacıyla iyzico (iyzi Ödeme ve Elektronik Para Hizmetleri A.Ş.) ile paylaşılır. Kart numaranız ve CVV Yıkat'a hiçbir aşamada ulaşmaz; bu bilgiler iyzico'nun PCI DSS sertifikalı altyapısında işlenir. Kartınızı kaydetmeyi seçerseniz kartınız iyzico'da saklanır; kayıtlı kartınızı Profil › Ödeme yöntemlerim bölümünden silebilirsiniz.",
       "Yetkili kamu kurum ve kuruluşlarına, mevzuat gereği talep hâlinde."
      ]
     },
@@ -962,6 +962,7 @@
   "odeme": {
    "navTitle": "Ödeme Güvenliği",
    "heading": "Ödeme ve Güvenli Alışveriş",
+   "subtitle": "Güncelleme: 9 Aralık 2026",
    "blocks": [
     {
      "type": "paragraph",
@@ -989,7 +990,7 @@
       "Online kart ödemeniz; iyzico (iyzi Ödeme ve Elektronik Para Hizmetleri A.Ş. — TCMB lisanslı ödeme ve elektronik para kuruluşu) güvenli ödeme altyapısı aracılığıyla işlenir.",
       "Kart bilgileriniz Yıkat tarafından görülmez, işlenmez ve saklanmaz. Kart numaranızı doğrudan iyzico'nun güvenli ödeme sayfasında girersiniz; Yıkat yalnızca ödemenin başarılı/başarısız sonucunu ve maskelenmiş kart bilgisini (örn. son 4 hane, kart markası) öğrenir.",
       "3D Secure: ödemeler, kartınızı veren bankanın 3D Secure doğrulamasıyla (SMS/onay) güvence altına alınır.",
-      "Kart saklama: Kartınızı sonraki ödemelerde kullanmak üzere saklama özelliği kullanıma açılmamıştır; hiçbir kartınız saklanmaz ve her ödemede kart bilgilerinizi yeniden girersiniz. Bu özellik açılırsa saklama iyzico'nun PCI DSS sertifikalı altyapısında ve yalnızca açık rızanızla yapılacaktır (bkz. Kart Saklama Metni)."
+      "Kart saklama: Kartınızı sonraki ödemeler için kaydetmeyi, ödeme sırasında iyzico'nun ödeme sayfasında siz seçersiniz; bu seçenek hiçbir zaman önceden işaretli gelmez. Kayıtlı kartınız iyzico'nun PCI DSS sertifikalı altyapısında saklanır; Yıkat kart numaranızı görmez. Kayıtlı kartınızı Profil › Ödeme yöntemlerim bölümünden dilediğiniz zaman silebilirsiniz (bkz. Kart Saklama Metni)."
      ]
     },
     {
@@ -1044,7 +1045,7 @@
   "kartSaklama": {
    "navTitle": "Kart Saklama",
    "heading": "Kart Saklama ve Saklı Kartla Ödeme Aydınlatma ve Rıza Metni",
-   "subtitle": "6698 sayılı KVKK md. 10 uyarınca — kayıtlı kartla ödeme özelliğine özel aydınlatma",
+   "subtitle": "6698 sayılı KVKK md. 10 uyarınca — kayıtlı kartla ödeme özelliğine özel aydınlatma · Güncelleme: 9 Aralık 2026",
    "blocks": [
     {
      "type": "section",
@@ -1139,22 +1140,22 @@
     },
     {
      "type": "section",
-     "text": "8. Rıza Nasıl Alınacak"
+     "text": "8. Rıza Nasıl Alınır"
     },
     {
      "type": "paragraph",
-     "text": "Kart saklama özelliği kullanıma açıldığında, ödeme ekranında şu rıza ayrıca ve açıkça istenecektir: \"Kart bilgimin sonraki ödemelerimde kullanılmak üzere iyzico altyapısında saklanmasına açık rıza veriyorum.\" Rıza vermek isteğe bağlıdır; vermezseniz her ödemede kart bilginizi yeniden girersiniz ve hizmetten yararlanmanız etkilenmez."
+     "text": "Kartınızı kaydetmeyi ödeme sırasında iyzico'nun ödeme sayfasında siz seçersiniz; bu seçenek hiçbir zaman önceden işaretli gelmez. Rıza vermek isteğe bağlıdır; kartınızı kaydetmezseniz her ödemede kart bilginizi yeniden girersiniz ve hizmetten yararlanmanız etkilenmez."
     },
     {
      "type": "note",
-     "text": "Bugün uygulamada kart saklama özelliği kullanıma açık değildir; hiçbir kartınız saklanmamaktadır. Özellik açıldığında kart saklama seçeneği hiçbir zaman varsayılan olarak işaretli gelmez ve verdiğiniz rıza tarihiyle birlikte kayda alınır."
+     "text": "Kart saklama kullanıma açıktır. Kartınız iyzico'da saklanır; Yıkat kart numaranızı hiçbir aşamada görmez. Kayıtlı kartınızı Profil › Ödeme yöntemlerim bölümünden dilediğiniz zaman silebilirsiniz."
     }
    ]
   },
   "acikRiza": {
    "navTitle": "Açık Rıza",
    "heading": "Açık Rıza Metni",
-   "subtitle": "KVKK md. 5/1 kapsamında rıza gerektiren işlemeler ve bugünkü durum · 10 Ekim 2026",
+   "subtitle": "KVKK md. 5/1 kapsamında rıza gerektiren işlemeler ve bugünkü durum · 10 Ekim 2026 · Güncelleme: 9 Aralık 2026",
    "blocks": [
     {
      "type": "paragraph",
@@ -1162,7 +1163,7 @@
     },
     {
      "type": "note",
-     "text": "Aşağıdaki başlıklardan ikisi açık rızanıza dayanır: ticari elektronik ileti (§1) ve kart saklama (§4). Bu ikisi için rızayı Profil > Gizlilik Tercihleri ekranından dilediğiniz zaman verebilir, aynı kolaylıkla geri alabilirsiniz; her karar, konusu, metin sürümü ve tarihiyle kayda alınır. §2 (yurt dışına aktarım) ve §3 (hizmet iyileştirme) rızaya dayanmaz — bu ikisinin hukuki dayanağı ilgili başlıkta ayrıca belirtilmiştir — bu nedenle onlar için açılıp kapanan bir seçenek bulunmaz."
+     "text": "Aşağıdaki başlıklardan ikisi açık rızanıza dayanır: ticari elektronik ileti (§1) ve kart saklama (§4). Ticari elektronik ileti için rızayı Profil › Gizlilik Tercihleri ekranından dilediğiniz zaman verebilir, aynı kolaylıkla geri alabilirsiniz; her karar, konusu, metin sürümü ve tarihiyle kayda alınır. Kart saklama için rızanızı, ödeme sırasında iyzico'nun ödeme sayfasında kartınızı kaydetmeyi seçerek verirsiniz; bu seçenek hiçbir zaman önceden işaretli gelmez. Bu rızayı, kayıtlı kartınızı Profil › Ödeme yöntemlerim bölümünden silerek geri alabilirsiniz. §2 (yurt dışına aktarım) ve §3 (hizmet iyileştirme) rızaya dayanmaz — bu ikisinin hukuki dayanağı ilgili başlıkta ayrıca belirtilmiştir — bu nedenle onlar için açılıp kapanan bir seçenek bulunmaz."
     },
     {
      "type": "section",
@@ -1198,7 +1199,7 @@
     },
     {
      "type": "paragraph",
-     "text": "Durum: Online kart ödemesi kullanıma açılmıştır; ancak kart saklama özelliği açılmamıştır ve hiçbir kartınız saklanmamaktadır. Bu özellik açıldığında rıza, ödeme ekranında ayrı bir adım olarak ve hiçbir zaman önceden işaretli gelmeyecek şekilde istenecektir (ayrıntı: Kart Saklama Metni)."
+     "text": "Durum: Kart saklama kullanıma açıktır. Kartınızı kaydetmeyi ödeme sırasında iyzico'nun ödeme sayfasında siz seçersiniz; bu seçim açık rızanızdır ve seçenek hiçbir zaman önceden işaretli gelmez. Kartınız iyzico'da saklanır; Yıkat kart numaranızı görmez. Kayıtlı kartınızı Profil › Ödeme yöntemlerim bölümünden silebilirsiniz (ayrıntı: Kart Saklama Metni)."
     },
     {
      "type": "section",
@@ -1208,8 +1209,8 @@
      "type": "bullets",
      "items": [
       "Rıza istenen her işleme için rıza ayrı ayrı verilir; birini vermemeniz diğerlerini etkilemez ve Yıkat'ın temel hizmetlerinden (sipariş verme, teslimat, ödeme) yararlanmanıza engel olmaz.",
-      "Verdiğiniz her rıza; hangi konuya ilişkin olduğu, metin sürümü ve tarihiyle birlikte kayda alınır.",
-      "Rızanızı dilediğiniz zaman geri alabilirsiniz ve geri almak, vermek kadar kolaydır. Uygulamada Profil > Gizlilik Tercihleri ekranından ilgili rızayı kapatmanız yeterlidir; kapatma anında geçerli olur. Dilerseniz destek@yikat.tech adresine yazarak veya 0850 303 31 93 numarasını arayarak da geri alabilirsiniz; bu yolla ulaşan talepler en geç 30 gün içinde sonuçlandırılır.",
+      "Profil › Gizlilik Tercihleri ekranından verdiğiniz her rıza; hangi konuya ilişkin olduğu, metin sürümü ve tarihiyle birlikte kayda alınır.",
+      "Rızanızı dilediğiniz zaman geri alabilirsiniz ve geri almak, vermek kadar kolaydır. Uygulamada ticari elektronik ileti için Profil › Gizlilik Tercihleri ekranından ilgili rızayı kapatmanız, kart saklama için kayıtlı kartınızı Profil › Ödeme yöntemlerim bölümünden silmeniz yeterlidir; ikisi de anında geçerli olur. Dilerseniz destek@yikat.tech adresine yazarak veya 0850 303 31 93 numarasını arayarak da geri alabilirsiniz; bu yolla ulaşan talepler en geç 30 gün içinde sonuçlandırılır.",
       "Rızanızı geri aldığınızda, geri alma anından itibaren ilgili işleme durdurulur; geçmişte hukuka uygun olarak yapılmış işlemeler bundan etkilenmez."
      ]
     }
