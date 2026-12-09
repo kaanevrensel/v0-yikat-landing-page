@@ -162,25 +162,20 @@ Active stylesheet is **`app/globals.css`** (Tailwind v4 CSS-first: `@theme inlin
 ## Known gotchas
 
 - **Account deletion (2026-09-05):** `/hesap-silme` is a public support-request page for Yıkat Gitsin / Yıkat, linked from the footer and sitemap. It opens an email to the support mailbox; it performs no privileged write. Handling and verification requirements are in `docs/account-deletion-support.md`. Preserve the distinction between requesting deletion, the 30-day cancellation window, and retained legal records.
-- **Legal pages (updated 2026-08-27, iyzico üye işyeri incelemesi eksik-belge listesi):**
-  `/mesafeli-satis-sozlesmesi`, `/gizlilik-politikasi` and `/teslimat-ve-iade` render
-  **generated content** from `lib/legal-content.json` via `components/legal/*` — the single
-  source of truth is yikat-app `mobile/src/features/legal/docs.ts` (the iyzico-named texts
-  shown in-app and on app.yikat.tech/legal/*). NEVER edit page text here; regenerate the JSON
-  from docs.ts (deno-extract `COMPANY`/`LEGAL_DOCS`, pick gizlilik/mesafeli/on-bilgilendirme/
-  iptal-iade + the mesafeli "İfa / Teslimat" slice) when docs.ts changes. **Künye (2026-08-29,
-  sahip — yeni vergi levhası), ARTIK OVERRIDE DEĞİL:** every company address (`company.address` +
-  the Adres rows in gizlilik/mesafeli/onBilgilendirme + the gizlilik contact line) carries the
-  dükkân address, character-for-character equal to `siteConfig.address.full`; `company.taxOffice`
-  is "Bakırköy V.D." (sahip teyidi, `taxNo` değişmedi). Bunlar aynı gün yikat-app
-  `mobile/src/features/legal/docs.ts` içindeki `COMPANY`'ye de yazıldı — yani kaynak düzeltildi:
-  regenerasyon aynı değerleri üretir, elle yeniden uygulanmasına gerek YOK. Kayıtlı işletme adresi
-  ile dükkân adresi bugün itibarıyla aynı yer; bu yüzden tek string kuralı geçerli. `/iletisim` is a real
-  page again (removed from the pivot redirects); `/gizlilik` + `/privacy` now redirect to the
-  local `/gizlilik-politikasi`. The footer carries the "iyzico ile Öde" + Visa + Mastercard band
-  (`components/payment-band.tsx`, official artwork in `public/images/odeme/`). `/kvkk` keeps the
-  site's own aydınlatma metni; parts still describe the pre-pivot business — owner/lawyer pass
-  pending.
+- **Legal pages (Sözleşme Seti v3.0, 2026-12-09; replaces the 2026-08-27 setup):** three pages,
+  `/kullanim-kosullari`, `/on-bilgilendirme-ve-mesafeli-hizmet-sozlesmesi` and `/gizlilik-ve-kvkk`
+  (`components/legal/legal-text-page.tsx`), plus the unchanged `/kvkk-basvuru-formu`, `/hesap-silme`
+  and `/iletisim`. Every "Bölüm X" is an `<h2 id="bolum-x">`, every madde an `<h3 id="bolum-x-n">`.
+  The words are **generated**: `node scripts/generate-legal-content.mjs <yikat-app checkout>` writes
+  `lib/legal-content.json` from yikat-app `mobile/src/features/legal/docs.ts` (`LEGAL_TEXTS`); `--check`
+  fails when they differ. NEVER edit legal text here. The retired pages (`/gizlilik-politikasi`, `/kvkk`,
+  `/mesafeli-satis-sozlesmesi`, `/teslimat-ve-iade`, `/odeme-ve-guvenli-alisveris`, `/acik-riza-metni`,
+  `/kart-saklama-metni`, `/gizlilik`, `/privacy`) answer 301 to their Bölüm; the list comes from docs.ts
+  `LEGACY_SITE_TARGETS` through the JSON's `redirects` into `next.config.mjs`. App Store, Google Play
+  and iyzico still hold some of those old URLs. Footer: Gizlilik = `/gizlilik-ve-kvkk#bolum-a`,
+  Teslimat ve iade = `…sozlesmesi#bolum-e`, Ödeme = `…sozlesmesi#bolum-f` (Kaan). The künye (address,
+  "Bakırköy V.D.") comes from docs.ts `COMPANY`, equal to `siteConfig.address.full`. The footer carries
+  the "iyzico ile Öde" + Visa + Mastercard band (`components/payment-band.tsx`).
 - `priceMenu` prices in `lib/site.ts` are all `price: null` placeholders ("Menü yakında") until the owner delivers the real price list.
 - Önce/sonra bölümü ("Farkı kendin gör", #sonuclar) SAHİP KARARIYLA TAMAMEN KALDIRILDI (2026-07-11): bileşen+AI görselleri silindi, nav linki çıkarıldı. Gerçek müşteri fotoğrafları birikirse bölüm sıfırdan tasarlanır (owner-blockers #6). `circular-text.tsx` bu yüzden bağsız — marquee gibi vendored bekliyor.
 - `images.unoptimized: true` in next.config.mjs is deliberate (kept from the pre-pivot config). Hero sahne görselleri `<picture>` art-direction ile tek varyant indirir. Hero videosu ORİJİNAL kalitede (1920×1080, 9.2MB — sahip kararı 2026-07-08: kalite > ağırlık; sıkıştırma denemesi geri alındı), `src` SSR HTML'de gömülüdür — indirme HTML parse'ta başlar, hydration/`load` beklenmez (eski window-load kapısı sahip kararıyla kaldırıldı, 2026-07-12: video LCP'den öncelikli) ve video MOBİLDE DE oynar (9.2MB mobil veri maliyeti bilinçli kabul — video oynayana dek ilk keyframe SABİT poster, dosya faststart olduğundan `canplay` ilk saniyeler inince gelir; ayrı 9:16 mobil video varyantı YOK, merkez kırpım yeterli). `/videos/*` next.config.mjs `headers()` ile immutable+1yıl cache'lidir: video İÇERİĞİ değişirse dosya ADI da değişmeli (yoksa istemciler 1 yıl eskisini oynatır). Mobil keyframe'ler Higgsfield outpaint+downscale ile 9:16 1170×2096 (ayakkabı kadraja tam sığar, retina-net) — video devreye girince kadraj outpaint görsele göre bir kez daralır (kabul edilen geçiş); sahne metni okunabilirliğini her ekranda sahne-bazlı yumuşak text-shadow ışıması taşır (2026-07-12: cam kart çerçevesi de harf konturu da denendi, ikisi de sahip kararıyla geri alındı — yeniden önermeyin).
