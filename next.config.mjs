@@ -1,4 +1,10 @@
+import { readFileSync } from "node:fs"
 import { fileURLToPath } from "node:url"
+
+// Sözleşme Seti v3.0 (9 Aralık 2026): the retired legal pages and where each one went
+// (yikat-app docs.ts LEGACY_SITE_TARGETS, written into lib/legal-content.json by
+// scripts/generate-legal-content.mjs).
+const legalRedirects = JSON.parse(readFileSync(new URL("./lib/legal-content.json", import.meta.url), "utf8")).redirects
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {
@@ -21,17 +27,13 @@ const nextConfig = {
       destination: "/",
       permanent: true,
     }))
-    // 2026-08-27: iyzico incelemesi gizlilik politikası İÇERİĞİNİ bu sitede istiyor —
-    // /gizlilik-politikasi artık yerel bir sayfa (içerik yine tek kaynaktan, yikat-app
-    // docs.ts'ten ÜRETİLİR; bkz. lib/legal-content.json). Eski app.yikat.tech
-    // yönlendirmeleri yerel sayfaya çevrildi ki mağaza kayıtlarındaki www linkleri
-    // kırılmasın; app.yikat.tech/legal/gizlilik aynı metni render etmeye devam eder.
-    const appPolicy = ["/gizlilik", "/privacy"].map((source) => ({
-      source,
-      destination: "/gizlilik-politikasi",
-      permanent: false,
-    }))
-    return [...pivot, ...appPolicy, { source: "/partnerlik", destination: "/partnerler", permanent: true }, { source: "/partner-ol", destination: "/partnerler", permanent: true }]
+    // Sözleşme Seti v3.0 (2026-12-09): 13 eski yasal metin 3 sayfaya indi. Eski adresler
+    // (App Store, Google Play ve iyzico'da kayıtlı olanlar dahil: /gizlilik-politikasi, /kvkk,
+    // /mesafeli-satis-sozlesmesi, /teslimat-ve-iade, /odeme-ve-guvenli-alisveris; ayrıca
+    // /gizlilik ve /privacy) yeni metnin ilgili bölümüne 301 ile gider. Liste docs.ts'ten
+    // üretilir (lib/legal-content.json `redirects`); burada elle adres yazılmaz.
+    const legal = legalRedirects.map(({ source, destination }) => ({ source, destination, statusCode: 301 }))
+    return [...pivot, ...legal, { source: "/partnerlik", destination: "/partnerler", permanent: true }, { source: "/partner-ol", destination: "/partnerler", permanent: true }]
   },
   async headers() {
     // Hero videosu yenilemede yeniden inmesin: immutable + 1 yıl (sahip şikayeti 2026-07-12:

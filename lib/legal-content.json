@@ -12,1210 +12,2556 @@
   "web": "www.yikat.tech",
   "webUrl": "https://www.yikat.tech"
  },
- "effectiveDate": "10 Ekim 2026",
- "docs": {
-  "gizlilik": {
-   "navTitle": "Gizlilik",
-   "heading": "Gizlilik Politikası",
+ "version": "3.0",
+ "date": "9 Aralık 2026",
+ "order": [
+  "kullanim-kosullari",
+  "on-bilgilendirme-ve-mesafeli-hizmet-sozlesmesi",
+  "gizlilik-ve-kvkk"
+ ],
+ "texts": {
+  "kullanim-kosullari": {
+   "navTitle": "Kullanım Koşulları",
+   "heading": "Kullanım Koşulları",
+   "subtitle": "Sürüm 3.0 · Hazırlanma tarihi: 9 Aralık 2026 · Yürürlük: yayımlandığı gün",
+   "version": "3.0",
+   "date": "9 Aralık 2026",
    "blocks": [
     {
      "type": "paragraph",
-     "text": "Yıkat olarak gizliliğinize önem veriyoruz. Bu politika, Yıkat mobil uygulamasını kullandığınızda hangi verileri topladığımızı, nasıl kullandığımızı ve haklarınızı özetler. Mağaza kampanyalarına ilişkin reklam ölçümü ayrıca §13'te açıklanır. Hukuki ayrıntılar için KVKK Aydınlatma Metni'ni esas alın."
+     "text": "Bu metin iki bölümdür. Bölüm A, Yıkat uygulamasında hesap açmanın ve uygulamayı kullanmanın kurallarını; Bölüm B, ayakkabısını Yıkat dükkânına kendisi getiren müşteri için geçerli kuralları belirler. Önceki \"Üyelik ve Kullanım Koşulları\" ile \"Dükkân Hizmet Koşulları\"nın yerine geçer; iki metnin bütün maddeleri buradadır. Bir bölümde \"madde\" denildiğinde, aksi yazmıyorsa o bölümün maddesi kastedilir."
     },
     {
-     "type": "rows",
-     "rows": [
-      {
-       "label": "Veri Sorumlusu",
-       "value": "Ahmet Kaan Evrensel (şahıs işletmesi)"
-      },
-      {
-       "label": "Adres",
-       "value": "Sakızağacı Mahallesi İskele Caddesi No:15-B, 34142 Bakırköy/İstanbul"
-      },
-      {
-       "label": "E-posta",
-       "value": "destek@yikat.tech"
-      },
-      {
-       "label": "Web",
-       "value": "www.yikat.tech"
-      }
-     ]
-    },
-    {
-     "type": "section",
-     "text": "Ayakkabı Fotoğrafları"
+     "type": "part",
+     "id": "bolum-a",
+     "text": "Bölüm A: Üyelik ve Uygulama Kullanımı"
     },
     {
      "type": "paragraph",
-     "text": "Her ayakkabı çifti için siparişte çektiğiniz fotoğraf ile dükkânda kabul ve bitişte çekilen fotoğraflar, gelen çifti eşleştirmek ve hizmet aşamalarını size göstermek için sipariş kaydına bağlanır. Fotoğrafları yalnızca siz ve siparişinizi hazırlamaya yetkili ekip görebilir; özel depolamada tutulur."
+     "text": "Bu koşullar, Yıkat uygulamasında hesap açmanın ve uygulamayı kullanmanın kurallarını belirler. Siparişe ilişkin kurallar (fiyat, alım, teslim, iptal, hasar) burada değil, her siparişte ayrıca onayladığın Ön Bilgilendirme ve Mesafeli Hizmet Sözleşmesi'ndedir."
+    },
+    {
+     "type": "section",
+     "id": "bolum-a-1",
+     "text": "1. Taraflar ve kabul"
     },
     {
      "type": "paragraph",
-     "text": "Sizin çektiğiniz fotoğraf teslimden 30 gün sonra silinir. Dükkânın kabul ve bitiş fotoğrafları sipariş kaydında kalır. Hesap silme ve anonimleştirme işlemi bu fotoğrafların dosyalarını da kapsar."
+     "text": "1.1. Uygulamayı Ahmet Kaan Evrensel (şahıs işletmesi, \"Yıkat\") sunar. Adres: Sakızağacı Mahallesi İskele Caddesi No:15-B, 34142 Bakırköy/İstanbul. Vergi dairesi ve vergi kimlik no: Bakırköy V.D. · 3830369314. Telefon: 0850 303 31 93. E-posta: destek@yikat.tech."
     },
     {
      "type": "paragraph",
-     "text": "Önce/sonra paylaşımı isteğe bağlıdır ve siparişte ayrı, önceden işaretlenmemiş bir kutuyla onaylanır. Yalnızca dükkânda çekilen kabul ve bitiş fotoğrafları paylaşım için seçilebilir; sizin çektiğiniz fotoğraf paylaşılmaz. Paylaşım iznini geri çekmek için destek@yikat.tech adresine yazabilirsiniz."
+     "text": "1.2. Hesap açarken giriş ekranındaki \"Kullanım Koşulları'nı kabul ediyorum. Gizlilik ve KVKK Aydınlatma Metni'ni okudum.\" kutusunu işaretleyerek bu koşulları kabul edersin. Kutu boş gelir; işaretlemeden hesap açılamaz. Onay anı ve onayladığın sürüm kayda geçer."
     },
     {
      "type": "section",
-     "text": "1. Topladığımız Veriler"
-    },
-    {
-     "type": "bullets",
-     "items": [
-      "Siz verdiğiniz: ad-soyad, e-posta, telefon, teslimat adresi (açık adres, kat, kapı/zil kodu, tarif, bölge), alıcı adı-telefonu, sipariş notları, değerlendirmeler.",
-      "İzin verirseniz (isteğe bağlı): adres formunu hızlı doldurmak için cihazınızın anlık konumu yalnızca o an kullanılır (yalnızca uygulamayı kullanırken). Cihazınızın anlık konum koordinatı bize gönderilmez ve saklanmaz; işletim sisteminiz bu koordinatı adres metnine çevirir, siz de gerekirse düzelterek adresi kaydedersiniz.",
-      "Kaydettiğiniz adresten üretilen: bir adresi kaydettiğinizde veya güncellediğinizde, adresinizi doğru hizmet bölgesine ve size en yakın iş ortağına yönlendirebilmek için adres metniniz yaklaşık bir koordinata (enlem/boylam) çevrilir ve bu koordinat adres kaydınızla birlikte saklanır. Çeviriyi OpenStreetMap / Nominatim servisi yapar; bu sırada adres metniniz bu servise iletilir (bkz. §3).",
-      "Hizmeti kullanırken oluşan: sipariş ve ödeme geçmişi, seçilen ödeme yöntemi, online kart ödemelerinde ödemenin sonucu ve maskelenmiş kart bilgisi (son 4 hane, kart markası) ile ödemeyi başlattığınız IP adresi, davet (referans) ilişkisi, giriş kayıtları, anlık bildirim için cihaz bildirim anahtarı, uygulama içi kullanım olayları ve hata/çökme kayıtları (bkz. §4), temel teknik log kayıtları.",
-      "Google veya Apple ile giriş yaparsanız: Giriş yöntemi olarak Google ya da Apple hesabınızı seçerseniz, ilgili sağlayıcı bize yalnızca ad-soyadınızı, e-posta adresinizi ve o hesap için ürettiği kullanıcı kimliğini iletir. Google veya Apple hesabınızın şifresi bize hiçbir zaman ulaşmaz; kişi listenize, e-postalarınıza, takviminize veya fotoğraflarınıza erişmeyiz. Apple ile girişte \"E-postamı Gizle\" seçeneğini kullanırsanız, bize gerçek adresiniz yerine Apple'ın ürettiği yönlendirme adresi (…@privaterelay.appleid.com) ulaşır ve siparişe ilişkin e-postalarınızı bu adres üzerinden alırsınız. Ayrıntı: §10.",
-      "Toplamadıklarımız: cihazınızın anlık konum koordinatını saklamayız; arka planda konum takibi yapılmaz; ekran veya oturum kaydı alınmaz; uygulamada cihazın reklam kimliği kullanılmaz; özel nitelikli veriler toplanmaz. Mağaza kampanyalarındaki telefon ve sipariş eşleştirmesine dayalı Meta reklam ölçümü için bkz. §13. Google veya Apple ile girişi seçerseniz, ilgili sağlayıcının kendi tarafında bu girişi görmesi hakkında bkz. §3 ve §10."
-     ]
-    },
-    {
-     "type": "section",
-     "text": "2. Verileri Nasıl Kullanıyoruz"
+     "id": "bolum-a-2",
+     "text": "2. Hesap"
     },
     {
      "type": "paragraph",
-     "text": "Hesabınızı yönetmek; siparişi almak, kapıdan alım–teslim planlamak ve ilgili kuru temizleme iş ortağına yönlendirmek; ödeme ve faturalandırma; sipariş/teslimat bildirimleri; destek; kampanya ve davet programı; hizmet kalitesini ölçmek; ve yasal yükümlülükleri yerine getirmek için."
-    },
-    {
-     "type": "section",
-     "text": "3. Veri Paylaşımı"
-    },
-    {
-     "type": "bullets",
-     "items": [
-      "Kuru temizleme iş ortakları: yalnızca bölge, sipariş kalemleri ve zaman aralıkları paylaşılır; adınız, telefonunuz ve açık adresiniz paylaşılmaz.",
-      "Ayakkabı hizmetini hazırlamakla görevlendirilen dükkân: çiftleri eşleştirmek ve hizmeti doğrulamak için sipariş kalemleri, kategorileri ve çift fotoğraflarını; paketleme ve dönüş poşeti etiketi için alıcı adını, sipariş kodunu ve çift sayısını görür.",
-      "Hizmet sağlayıcılar (işleyenler): barındırma/veritabanı Supabase (Almanya), e-posta Resend, anlık bildirim Expo, kullanım analitiği PostHog (AB — Frankfurt, Almanya), hata/çökme kayıtları Sentry (Almanya). Bu sağlayıcılar verileri yalnızca bizim adımıza ve talimatımızla işler.",
-      "Ödeme kuruluşu: Online kart ile ödemeyi seçerseniz, ödemenin alınabilmesi ve dolandırıcılığın önlenmesi amacıyla ad-soyadınız, e-posta adresiniz, telefon numaranız, sipariş adresiniz, IP adresiniz ile sipariş numaranız ve tutarı iyzico (iyzi Ödeme ve Elektronik Para Hizmetleri A.Ş.) ile paylaşılır. Kart numaranız ve CVV bize hiçbir zaman ulaşmaz; bunları doğrudan iyzico'nun sayfasında girersiniz ve bize yalnızca ödemenin sonucu ile maskelenmiş kart bilgisi döner. T.C. kimlik numaranızı toplamıyoruz ve iyzico'ya iletmiyoruz. iyzico Türkiye'de yerleşiktir; bu aktarım yurt içi bir aktarımdır.",
-      "Giriş sağlayıcıları: Google ile giriş yapmayı seçerseniz Google Ireland Limited / Google LLC, Apple ile giriş yapmayı seçerseniz Apple Distribution International Ltd. / Apple Inc. Bu adımda ilgili sağlayıcı, Yıkat'a giriş yapmak istediğinizi ve bunun zamanını öğrenir; biz de sağlayıcıdan ad-soyadınızı, e-posta adresinizi ve kullanıcı kimliğinizi alırız. Siparişleriniz, adresiniz ve ödeme bilgileriniz bu sağlayıcılarla paylaşılmaz. Bu giriş yöntemlerini kullanmak zorunda değilsiniz; e-posta adresinizle de giriş yapabilirsiniz.",
-      "Adres–koordinat çevirisi: OpenStreetMap / Nominatim (OpenStreetMap Foundation — Birleşik Krallık). Bir adresi kaydettiğinizde veya güncellediğinizde yalnızca adres metniniz (açık adres ve il) bu servise sorgu olarak iletilir; adınız, telefonunuz, kapı/zil kodunuz, sipariş bilgileriniz ve hesap bilgileriniz iletilmez.",
-      "Yetkili merciler: yasal zorunluluk hâlinde.",
-      "Verilerinizi pazarlama amacıyla üçüncü kişilere satmayız."
-     ]
-    },
-    {
-     "type": "section",
-     "text": "4. Kullanım Analitiği ve Hata Kayıtları"
+     "text": "2.1. Hesap açmak için 18 yaşını doldurmuş olman gerekir."
     },
     {
      "type": "paragraph",
-     "text": "Uygulamayı iyileştirmek ve arızaları görebilmek için iki sınırlı ölçüm aracı kullanırız: kullanım analitiği için PostHog (sunucular AB — Frankfurt, Almanya) ve hata/çökme kaydı için Sentry (sunucular Almanya). İkisi de uygulama açıldığında çalışır; kim olduğunuzu bilmek veya sizi reklam amacıyla profillemek için kullanılmaz."
-    },
-    {
-     "type": "bullets",
-     "items": [
-      "Kullanım analitiği — topladıklarımız: takma adlı bir kullanıcı kimliği (giriş sisteminin ürettiği rastgele kimlik; adınızla veya e-postanızla eşleştirilmez), sipariş akışındaki adımlara ilişkin sınırlı sayıda olay (hizmet görüntüleme, ayakkabı fotoğrafı adımına giriş ve yüklemeyi tamamlama, sepet, zaman seçimi, sipariş oluşturma, giriş) ve bu olaylarla birlikte sipariş numarası, ayrıca cihaz ve uygulama sürümü gibi temel teknik bağlam.",
-      "Kullanım analitiği — toplamadıklarımız: adınız, e-postanız, telefonunuz, adresiniz ve sipariş içerikleriniz bu olaylarda yer almaz; ekran/oturum kaydı yapılmaz; otomatik olay toplama (autocapture) kapalıdır.",
-      "Hata kayıtları: uygulama beklenmedik şekilde hata verdiğinde teknik hata izi ile cihaz/uygulama sürümü bilgisi Sentry'ye gönderilir. Hataya giden son adımların teknik izi de kayda eklenir: açılan ekranlar ve yapılan ağ isteklerinin adresleri — bu adreslerin sorgu kısmı, içinde adres veya iletişim bilgisi taşıyabileceği için cihazdan çıkmadan temizlenir. Ayrıca uygulamanın açık kalıp kalmadığını gösteren oturum sinyali gönderilir. Bu kayıtlara kullanıcı kimliğiniz eklenmez ve IP adresiniz kayda iliştirilmez.",
-      "Amaç ve hukuki sebep: hizmetin iyileştirilmesi, hataların tespiti ve sipariş akışındaki aksaklıkların giderilmesi amacıyla, KVKK md. 5/2-f uyarınca meşru menfaatimize dayanarak ve ölçülülük ilkesine uygun şekilde işlenir. Bu ölçümler zorunlu değildir ancak bugün uygulama içinden ayrı olarak kapatılamamaktadır; kapatılmasını istiyorsanız destek@yikat.tech adresine yazabilirsiniz.",
-      "Saklama: analitik ve hata kayıtları yalnızca bu amaç için gerekli süre boyunca tutulur."
-     ]
-    },
-    {
-     "type": "section",
-     "text": "5. Yurt Dışı"
+     "text": "2.2. Hesabına e-postana gelen tek kullanımlık kodla, şifreyle ya da Google veya Apple hesabınla girersin. Verdiğin bilgilerin doğru olmasından ve hesabının güvenliğinden sen sorumlusun."
     },
     {
      "type": "paragraph",
-     "text": "Altyapı sağlayıcılarımızın sunucuları yurt dışında bulunduğundan (Supabase, PostHog ve Sentry: Almanya; Resend ve Expo: ABD merkezli; adres-koordinat çevirisi için OpenStreetMap / Nominatim: Birleşik Krallık; Google veya Apple ile giriş yapmayı seçerseniz Google: İrlanda/ABD ve Apple: İrlanda/ABD) verileriniz KVKK md. 9'a uygun olarak yurt dışında işlenebilir. Ödeme kuruluşumuz iyzico Türkiye'de yerleşiktir; bu kuruluşa yapılan ödeme aktarımı yurt içindedir. Mağaza kampanyalarına ilişkin Meta reklam ölçümü ve bu kapsamda yurt dışına iletilen sipariş tutarı dâhil sınırlı veriler §13'te ayrıca açıklanır. Altyapı aktarımlarının ayrıntısı: KVKK Aydınlatma Metni §6."
+     "text": "2.3. Siparişini Yıkat'ın WhatsApp hattından verirsen senin adına bir hesap açılır. Bu hesap, uygulamayı ilk açtığında bu koşulları kabul etmenle etkin olur."
     },
     {
      "type": "section",
-     "text": "6. Güvenlik"
+     "id": "bolum-a-3",
+     "text": "3. Hizmet"
     },
     {
      "type": "paragraph",
-     "text": "Verilerinize erişim yetkiyle sınırlandırılmıştır; aktarımlar şifreli kanallarla yapılır; veritabanı düzeyinde satır-bazlı erişim kuralları uygulanır. Hiçbir sistem %100 güvenli olmamakla birlikte verilerinizi korumak için makul teknik ve idari tedbirleri alırız."
-    },
-    {
-     "type": "section",
-     "text": "7. Saklama ve Silme"
+     "text": "3.1. Yıkat uygulaması üzerinden ayakkabı temizliği siparişi verilir: ayakkabıların adresinden alınır, temizlenir ve geri teslim edilir."
     },
     {
      "type": "paragraph",
-     "text": "Verilerinizi amaç ve mevzuatın gerektirdiği süre kadar saklarız. Hesabınızı uygulamadan silebilirsiniz; ~30 günlük bekleme sonrası verileriniz anonimleştirilir, yasal saklama gerektiren kayıtlar mevzuattaki süre (10 yıla kadar) boyunca tutulur. Anonimleştirme sırasında adres kaydınızdaki açık adres, tarif ve koordinat bilgisi de silinir."
+     "text": "3.2. Her sipariş, ödemeden önce onayladığın Ön Bilgilendirme ve Mesafeli Hizmet Sözleşmesi'yle kurulur. Bu koşullar ile sözleşme arasında fark olursa sipariş için sözleşme geçerlidir."
     },
     {
      "type": "section",
-     "text": "8. Çocukların Gizliliği"
+     "id": "bolum-a-4",
+     "text": "4. Kullanım kuralları"
     },
     {
      "type": "paragraph",
-     "text": "Yıkat 18 yaşından küçüklere yönelik değildir; bilerek çocuk verisi toplamayız."
-    },
-    {
-     "type": "section",
-     "text": "9. Haklarınız"
+     "text": "4.1. Uygulamayı hukuka uygun biçimde ve yalnız kendi hesabınla kullanırsın. Başkasının hesabına girmek, uygulamanın işleyişini bozmaya çalışmak ve çalışanlara ya da kuryelere karşı hakaret ya da tehdit içeren davranış yasaktır."
     },
     {
      "type": "paragraph",
-     "text": "KVKK md. 11 kapsamındaki haklarınızı KVKK İlgili Kişi Başvuru Formu ile kullanabilirsiniz."
+     "text": "4.2. Fotoğrafla tür belirleme özelliği saatlik ve günlük kullanım sınırına bağlıdır. Sınıra ulaştığında süre dolunca özelliği yeniden kullanabilirsin; bu sırada siparişini destek hattından verebilirsin."
     },
     {
      "type": "section",
-     "text": "10. Google veya Apple ile Giriş"
+     "id": "bolum-a-5",
+     "text": "5. Yapay zekâ kullanımı"
     },
     {
      "type": "paragraph",
-     "text": "Uygulamaya e-posta adresinizle giriş yapabileceğiniz gibi, dilerseniz Google veya Apple hesabınızla da giriş yapabilirsiniz. Bu yöntemi seçmek zorunda değilsiniz."
+     "text": "5.1. Sipariş verirken çektiğin fotoğraftan ayakkabının türünü yapay zekâ destekli bir sistem belirler. Sonucun yanlış olduğunu düşünürsen destek hattına yazabilirsin; sonucu bir Yıkat çalışanı inceler."
     },
     {
-     "type": "bullets",
-     "items": [
-      "Bize ulaşan: ad-soyadınız, e-posta adresiniz ve sağlayıcının o hesap için ürettiği kullanıcı kimliği. Şifreniz bize ulaşmaz; hesabınızın diğer içeriklerine erişmeyiz.",
-      "Sağlayıcıya giden: Yıkat'a giriş yapmak istediğiniz bilgisi ve bunun zamanı. Siparişleriniz, adresiniz ve ödeme bilgileriniz sağlayıcıyla paylaşılmaz.",
-      "Apple'da \"E-postamı Gizle\": gerçek e-posta adresiniz yerine Apple'ın yönlendirme adresi bize ulaşır; sipariş e-postalarınızı bu adres üzerinden alırsınız ve yönlendirmeyi dilediğiniz zaman Apple ayarlarından durdurabilirsiniz.",
-      "Hukuki sebep: hesabınızın oluşturulması ve kimliğinizin doğrulanması, sözleşmenin kurulması ve ifası için gereklidir (KVKK md. 5/2-c). Bu işleme açık rızaya dayanmaz; giriş yöntemini siz seçersiniz.",
-      "Vazgeçmek: Google veya Apple ile girişi kullanmayı bırakmak isterseniz e-posta adresinizle giriş yapmaya devam edebilirsiniz; hesabınızı ise uygulamadan silebilirsiniz (bkz. §7)."
-     ]
+     "type": "paragraph",
+     "text": "5.2. Uygulamadaki \"Bize sor\" alanında ve WhatsApp hattında sorularına yapay zekâ destekli bir asistan yanıt verebilir. İstediğinde bir Yıkat çalışanıyla görüşmeyi talep edebilirsin."
     },
     {
      "type": "section",
+     "id": "bolum-a-6",
+     "text": "6. Kampanyalar"
+    },
+    {
+     "type": "paragraph",
+     "text": "6.1. Her kampanyanın koşulu, süresi ve varsa sınırı (kişi başı kullanım, en düşük tutar, geçerli hizmet) kampanyanın duyurusunda yazar. Duyuruda yazmayan bir koşul uygulanmaz."
+    },
+    {
+     "type": "paragraph",
+     "text": "6.2. İndirim duyurularında indirimden önceki fiyat, indirimin yapıldığı kanaldaki bir önceki fiyattır."
+    },
+    {
+     "type": "paragraph",
+     "text": "6.3. Kampanya, duyurudaki süre dolduğunda ya da duyuruda yazan sınır tükendiğinde sona erer. Sona ermeden önce verilmiş siparişe kampanya uygulanır."
+    },
+    {
+     "type": "section",
+     "id": "bolum-a-7",
+     "text": "7. Yorum ve puan"
+    },
+    {
+     "type": "paragraph",
+     "text": "7.1. Yalnız siparişi tamamlanmış müşteri, o siparişi için puan verebilir ve yorum yazabilir."
+    },
+    {
+     "type": "paragraph",
+     "text": "7.2. Yorumlar olumlu ya da olumsuz ayrımı yapılmadan yayımlanır ve en az bir yıl yayında kalır."
+    },
+    {
+     "type": "paragraph",
+     "text": "7.3. Hakaret, kişisel veri, reklam ya da hukuka aykırı içerik barındıran yorum yayımlanmaz ya da yayından kaldırılır; yorum sahibine gerekçesi bildirilir."
+    },
+    {
+     "type": "paragraph",
+     "text": "7.4. Puan ve yorumlar, hizmeti veren dükkânın performans değerlendirmesinde kullanılır."
+    },
+    {
+     "type": "section",
+     "id": "bolum-a-8",
+     "text": "8. Bildirimler ve iletiler"
+    },
+    {
+     "type": "paragraph",
+     "text": "8.1. Siparişinle ilgili bildirimler (alım, hazır olma, teslim, ödeme) uygulama bildirimiyle gönderilir; istersen WhatsApp'tan da alırsın. Bu bildirimler için ayrıca izin gerekmez ve tanıtım içermez."
+    },
+    {
+     "type": "paragraph",
+     "text": "8.2. Kampanya, indirim ve tanıtım iletileri yalnız izin verdiysen ve yalnız izin verdiğin kanaldan gönderilir. İzni profilindeki \"Gizlilik Tercihleri\"nden ya da iletideki ret yolunu kullanarak (örnek: \"DUR\" yazarak) istediğin zaman ücretsiz geri alabilirsin. Ayrıntı Gizlilik ve KVKK Aydınlatma Metni'nin Bölüm C'sindedir."
+    },
+    {
+     "type": "section",
+     "id": "bolum-a-9",
+     "text": "9. Fikri mülkiyet"
+    },
+    {
+     "type": "paragraph",
+     "text": "Uygulamanın, markanın, tasarımın, içeriğin ve yazılımın bütün hakları Yıkat'a ya da lisans verenlerine aittir. İzinsiz kopyalanamaz ve kullanılamaz."
+    },
+    {
+     "type": "section",
+     "id": "bolum-a-10",
+     "text": "10. Hesabın askıya alınması ve silinmesi"
+    },
+    {
+     "type": "paragraph",
+     "text": "10.1. 4. maddedeki kuralların ihlali hâlinde Yıkat hesabı askıya alabilir ya da kapatabilir. Karar ve gerekçesi sana bildirilir. Süren bir siparişin varsa tamamlanır ya da ödediğin tutar iade edilir."
+    },
+    {
+     "type": "paragraph",
+     "text": "10.2. Hesabını uygulamadan ya da destek@yikat.tech adresine yazarak istediğin zaman silebilirsin. Silme talebinden 30 gün sonra verilerin anonim hâle getirilir; yasal olarak saklanması gereken kayıtlar (fatura gibi) süresi boyunca tutulur."
+    },
+    {
+     "type": "section",
+     "id": "bolum-a-11",
      "text": "11. Değişiklikler"
     },
     {
      "type": "paragraph",
-     "text": "Bu politikayı zaman zaman güncelleyebiliriz; önemli değişiklikleri uygulama üzerinden duyururuz. Güncel sürüm her zaman uygulamada yer alır. Yürürlük tarihi: 10 Ekim 2026."
+     "text": "11.1. Bu koşullar değiştiğinde yeni sürüm uygulamada duyurulur. Uygulamaya bir sonraki girişinde yeni sürümü görür ve yeniden onaylarsın; onayın kayda geçer."
+    },
+    {
+     "type": "paragraph",
+     "text": "11.2. Yeni sürümü onaylamazsan hesabını silebilirsin. Verilmiş bir siparişe, o siparişi verdiğin anda onayladığın metinler uygulanır."
     },
     {
      "type": "section",
-     "text": "12. İletişim"
+     "id": "bolum-a-12",
+     "text": "12. Uygulanacak hukuk ve başvuru yolları"
     },
     {
      "type": "paragraph",
-     "text": "Sorularınız için: 0850 303 31 93 · destek@yikat.tech · Sakızağacı Mahallesi İskele Caddesi No:15-B, 34142 Bakırköy/İstanbul"
+     "text": "12.1. Bu koşullara Türk hukuku uygulanır. Tüketici olarak kanundan doğan ve sözleşmeyle kaldırılamayan hakların saklıdır."
+    },
+    {
+     "type": "paragraph",
+     "text": "12.2. Şikâyetini uygulamadan, destek@yikat.tech adresinden ya da 0850 303 31 93'ten iletebilirsin; en geç 14 gün içinde yanıt verilir. Uyuşmazlıkta, her yıl ilan edilen parasal sınıra kadar tüketici hakem heyetine; sınırın üzerinde ise önce arabulucuya, anlaşma olmazsa tüketici mahkemesine başvurabilirsin."
     },
     {
      "type": "section",
-     "text": "13. Mağaza Kampanyalarının Reklam Ölçümü"
+     "id": "bolum-a-13",
+     "text": "13. İletişim"
     },
     {
      "type": "paragraph",
-     "text": "Meta reklamlarının mağaza satışlarına katkısını ölçmek için satın alma olayları Meta ile paylaşılır. Bu aktarım yalnızca, sipariş kaynağı Meta reklamı olarak kaydedilmiş, ilgili Meta kampanyasıyla açıkça eşleştirilmiş ve ödemesi tamamlanmış mağaza siparişleri için yapılır. Veriler gönderilmeden önce siparişin durumu tekrar kontrol edilir; iptal edilmiş, tamamen veya kısmen iade edilmiş, ödemesi tamamlanmamış ya da tutarı sıfır olan siparişler gönderilmez. İndirim veya kampanya kodu kullanılması tek başına bu aktarımı başlatmaz."
+     "text": "Telefon ve WhatsApp: 0850 303 31 93 · E-posta: destek@yikat.tech · Adres: Sakızağacı Mahallesi İskele Caddesi No:15-B, 34142 Bakırköy/İstanbul"
+    },
+    {
+     "type": "part",
+     "id": "bolum-b",
+     "text": "Bölüm B: Dükkân Hizmet Koşulları"
     },
     {
      "type": "paragraph",
-     "text": "Paylaşılan sınırlı veriler; ülke koduyla standartlaştırılmış telefon numaranızın SHA-256 özet değeri, sipariş ve olay numarası, ödemenin zamanı, indirim sonrası tahsil edilen tutar, para birimi (TRY) ve eşleştirilen Meta kampanyasının kimliğidir. Telefon numaranız bu ölçüm aktarımında açık olarak gönderilmez; adınız, adresiniz, mesaj içeriğiniz ve kart bilgileriniz bu satın alma olayına eklenmez."
+     "text": "Bu koşullar, ayakkabısını Yıkat dükkânına kendisi getiren ve dükkândan kendisi teslim alan müşteri için geçerlidir. Uygulamadan ya da WhatsApp'tan verilen kuryeli siparişlere Ön Bilgilendirme ve Mesafeli Hizmet Sözleşmesi uygulanır."
+    },
+    {
+     "type": "section",
+     "id": "bolum-b-1",
+     "text": "1. Sağlayıcı"
     },
     {
      "type": "paragraph",
-     "text": "SHA-256 özetleme, telefon numarasını anonim hâle getirmez. Meta bu değeri kendi kayıtlarıyla eşleştirerek reklam ile sipariş arasındaki ilişkiyi belirleyebilir. Ölçüm; reklamın siparişe katkısını ve satın alma başına maliyeti değerlendirmek amacıyla yapılır."
+     "text": "Ahmet Kaan Evrensel (şahıs işletmesi, marka: Yıkat) · Sakızağacı Mahallesi İskele Caddesi No:15-B, 34142 Bakırköy/İstanbul · Vergi dairesi ve vergi kimlik no: Bakırköy V.D. · 3830369314 · Telefon ve WhatsApp: 0850 303 31 93 · E-posta: destek@yikat.tech"
+    },
+    {
+     "type": "section",
+     "id": "bolum-b-2",
+     "text": "2. Hizmet ve fiyat"
     },
     {
      "type": "paragraph",
-     "text": "WhatsApp mesajlaşma entegrasyonu kullanıma alındığında, reklamdan gelen ilk mesajla iletilen telefon numarası (wa_id), reklam tıklama kimliği (ctwa_clid), reklam kimliği ve zaman bilgisi siparişle eşleştirme için kaydedilir. Uygun mesajlaşma olaylarının ölçümünde, örneğin mağazayı ziyaret etme niyetinizi belirttiğinizde, olay türü ve zamanı ile reklam tıklama kimliği ve işletmemizin WhatsApp hesap kimliği Meta ile paylaşılır. Bu bağlantı kurulmadan mesajlaşma olayları gönderilmez; mağazada gerçekleşen satın alma, mağaza olayı olarak ölçülür."
+     "text": "2.1. Hizmet ayakkabı temizliğidir. Tamir, dikiş, yapıştırma, boyama, rötuş boyası ve çoraplık değişimi hizmete dahil değildir."
     },
     {
      "type": "paragraph",
-     "text": "Bu ölçüm verilerinin alıcısı Meta olup veriler Meta hizmetlerinin yurt dışındaki sistemlerinde işlenir. Reklam ölçümü, uygulama içi kullanım analitiği ve hizmet bildirimlerinden ayrı bir veri işleme amacıdır. Bu bilgilendirme açık rıza beyanı değildir."
+     "text": "2.2. Fiyatlar dükkânda asılı fiyat listesinde, vergiler dahil olarak yazar. Listede yazmayan bir ücret alınmaz."
     },
     {
      "type": "paragraph",
-     "text": "KVKK md. 11 kapsamındaki haklarınız ve reklam ölçümüne ilişkin bilgi, düzeltme, silme veya itiraz talepleriniz için destek@yikat.tech adresine ya da Sakızağacı Mahallesi İskele Caddesi No:15-B, 34142 Bakırköy/İstanbul adresine başvurabilirsiniz. Talebiniz en geç 30 gün içinde yanıtlanır."
+     "text": "2.3. Ödeme dükkânda yapılır; her ödeme için fiş ya da fatura verilir."
+    },
+    {
+     "type": "section",
+     "id": "bolum-b-3",
+     "text": "3. Kabul ve özel durum"
+    },
+    {
+     "type": "paragraph",
+     "text": "3.1. Çift teslim alınırken fotoğrafı çekilir (kabul fotoğrafı); işlem bitince yeniden çekilir (bitiş fotoğrafı). Fotoğraflar en az 2 yıl saklanır."
+    },
+    {
+     "type": "paragraph",
+     "text": "3.2. Tezgâhta müşteriye ayakkabıda bilinmesi gereken bir durum olup olmadığı sorulur ve yanıtı sipariş kaydına yazılır. Örnek: önceki bir yıkamada oluşan bozulma, açılmış yapışma, sökük, renk atma, boya ya da tamir görmüş bölge."
+    },
+    {
+     "type": "paragraph",
+     "text": "3.3. Müşterinin bildirmediği ve çift teslim alınırken dışarıdan görülemeyecek bir durumdan doğan zarar tazmin kapsamında değildir."
+    },
+    {
+     "type": "section",
+     "id": "bolum-b-4",
+     "text": "4. Süre"
+    },
+    {
+     "type": "paragraph",
+     "text": "4.1. Tahmini hazır olma günü sipariş sırasında söylenir ve müşteriye gönderilen sipariş mesajında yazar."
+    },
+    {
+     "type": "paragraph",
+     "text": "4.2. Özel durum varsa süre uzayabilir; yeni gün müşteriye bildirilir. Süre hiçbir hâlde 30 iş gününü geçemez. Bu süre aşılırsa müşteri sözleşmeden dönebilir ve ödediği ücret iade edilir."
+    },
+    {
+     "type": "section",
+     "id": "bolum-b-5",
+     "text": "5. Risk bildirimi"
+    },
+    {
+     "type": "paragraph",
+     "text": "Yıkat, işlemden önce ya da işlem sırasında sonucu etkileyebilecek bir risk fark ederse (örnek: çıkmayabilecek leke, renk atma ihtimali) işleme devam etmeden önce müşteriye fotoğrafla bildirir. Müşteri \"devam\" derse bildirilen riskin gerçekleşmesi tazmin kapsamında değildir. \"İşlem yapma\" derse çift işlem yapılmadan geri verilir ve ücret alınmaz."
+    },
+    {
+     "type": "section",
+     "id": "bolum-b-6",
+     "text": "6. Kusurlu iş"
+    },
+    {
+     "type": "paragraph",
+     "text": "Müşteri sonuçtan memnun kalmazsa çift ücretsiz olarak yeniden yıkanır. Müşterinin kanundan doğan diğer hakları (ücretsiz onarım, bedelden indirim, sözleşmeden dönme) saklıdır. Kusurlu işten doğan sorumluluk 2 yıldır."
+    },
+    {
+     "type": "section",
+     "id": "bolum-b-7",
+     "text": "7. Hasar ve kayıp"
+    },
+    {
+     "type": "paragraph",
+     "text": "Çift, dükkânda teslim alındığı andan müşteriye geri verildiği ana kadar Yıkat'ın sorumluluğundadır. Hasar ve kayıpta uygulanacak kurallar, tazminatın hesabı ve istenecek belgeler Ön Bilgilendirme ve Mesafeli Hizmet Sözleşmesi'nin Bölüm C'sindedir (Hasar, Kayıp ve Tazmin Kuralları). O bölüm dükkân müşterisi için de aynen geçerlidir ve bu koşulların parçasıdır."
+    },
+    {
+     "type": "section",
+     "id": "bolum-b-8",
+     "text": "8. Teslim alınmayan çift ve ödenmeyen iş"
+    },
+    {
+     "type": "paragraph",
+     "text": "8.1. Hazır olduğu müşteriye bildirilen çift, bildirim gününden itibaren 60 gün boyunca ücretsiz saklanır. Yıkat bu süre içinde en az üç kez yazılı hatırlatma yapar."
+    },
+    {
+     "type": "paragraph",
+     "text": "8.2. Müşteri 60 gün içinde çifti teslim almazsa Yıkat, çiftin teslimi ve alacağının tahsili için yasal yollara başvurabilir."
+    },
+    {
+     "type": "paragraph",
+     "text": "8.3. Ücret ödenene kadar Yıkat çifti alıkoyabilir."
+    },
+    {
+     "type": "section",
+     "id": "bolum-b-9",
+     "text": "9. Bildirimler ve kişisel veriler"
+    },
+    {
+     "type": "paragraph",
+     "text": "9.1. Müşteri telefon numarası verirse siparişle ilgili bildirimler (alındı, hazır) WhatsApp'tan gönderilir. Bu bildirimler tanıtım içermez. Dükkân müşterisine kampanya ya da tanıtım iletisi gönderilmez."
+    },
+    {
+     "type": "paragraph",
+     "text": "9.2. Numara vermek istemeyen müşteriye de hizmet verilir; sipariş adıyla kaydedilir."
+    },
+    {
+     "type": "paragraph",
+     "text": "9.3. Kişisel verilerin nasıl işlendiği Gizlilik ve KVKK Aydınlatma Metni'ndedir: www.yikat.tech/kvkk. Metnin özeti tezgâhtaki levhada yer alır."
+    },
+    {
+     "type": "paragraph",
+     "text": "9.4. Ayakkabının fotoğrafı, müşteriyi tanıtan hiçbir bilgi olmadan Yıkat'ın sosyal medya hesaplarında paylaşılabilir. Müşteri paylaşılmasını istemediğini tezgâhta ya da destek@yikat.tech adresine yazarak bildirebilir."
+    },
+    {
+     "type": "section",
+     "id": "bolum-b-10",
+     "text": "10. Şikâyet ve başvuru yolları"
+    },
+    {
+     "type": "paragraph",
+     "text": "Şikâyet dükkânda, destek@yikat.tech adresinden ya da 0850 303 31 93 numaralı hattan iletilir; en geç 14 gün içinde yanıt verilir. Uyuşmazlıkta müşteri, her yıl ilan edilen parasal sınıra kadar tüketici hakem heyetine; sınırın üzerinde ise önce arabulucuya, anlaşma olmazsa tüketici mahkemesine başvurabilir."
+    },
+    {
+     "type": "section",
+     "id": "bolum-b-11",
+     "text": "11. Koşullara erişim"
+    },
+    {
+     "type": "paragraph",
+     "text": "Bu koşullara fişteki karekoddan, müşteriye gönderilen WhatsApp sipariş mesajındaki bağlantıdan ve www.yikat.tech adresinden ulaşılır."
+    }
+   ],
+   "parts": [
+    {
+     "id": "bolum-a",
+     "letter": "a",
+     "title": "Bölüm A: Üyelik ve Uygulama Kullanımı"
+    },
+    {
+     "id": "bolum-b",
+     "letter": "b",
+     "title": "Bölüm B: Dükkân Hizmet Koşulları"
     }
    ]
   },
-  "mesafeli": {
-   "navTitle": "Mesafeli Satış",
-   "heading": "Mesafeli Satış Sözleşmesi",
-   "subtitle": "6502 sayılı Tüketicinin Korunması Hakkında Kanun ve Mesafeli Sözleşmeler Yönetmeliği uyarınca",
+  "on-bilgilendirme-ve-mesafeli-hizmet-sozlesmesi": {
+   "navTitle": "Ön Bilgilendirme ve Mesafeli Hizmet Sözleşmesi",
+   "heading": "Ön Bilgilendirme ve Mesafeli Hizmet Sözleşmesi",
+   "subtitle": "Sürüm 3.0 · Hazırlanma tarihi: 9 Aralık 2026 · Yürürlük: yayımlandığı gün",
+   "version": "3.0",
+   "date": "9 Aralık 2026",
    "blocks": [
     {
-     "type": "section",
-     "text": "1. Taraflar"
+     "type": "paragraph",
+     "text": "Bu metin, Yıkat uygulamasından ya da Yıkat'ın WhatsApp hattından verilen her ayakkabı temizliği siparişinde, ödemeden önce onaylanır. Sipariş özetindeki \"Ön Bilgilendirme ve Mesafeli Hizmet Sözleşmesi'ni okudum ve onaylıyorum.\" kutusunu işaretlediğinde aşağıdaki altı bölümün tamamını onaylamış olursun. Kutu boş gelir; işaretlemeden ödemeye geçilemez."
+    },
+    {
+     "type": "table",
+     "columns": [
+      "BÖLÜM",
+      "İÇERİK"
+     ],
+     "rows": [
+      [
+       "A",
+       "Ön Bilgilendirme Formu: siparişi onaylamadan önce bilmen gerekenler"
+      ],
+      [
+       "B",
+       "Mesafeli Hizmet Sözleşmesi"
+      ],
+      [
+       "C",
+       "Hasar, Kayıp ve Tazmin Kuralları"
+      ],
+      [
+       "D",
+       "Ücret Tablosu"
+      ],
+      [
+       "E",
+       "Teslimat, İptal ve İade"
+      ],
+      [
+       "F",
+       "Ödeme ve Güvenli Alışveriş"
+      ]
+     ]
     },
     {
      "type": "paragraph",
-     "text": "SATICI (\"Yıkat\")"
+     "text": "Önceki Ön Bilgilendirme Formu, Mesafeli Hizmet Sözleşmesi, Ek 1 (Hasar, Kayıp ve Tazmin Kuralları), Ek 2 (Ücret Tablosu), \"Teslimat, İptal ve İade\" ve \"Ödeme ve Güvenli Alışveriş\" metinlerinin yerine geçer; bu metinlerin bütün maddeleri buradadır. Bir bölümde \"madde\" denildiğinde, aksi yazmıyorsa o bölümün maddesi kastedilir."
+    },
+    {
+     "type": "part",
+     "id": "bolum-a",
+     "text": "Bölüm A: Ön Bilgilendirme Formu"
+    },
+    {
+     "type": "paragraph",
+     "text": "Bu form, siparişi onaylamadan önce bilmen gereken bilgileri içerir. Süslü parantez içindeki alanlar her siparişte o siparişin bilgileriyle dolar."
+    },
+    {
+     "type": "section",
+     "id": "bolum-a-1",
+     "text": "1. Sağlayıcı"
     },
     {
      "type": "rows",
      "rows": [
       {
-       "label": "Ünvan",
+       "label": "Ad soyad",
        "value": "Ahmet Kaan Evrensel (şahıs işletmesi)"
       },
       {
-       "label": "Adres",
-       "value": "Sakızağacı Mahallesi İskele Caddesi No:15-B, 34142 Bakırköy/İstanbul"
-      },
-      {
-       "label": "Vergi Dairesi / No",
-       "value": "Bakırköy V.D. / 3830369314"
-      },
-      {
-       "label": "MERSIS",
-       "value": "Yok (şahıs işletmesi)"
-      },
-      {
-       "label": "Telefon",
-       "value": "0850 303 31 93"
-      },
-      {
-       "label": "E-posta",
-       "value": "destek@yikat.tech"
-      },
-      {
-       "label": "Web",
-       "value": "www.yikat.tech"
-      }
-     ]
-    },
-    {
-     "type": "paragraph",
-     "text": "ALICI (\"MÜŞTERİ\")"
-    },
-    {
-     "type": "paragraph",
-     "text": "Ad-soyad, adres ve iletişim bilgileri; sipariş sırasında uygulamada belirtilen ve sipariş özetinde kayıt altına alınan bilgilerdir."
-    },
-    {
-     "type": "section",
-     "text": "2. Konu"
-    },
-    {
-     "type": "paragraph",
-     "text": "İşbu sözleşmenin konusu, Müşteri'nin Yıkat mobil uygulaması üzerinden elektronik ortamda sipariş verdiği; aşağıda nitelikleri ve satış bedeli belirtilen hizmetlerin sunulması ile tarafların KVKK ve tüketici mevzuatından doğan hak ve yükümlülüklerinin belirlenmesidir."
-    },
-    {
-     "type": "section",
-     "text": "3. Hizmetin Niteliği ve Bedeli"
-    },
-    {
-     "type": "bullets",
-     "items": [
-      "Hizmet: kapıdan alıp teslim ederek kuru temizleme, çamaşır yıkama, ütü, ayakkabı temizliği ve hacimli ürün (yorgan/battaniye vb.) yıkama hizmetleri.",
-      "Bedel: Uygulamada her hizmet için geçerli fiyatlar üzerinden hesaplanır ve tüm vergiler dâhil olarak gösterilir. Çamaşır ve kuru temizleme gibi tartı/adet/inceleme ile netleşen hizmetlerde uygulamada gösterilen tutar tahminîdir; kesin tutar, ürünler teslim alınıp tartıldığında/incelendiğinde belirlenir ve Müşteri'ye bildirilir.",
-      "Sipariş özeti (hizmet kalemleri, miktarları, tahmini/kesin tutar, sipariş numarası, alım ve teslim zaman aralıkları) bu sözleşmenin ayrılmaz ekidir."
-     ]
-    },
-    {
-     "type": "section",
-     "text": "4. Ödeme"
-    },
-    {
-     "type": "bullets",
-     "items": [
-      "Ödeme yöntemleri: kapıda nakit, kapıda kart ve uygulama üzerinden online kart ödemesi. Online kart ödemesi, iyzico (iyzi Ödeme ve Elektronik Para Hizmetleri A.Ş.) güvenli ödeme altyapısı üzerinden ve kartınızı veren bankanın 3D Secure doğrulamasıyla alınır. Kart numaranız ve CVV bilgileriniz Yıkat tarafından görülmez ve saklanmaz; bunları doğrudan iyzico'nun güvenli ödeme sayfasında girersiniz (bkz. Ödeme ve Güvenli Alışveriş).",
-      "Ön provizyon (bloke) ile ödeme: Online kart ödemesinde sipariş anında kartınızdan tahsilat yapılmaz. Sipariş tutarı kartınızda ön provizyon olarak bloke edilir; bu tutar kartınızın kullanılabilir limitinden düşer ancak hesabınızdan çıkmaz ve o anda Yıkat'a aktarılmaz.",
-      "İlk sipariş tutarının tahsili: Hizmet tamamlandığında kesin tutar, bloke edilen tutar üzerinden ve onu hiçbir şekilde aşmayacak biçimde tahsil edilir. Bloke edilen tutarın tahsil edilmeyen kısmı serbest bırakılır (bkz. İptal ve İade Koşulları §3). Ayrı ayakkabı kategori farkı ödemesinin temizlikten önce tahsil edilmesi aşağıda açıklanmıştır.",
-      "Ayakkabı kategori farkı: Fotoğraf kaydı sırasında yeni koşulları gösterilmiş çiftlerde, dükkânda kategori veya çocuk ayakkabısı seçimi farklı teyit edilirse ek tutar sipariş detayında gösterilir ve ayrıca onayınıza sunulur. Fark, o çiftin fotoğraf kaydında korunan malzeme fiyatları ve çocuk indirimi üzerinden hesaplanır; ilk siparişin fiyat ve kampanya kayıtları değiştirilmez. Bu ayrı ödeme, uygulamada onayınızla temizlikten önce tahsil edilir; ön provizyon tek başına tahsilat sayılmaz. Ana sipariş kapıda ödemeli olsa da fark uygulamadan ödenir. Onaylanmayan veya ödenmeyen çift yıkanmadan geri gönderilir. Yeni koşullar gösterilmeden oluşturulan çift kayıtlarının önceki koşulları korunur; bu çiftlerde kategori farkı Yıkat tarafından karşılanır.",
-      "Tahsil edilen tutar neden daha düşük olabilir: Bir ürününüz işleme uygun bulunmaz veya siparişinizden çıkarılırsa yalnızca kalan hizmetlerin bedeli tahsil edilir. Tahsilat tutarı bloke edilen tutarı aşamaz; daha yüksek bir tutar gerekirse bu tutar sizin ayrıca onayınızla alınır.",
-      "Online kart ödemesi, tutarı sipariş anında kesinleşen (sabit fiyatlı) hizmetlerde seçilebilir. Tartı veya inceleme ile netleşen hizmetlerde (örneğin kiloyla çamaşır) ödeme teslimde kapıda alınır.",
-      "Ödeme tamamlanmadan teslimat gerçekleştirilemezse ürünler, ödeme tamamlanana kadar Yıkat'ta muhafaza edilebilir."
-     ]
-    },
-    {
-     "type": "section",
-     "text": "5. İfa / Teslimat"
-    },
-    {
-     "type": "bullets",
-     "items": [
-      "Hizmet, Müşteri'nin uygulamada belirttiği adresten alım ve adrese teslim şeklinde, seçilen zaman aralıklarında ifa edilir.",
-      "Alım/teslim için adreste yetkili bir kişinin bulunması Müşteri'nin sorumluluğundadır; Müşteri \"alıcı\" olarak başka bir kişi belirtebilir.",
-      "Mücbir sebep, olumsuz hava koşulları, adrese ulaşılamaması veya ürünün niteliğinin hizmete uygun olmaması hâllerinde Satıcı Müşteri'yi bilgilendirir ve makul alternatif sunar."
-     ]
-    },
-    {
-     "type": "section",
-     "text": "6. Cayma Hakkı"
-    },
-    {
-     "type": "bullets",
-     "items": [
-      "Mesafeli Sözleşmeler Yönetmeliği uyarınca tüketici, kural olarak 14 gün içinde gerekçe göstermeksizin cayma hakkına sahiptir.",
-      "İstisna (önemli): Yıkat hizmetleri, Müşteri'nin onayıyla ifasına başlanan hizmetler niteliğindedir. Müşteri, ürünlerin alınması ve işleme konulmasıyla birlikte hizmetin ifasına derhâl başlanmasını talep ve kabul eder. Yönetmelik md. 15 uyarınca, ifasına başlanan/tamamlanan hizmetlerde ve niteliği gereği iade edilemeyecek (işlem görmüş) ürünlerde cayma hakkı kullanılamaz.",
-      "Kuryeyle alınacak siparişi, seçtiğiniz alım saat aralığı başlayana kadar uygulamadan ücretsiz iptal edebilirsiniz. Aralık başladıktan sonra da ürünler teslim alınana kadar uygulamadan veya 0850 303 31 93 / destek@yikat.tech üzerinden iptal isteyebilirsiniz. Bu durumda iade onaya bağlıdır. Ayrıntılar İptal ve İade Koşulları'nda yer alır."
-     ]
-    },
-    {
-     "type": "section",
-     "text": "7. Genel Hükümler"
-    },
-    {
-     "type": "bullets",
-     "items": [
-      "Müşteri, işbu sözleşmeyi ve Ön Bilgilendirme Formu'nu okuyup elektronik ortamda onayladığını kabul eder. Bu onay, siparişin Satıcı tarafından teyidi/ifası ile sözleşme kurulmuş sayılır.",
-      "Müşteri, ürünlerin niteliğine, lekelerin/eskimelerin durumuna ve üretici bakım etiketine bağlı olarak bazı sonuçların garanti edilemeyebileceğini kabul eder; Satıcı özen yükümlülüğü çerçevesinde sorumludur.",
-      "Ayıplı hizmet hâlinde Müşteri, mevzuattan doğan haklarını kullanabilir."
-     ]
-    },
-    {
-     "type": "section",
-     "text": "8. Delil Sözleşmesi"
-    },
-    {
-     "type": "paragraph",
-     "text": "6100 sayılı Hukuk Muhakemeleri Kanunu md. 193 uyarınca, Yıkat'ın elektronik kayıtları (uygulama logları, sipariş ve bildirim kayıtları) taraflar arasında kesin delil sayılır."
-    },
-    {
-     "type": "section",
-     "text": "9. Uyuşmazlıkların Çözümü"
-    },
-    {
-     "type": "paragraph",
-     "text": "Bu sözleşmeden doğan uyuşmazlıklarda Müşteri; her yıl Ticaret Bakanlığı'nca belirlenen parasal sınırlar dâhilinde Tüketici Hakem Heyetlerine, sınırı aşan uyuşmazlıklarda Tüketici Mahkemelerine başvurabilir. Müşteri, kendi yerleşim yerindeki hakem heyeti/mahkemeye başvurabilir."
-    },
-    {
-     "type": "section",
-     "text": "10. Yürürlük"
-    },
-    {
-     "type": "paragraph",
-     "text": "Müşteri'nin elektronik ortamda onayı ile yürürlüğe girer. Bir nüshası sipariş kaydı ile birlikte Müşteri'nin erişimine sunulur."
-    }
-   ]
-  },
-  "onBilgilendirme": {
-   "navTitle": "Ön Bilgilendirme",
-   "heading": "Ön Bilgilendirme Formu",
-   "subtitle": "Mesafeli Sözleşmeler Yönetmeliği md. 5 uyarınca, sipariş onayından önce sunulur",
-   "blocks": [
-    {
-     "type": "paragraph",
-     "text": "Bu form, mesafeli satış sözleşmesi kurulmadan önce sizi bilgilendirmek için sunulur. Siparişi onaylamanız, bu formu ve Mesafeli Satış Sözleşmesi'ni okuyup kabul ettiğiniz anlamına gelir."
-    },
-    {
-     "type": "section",
-     "text": "1. Satıcı"
-    },
-    {
-     "type": "rows",
-     "rows": [
-      {
-       "label": "Ünvan",
-       "value": "Ahmet Kaan Evrensel (şahıs işletmesi)"
+       "label": "Marka",
+       "value": "Yıkat (tescilli marka)"
       },
       {
        "label": "Adres",
        "value": "Sakızağacı Mahallesi İskele Caddesi No:15-B, 34142 Bakırköy/İstanbul"
       },
       {
-       "label": "Telefon",
+       "label": "Vergi dairesi ve vergi kimlik no",
+       "value": "Bakırköy V.D. · 3830369314"
+      },
+      {
+       "label": "Telefon ve WhatsApp",
        "value": "0850 303 31 93"
       },
       {
        "label": "E-posta",
        "value": "destek@yikat.tech"
-      },
-      {
-       "label": "MERSIS",
-       "value": "Yok (şahıs işletmesi)"
-      },
-      {
-       "label": "Web",
-       "value": "www.yikat.tech"
       }
      ]
     },
     {
      "type": "section",
-     "text": "2. Hizmetin Temel Nitelikleri"
-    },
-    {
-     "type": "paragraph",
-     "text": "Kapıdan alıp teslim ederek kuru temizleme, çamaşır yıkama, ütü, ayakkabı temizliği ve hacimli ürün yıkama. Sipariş kalemleriniz ve miktarları sipariş özetinde gösterilir."
-    },
-    {
-     "type": "section",
-     "text": "3. Toplam Bedel ve Ödeme"
-    },
-    {
-     "type": "bullets",
-     "items": [
-      "Tüm vergiler dâhil tutar uygulamada gösterilir. Tartı/inceleme ile netleşen hizmetlerde gösterilen tutar tahminîdir; kesin tutar ürün teslim alınınca belirlenir.",
-      "Ödeme: kapıda nakit, kapıda kart veya uygulamadan online kart. Online kart ödemesinde sipariş anında tahsilat yapılmaz; tutar kartınızda ön provizyon olarak bloke edilir ve hizmet tamamlanınca, bloke edilen tutarı aşmamak üzere kesin tutar tahsil edilir. Ödeme iyzico güvenli ödeme altyapısı ve 3D Secure ile alınır; kart bilgileriniz Yıkat'ta saklanmaz. Online kart ödemesi sabit fiyatlı hizmetlerde seçilebilir. Ayrıntı: Ödeme ve Güvenli Alışveriş ile İptal ve İade Koşulları.",
-      "Ayakkabı kategori farkı: Fotoğraf kaydı sırasında yeni koşulları gösterilmiş çiftlerde, dükkânda kategori veya çocuk ayakkabısı seçimi farklı teyit edilirse ek tutar sipariş detayında gösterilir ve ayrıca onayınıza sunulur. Fark, o çiftin fotoğraf kaydında korunan malzeme fiyatları ve çocuk indirimi üzerinden hesaplanır; ilk siparişin fiyat ve kampanya kayıtları değiştirilmez. Bu ayrı ödeme, uygulamada onayınızla temizlikten önce tahsil edilir; ön provizyon tek başına tahsilat sayılmaz. Ana sipariş kapıda ödemeli olsa da fark uygulamadan ödenir. Onaylanmayan veya ödenmeyen çift yıkanmadan geri gönderilir. Yeni koşullar gösterilmeden oluşturulan çift kayıtlarının önceki koşulları korunur; bu çiftlerde kategori farkı Yıkat tarafından karşılanır.",
-      "Ek teslimat ücreti varsa sipariş özetinde ayrıca belirtilir."
-     ]
-    },
-    {
-     "type": "section",
-     "text": "4. İfa / Teslimat"
-    },
-    {
-     "type": "paragraph",
-     "text": "Hizmet, belirttiğiniz adresten alım ve adrese teslim ile seçtiğiniz zaman aralıklarında ifa edilir. Teslimat hizmet bölgeleriyle sınırlıdır (İstanbul, genişlemekte)."
-    },
-    {
-     "type": "section",
-     "text": "5. Cayma Hakkı ve İstisnası"
-    },
-    {
-     "type": "bullets",
-     "items": [
-      "Kural olarak 14 gün içinde cayma hakkınız vardır.",
-      "Ancak Yıkat hizmetleri, onayınızla ifasına derhâl başlanan hizmetlerdir; ürünleriniz teslim alınıp işleme konulduğunda (Yönetmelik md. 15) cayma hakkı kullanılamaz. Kuryeyle alınacak siparişi, seçtiğiniz alım saat aralığı başlayana kadar uygulamadan ücretsiz iptal edebilirsiniz. Aralık başladıktan sonra da ürünler teslim alınana kadar uygulamadan veya 0850 303 31 93 / destek@yikat.tech üzerinden iptal isteyebilirsiniz. Bu durumda iade onaya bağlıdır. Ayrıntılar İptal ve İade Koşulları'nda yer alır."
-     ]
-    },
-    {
-     "type": "section",
-     "text": "6. Şikâyet ve Uyuşmazlık"
-    },
-    {
-     "type": "paragraph",
-     "text": "Şikâyetlerinizi 0850 303 31 93 / destek@yikat.tech üzerinden iletebilirsiniz. Uyuşmazlıklarda parasal sınırlara göre Tüketici Hakem Heyeti veya Tüketici Mahkemesi'ne başvurabilirsiniz."
-    },
-    {
-     "type": "section",
-     "text": "7. Kayıt"
-    },
-    {
-     "type": "paragraph",
-     "text": "Bu form ve onayınız, sipariş kaydıyla birlikte saklanır ve uygulamadan erişiminize sunulur."
-    }
-   ]
-  },
-  "iptalIade": {
-   "navTitle": "İptal ve İade",
-   "heading": "İptal ve İade Koşulları",
-   "blocks": [
-    {
-     "type": "paragraph",
-     "text": "Bu metin, Yıkat siparişlerinin iptali ve (online kart ödemelerinde) iade süreçlerini açıklar. Mesafeli Satış Sözleşmesi'nin ayrılmaz bir parçasıdır."
-    },
-    {
-     "type": "section",
-     "text": "1. Sipariş İptali"
-    },
-    {
-     "type": "bullets",
-     "items": [
-      "Alım yapılmadan önce: Kuryeyle alınacak siparişinizi seçtiğiniz alım saat aralığı başlayana kadar, dükkâna bırakacağınız siparişinizi oluşturduktan sonraki 30 dakika içinde uygulamadan ücretsiz iptal edebilirsiniz; ödediğiniz tutar kartınıza otomatik iade edilir. Bu süreden sonra ve ürünleriniz henüz teslim alınmadan önce de uygulamadan veya 0850 303 31 93 / destek@yikat.tech üzerinden iptal edebilirsiniz; kuryeyle alınacak siparişte bu durumda iade onayla yapılır ve kurye yola çıktıysa kurye ücreti iadeden düşülür.",
-      "Kurye sizi bulamazsa: Kurye adresinize geldiği hâlde size ulaşamazsa ve siparişinizi iptal etmezseniz kurye ücreti, size gönderilen bir ödeme bağlantısıyla kartla ödenmek üzere istenebilir.",
-      "Hizmete başlandıktan sonra: Ürünleriniz teslim alınıp işleme konulduktan sonra hizmetin ifasına başlanmış sayılır; bu aşamadan sonra iptal/cayma kural olarak mümkün değildir (bkz. Cayma Hakkı). Tamamlanan iş için ücret tahsil edilir."
-     ]
-    },
-    {
-     "type": "section",
-     "text": "2. Cayma Hakkı"
-    },
-    {
-     "type": "bullets",
-     "items": [
-      "Mesafeli Sözleşmeler Yönetmeliği uyarınca kural olarak 14 gün içinde cayma hakkınız vardır.",
-      "İstisna: Yıkat hizmetleri, onayınızla ifasına derhâl başlanan hizmetlerdir; ürünleriniz teslim alınıp işleme konulduğunda (Yönetmelik md. 15) cayma hakkı kullanılamaz. Ayrıntı: Mesafeli Satış Sözleşmesi §6."
-     ]
-    },
-    {
-     "type": "section",
-     "text": "3. İade (Online Kart Ödemelerinde)"
-    },
-    {
-     "type": "bullets",
-     "items": [
-      "İade her zaman ödemenin yapıldığı karta yapılır; başka bir hesaba/karta veya nakit olarak yapılmaz.",
-      "Ön provizyon (bloke) modeli: sipariş anında tutar kartınızda bloke edilir; sipariş hizmete başlanmadan iptal edilirse bloke serbest bırakılır (tahsilat olmaz); hizmet tamamlanınca kesin tutar (blokeyi aşmayacak şekilde) tahsil edilir; bloke edilen tutarın kesin tutarı aşan kısmı serbest kalır.",
-      "Ayakkabı kategori farkı: Fotoğraf kaydı sırasında yeni koşulları gösterilmiş çiftlerde, dükkânda kategori veya çocuk ayakkabısı seçimi farklı teyit edilirse ek tutar sipariş detayında gösterilir ve ayrıca onayınıza sunulur. Fark, o çiftin fotoğraf kaydında korunan malzeme fiyatları ve çocuk indirimi üzerinden hesaplanır; ilk siparişin fiyat ve kampanya kayıtları değiştirilmez. Bu ayrı ödeme, uygulamada onayınızla temizlikten önce tahsil edilir; ön provizyon tek başına tahsilat sayılmaz. Ana sipariş kapıda ödemeli olsa da fark uygulamadan ödenir. Onaylanmayan veya ödenmeyen çift yıkanmadan geri gönderilir. Yeni koşullar gösterilmeden oluşturulan çift kayıtlarının önceki koşulları korunur; bu çiftlerde kategori farkı Yıkat tarafından karşılanır.",
-      "Kategori farkı nedeniyle yıkanmadan geri gönderilen çiftin ilk siparişte o çifte düşen indirimli hizmet bedeli, henüz tahsil edilmemişse alınacak tutardan düşülür; tahsil edilmişse iade süreci başlatılır. Ayrı kategori farkı ödemesinin blokesinin çözülmesi veya tahsil edilmiş farkın iadesi ayrı takip edilir. İlk hizmet bedeli nakit veya kart ile dükkânda/teslimde alınmışsa geri ödeme ekip tarafından takip edilip kaydedilir. Ödeme ve iade kontrolü tamamlanmadan çift geri gönderime hazır sayılmaz; geri gönderime hazır durumu, müşteriye teslim edildiği anlamına gelmez.",
-      "Blokenin süresi: Bir ön provizyon, kartınızı veren bankanın belirlediği süre boyunca geçerlidir. Bu süre içinde tahsilat yapılmazsa bloke kendiliğinden çözülür; böyle bir durumda hizmetin bedeli için sizinle iletişime geçilir.",
-      "Kısmi iade / fark iadesi: tahsil edilen tutarda sonradan bir düzeltme gerekirse, fark aynı karta iade edilir.",
-      "İade süresi: iade talebinizin onaylanmasının ardından tutar, bankanız/kart kuruluşunuzun süreçlerine bağlı olarak genellikle birkaç iş günü içinde kartınıza yansır. Yansıma süresi Yıkat'ın kontrolü dışında olup bankanıza bağlıdır.",
-      "İade işlemleri iyzico ödeme altyapısı üzerinden gerçekleştirilir."
-     ]
-    },
-    {
-     "type": "section",
-     "text": "4. Kapıda Ödeme (Nakit / Kart) Siparişleri"
-    },
-    {
-     "type": "paragraph",
-     "text": "Kapıda ödemeli siparişlerde ilk hizmet bedeli teslimde alınır; hizmete başlanmadan iptal edilen hizmetin bedeli tahsil edilmez. Ayrı onaylanan ayakkabı kategori farkı ise ana sipariş kapıda ödemeli olsa da uygulamadan temizlikten önce tahsil edilir. Bu fark nedeniyle yıkanmadan iade istendiğinde ilk hizmet bedeli ve ayrı fark ödemesi yukarıdaki kurallara göre ayrı ayrı değerlendirilir."
-    },
-    {
-     "type": "section",
-     "text": "5. Ayıplı Hizmet, Hasar/Kayıp ve Yeniden Yıkama"
-    },
-    {
-     "type": "paragraph",
-     "text": "Hizmetin ayıplı olması hâlinde tüketici, 6502 sayılı Kanun'dan doğan haklarını (yenileme, bedel iadesi vb.) kullanabilir. Ürünün niteliği, mevcut leke/yıpranma ve üretici bakım etiketine bağlı bazı sonuçlar garanti edilemeyebilir; Yıkat özen yükümlülüğü çerçevesinde sorumludur."
-    },
-    {
-     "type": "bullets",
-     "items": [
-      "Hasar/kayıp bildirimi: teslimden itibaren 48 saat içinde. İnceleme, kanıt ve tazminat üst sınırı dâhil ayrıntılar: Üyelik ve Kullanım Koşulları §7.",
-      "Memnun değilseniz: 24 saat içinde ücretsiz yeniden işleme (Kullanım Koşulları §8)."
-     ]
-    },
-    {
-     "type": "section",
-     "text": "6. Teslim Alınan Ürünlerin İadesi ve Lojistik Bedeli"
-    },
-    {
-     "type": "bullets",
-     "items": [
-      "Ürünler teslim alındıktan sonra, işleme başlanmadan iptal edilirse veya ürün işlemeye uygun bulunmazsa ürünler size iade edilir.",
-      "Bu durumda, uygulamada sipariş öncesi gösterilen makul bir alım/iade lojistik bedeli tahsil edilebilir. (Bu bedel, teslimat anında adreste bulunulamaması nedeniyle uygulanabilecek tekrar teslimat bedelinden farklıdır — bkz. Kullanım Koşulları §4.)"
-     ]
-    },
-    {
-     "type": "section",
-     "text": "7. Talep ve İletişim"
-    },
-    {
-     "type": "paragraph",
-     "text": "İptal/iade taleplerinizi uygulama üzerinden veya 0850 303 31 93 / destek@yikat.tech ile iletebilirsiniz. Uyuşmazlıklarda parasal sınırlara göre Tüketici Hakem Heyeti veya Tüketici Mahkemesi'ne başvurabilirsiniz."
-    }
-   ]
-  },
-  "teslimat": {
-   "navTitle": "Teslimat",
-   "heading": "Teslimat",
-   "blocks": [
-    {
-     "type": "paragraph",
-     "text": "Yıkat hizmetlerinde teslimat; ürünlerin belirttiğiniz adresten teslim alınması ve işlem sonrası aynı adrese teslim edilmesi şeklinde gerçekleşir. Aşağıdaki koşullar, Mesafeli Satış Sözleşmesi’nin “İfa / Teslimat” bölümünün aynısıdır."
-    },
-    {
-     "type": "bullets",
-     "items": [
-      "Hizmet, Müşteri'nin uygulamada belirttiği adresten alım ve adrese teslim şeklinde, seçilen zaman aralıklarında ifa edilir.",
-      "Alım/teslim için adreste yetkili bir kişinin bulunması Müşteri'nin sorumluluğundadır; Müşteri \"alıcı\" olarak başka bir kişi belirtebilir.",
-      "Mücbir sebep, olumsuz hava koşulları, adrese ulaşılamaması veya ürünün niteliğinin hizmete uygun olmaması hâllerinde Satıcı Müşteri'yi bilgilendirir ve makul alternatif sunar."
-     ]
-    }
-   ]
-  },
-  "kvkk": {
-   "navTitle": "KVKK Aydınlatma",
-   "heading": "KVKK Aydınlatma Metni",
-   "subtitle": "6698 sayılı Kişisel Verilerin Korunması Kanunu (\"KVKK\") kapsamında · Güncelleme: 9 Aralık 2026",
-   "blocks": [
-    {
-     "type": "section",
-     "text": "1. Veri Sorumlusu"
-    },
-    {
-     "type": "paragraph",
-     "text": "Kişisel verileriniz, veri sorumlusu sıfatıyla aşağıdaki kuruluş tarafından işlenmektedir:"
-    },
-    {
-     "type": "rows",
-     "rows": [
-      {
-       "label": "Ünvan",
-       "value": "Ahmet Kaan Evrensel (şahıs işletmesi) (\"Yıkat\")"
-      },
-      {
-       "label": "Adres",
-       "value": "Sakızağacı Mahallesi İskele Caddesi No:15-B, 34142 Bakırköy/İstanbul"
-      },
-      {
-       "label": "MERSIS No",
-       "value": "Yok (şahıs işletmesi)"
-      },
-      {
-       "label": "Telefon",
-       "value": "0850 303 31 93"
-      },
-      {
-       "label": "E-posta",
-       "value": "destek@yikat.tech"
-      },
-      {
-       "label": "Uygulama/Web",
-       "value": "Yıkat mobil uygulaması / www.yikat.tech"
-      }
-     ]
-    },
-    {
-     "type": "section",
-     "text": "Ayakkabı Fotoğrafları"
-    },
-    {
-     "type": "paragraph",
-     "text": "Her ayakkabı çifti için siparişte çektiğiniz fotoğraf ile dükkânda kabul ve bitişte çekilen fotoğraflar, gelen çifti eşleştirmek ve hizmet aşamalarını size göstermek için sipariş kaydına bağlanır. Fotoğrafları yalnızca siz ve siparişinizi hazırlamaya yetkili ekip görebilir; özel depolamada tutulur."
-    },
-    {
-     "type": "paragraph",
-     "text": "Sizin çektiğiniz fotoğraf teslimden 30 gün sonra silinir. Dükkânın kabul ve bitiş fotoğrafları sipariş kaydında kalır. Hesap silme ve anonimleştirme işlemi bu fotoğrafların dosyalarını da kapsar."
-    },
-    {
-     "type": "paragraph",
-     "text": "Önce/sonra paylaşımı isteğe bağlıdır ve siparişte ayrı, önceden işaretlenmemiş bir kutuyla onaylanır. Yalnızca dükkânda çekilen kabul ve bitiş fotoğrafları paylaşım için seçilebilir; sizin çektiğiniz fotoğraf paylaşılmaz. Paylaşım iznini geri çekmek için destek@yikat.tech adresine yazabilirsiniz."
-    },
-    {
-     "type": "section",
-     "text": "2. İşlenen Kişisel Veriler"
-    },
-    {
-     "type": "paragraph",
-     "text": "Yıkat hizmetlerini sunmak için aşağıdaki kişisel verileriniz işlenir:"
-    },
-    {
-     "type": "bullets",
-     "items": [
-      "Kimlik: ad, soyad (e-posta ile giriş yaparsanız kendiniz iletirsiniz; Google veya Apple ile giriş yapmayı seçerseniz ilgili sağlayıcıdan tarafımıza aktarılır).",
-      "İletişim: e-posta adresi, telefon numarası; teslimat için belirttiğiniz alıcı adı ve telefonu.",
-      "Müşteri/işlem: sipariş geçmişi ve içeriği, sipariş notları, seçilen ödeme yöntemi (kapıda nakit, kapıda kart veya online kart), online kart ödemelerinde ödeme sonucu ve maskelenmiş kart bilgisi (son 4 hane / kart markası — tam kart numarası ve CVV ASLA tutulmaz), sipariş tutarı, davet (referans) kodu ve davet ilişkisi, sipariş puanı ve değerlendirmeniz.",
-      "Konum/adres: teslimat adresiniz (açık adres, kat, kapı/zil kodu, adres tarifi ve bağlı olduğu hizmet bölgesi) ile bu adresten üretilen yaklaşık konum koordinatı (enlem/boylam). Koordinat, adresi doğru hizmet bölgesine ve size en yakın iş ortağına yönlendirmek için adres metninizden hesaplanır ve adres kaydınızla birlikte saklanır (bkz. §6 — çeviriyi OpenStreetMap / Nominatim yapar). İzin verirseniz, adres formunu hızlı doldurmak için cihazınızın anlık konumu yalnızca o an kullanılır (yalnızca uygulama açıkken / \"kullanırken\"); cihazın anlık konum koordinatı bize gönderilmez ve saklanmaz, yalnızca işletim sisteminizin ürettiği adres metni forma yazılır. Konum izni isteğe bağlıdır; izin vermeseniz de adresi elle girebilirsiniz.",
-      "İşlem güvenliği / cihaz: giriş için üretilen tek kullanımlık kod kayıtları, Google veya Apple ile giriş yapmayı seçerseniz ilgili sağlayıcının o hesap için ürettiği kullanıcı kimliği, anlık bildirim (push) için cihaz bildirim anahtarı, online kart ödemesi başlatıldığında ödeme isteğinin geldiği IP adresi, uygulama kullanımına ilişkin teknik log kayıtları.",
-      "Kullanım ve hata kayıtları: sipariş akışındaki adımlara ilişkin sınırlı sayıda kullanım olayı (takma adlı kullanıcı kimliğiyle; olayla birlikte sipariş numarası da gönderilir) ile uygulamada hata oluştuğunda üretilen teknik hata izi ve cihaz/uygulama sürümü bilgisi. Ayrıntı: Gizlilik Politikası §4."
-     ]
-    },
-    {
-     "type": "note",
-     "text": "Özel nitelikli kişisel veri (sağlık, din, biyometrik vb.) toplanmaz."
-    },
-    {
-     "type": "section",
-     "text": "3. Kişisel Verilerin İşlenme Amaçları"
-    },
-    {
-     "type": "bullets",
-     "items": [
-      "Üyelik oluşturma, kimlik doğrulama (e-posta ile tek kullanımlık kod, e-posta ve şifre ya da tercih ederseniz Google veya Apple ile giriş) ve hesabınızın yönetimi,",
-      "Siparişin alınması, kapıdan teslim alma–teslim etme süreçlerinin planlanması ve yürütülmesi, ilgili kuru temizleme iş ortağına yönlendirilmesi,",
-      "Ödeme ve faturalandırma işlemleri,",
-      "Sipariş durumu, teslimat ve hizmete ilişkin bilgilendirme/bildirimlerin gönderilmesi,",
-      "Müşteri destek taleplerinin karşılanması, şikâyet ve uyuşmazlıkların çözümü,",
-      "Davet (referans) kampanyasının ve kampanya/indirimlerin yürütülmesi,",
-      "Hizmet kalitesinin ölçülmesi ve iyileştirilmesi (değerlendirme/puanlama; uygulama içi kullanım analitiği ve hata/çökme kayıtları),",
-      "Yasal yükümlülüklerin (vergi, tüketici mevzuatı, saklama) yerine getirilmesi ve hukuki taleplere karşı savunma."
-     ]
-    },
-    {
-     "type": "section",
-     "text": "4. İşlemenin Hukuki Sebepleri (KVKK md. 5)"
-    },
-    {
-     "type": "bullets",
-     "items": [
-      "Sözleşmenin kurulması/ifası (md. 5/2-c): sipariş, teslimat ve ödeme süreçleri.",
-      "Hukuki yükümlülük (md. 5/2-ç): vergi/fatura ve mevzuattan doğan saklama.",
-      "Meşru menfaat (md. 5/2-f): hizmet güvenliği, dolandırıcılığın önlenmesi, hizmetin iyileştirilmesi — uygulama içi kullanım analitiği ve hata/çökme kayıtları dâhil (ölçülü olarak).",
-      "Bir hakkın tesisi/korunması (md. 5/2-e): uyuşmazlık ve taleplere karşı savunma.",
-      "Açık rıza (md. 5/1): yalnızca rızaya bağlı işlemler için. Mobil uygulamada ticari elektronik ileti/pazarlama bildirimi göndermiyoruz; bu işleme başladığında rızanız uygulama içinde ayrıca ve açıkça istenir, kayda alınır ve dilediğiniz zaman geri alabilirsiniz. Kart saklama kullanıma açıktır: kartınızı kaydetmeyi ödeme sırasında iyzico'nun ödeme sayfasında siz seçersiniz; bu seçenek hiçbir zaman önceden işaretli gelmez. Ayrıntı: Açık Rıza Metni ve Kart Saklama Metni. Mağaza kampanyalarına ilişkin reklam ölçümü §10'da ayrıca açıklanır."
-     ]
-    },
-    {
-     "type": "section",
-     "text": "5. Toplama Yöntemi"
-    },
-    {
-     "type": "paragraph",
-     "text": "Kişisel verileriniz; Yıkat mobil uygulaması üzerinden (kayıt, adres ekleme, sipariş oluşturma, destek) tamamen veya kısmen otomatik yollarla, doğrudan sizden toplanır. Google veya Apple ile giriş yapmayı seçerseniz, ad-soyad ve e-posta bilgileriniz bu yöndeki seçiminiz üzerine ilgili sağlayıcıdan otomatik yolla tarafımıza aktarılır."
-    },
-    {
-     "type": "section",
-     "text": "6. Kişisel Verilerin Aktarılması"
-    },
-    {
-     "type": "paragraph",
-     "text": "Yurt içi aktarım: Hizmetin ifası amacıyla sınırlı olarak;"
-    },
-    {
-     "type": "bullets",
-     "items": [
-      "Kuru temizleme iş ortakları: kuru temizleme siparişlerinde ilgili bölgenin iş ortağına yalnızca bölge, sipariş kalemleri ve zaman aralıkları iletilir. Adınız, telefonunuz ve açık adresiniz iş ortağıyla paylaşılmaz.",
-      "Ayakkabı hizmetini hazırlamakla görevlendirilen dükkân: çiftleri eşleştirmek ve hizmeti doğrulamak için sipariş kalemleri, kategorileri ve çift fotoğrafları; paketleme ve dönüş poşeti etiketi için alıcı adı, sipariş kodu ve çift sayısı paylaşılır.",
-      "Ödeme hizmeti sağlayıcısı (online kart): Online kart ile ödemeyi seçtiğinizde ad-soyadınız, e-posta adresiniz, telefon numaranız, sipariş adresiniz, IP adresiniz ile sipariş numaranız ve tutarı; ödemenin gerçekleştirilmesi, ödemenin doğrulanması ve dolandırıcılığın önlenmesi amacıyla iyzico (iyzi Ödeme ve Elektronik Para Hizmetleri A.Ş.) ile paylaşılır. Kart numaranız ve CVV Yıkat'a hiçbir aşamada ulaşmaz; bu bilgiler iyzico'nun PCI DSS sertifikalı altyapısında işlenir. Kartınızı kaydetmeyi seçerseniz kartınız iyzico'da saklanır; kayıtlı kartınızın silinmesini destek@yikat.tech adresine yazarak isteyebilirsiniz.",
-      "Yetkili kamu kurum ve kuruluşlarına, mevzuat gereği talep hâlinde."
-     ]
-    },
-    {
-     "type": "paragraph",
-     "text": "Yurt dışına aktarım (KVKK md. 9): Yıkat'ın veritabanı ve uygulama altyapısı Supabase (sunucular Almanya / Frankfurt) üzerinde barındırılır; e-posta gönderimi Resend, anlık bildirim altyapısı Expo hizmetleri ile sağlanır. Bunlara ek olarak uygulama içi kullanım analitiği PostHog (sunucular AB — Frankfurt, Almanya) ve hata/çökme kayıtları Sentry (sunucular Almanya) tarafından işlenir. Google veya Apple ile giriş yapmayı seçerseniz, giriş adımı Google (İrlanda/ABD) veya Apple (İrlanda/ABD) üzerinden yürütülür ve bu sağlayıcılardan ad-soyadınız, e-posta adresiniz ile kullanıcı kimliğiniz tarafımıza aktarılır. Bu nedenle bazı verileriniz yurt dışındaki bu hizmet sağlayıcıların sunucularında işlenebilir. Ödeme kuruluşumuz iyzico Türkiye'de yerleşiktir; bu kuruluşa yapılan ödeme aktarımı yurt içindedir. Mağaza kampanyalarındaki Meta reklam ölçümü, sipariş tutarı dâhil paylaşılan veriler ve yurt dışı aktarımı için bkz. §10."
-    },
-    {
-     "type": "paragraph",
-     "text": "Ayrıca, kaydettiğiniz bir adresi hizmet bölgesine ve en yakın iş ortağına yönlendirebilmek için adres metniniz (açık adres ve il) yaklaşık koordinata çevrilmek üzere OpenStreetMap / Nominatim servisine (OpenStreetMap Foundation — Birleşik Krallık) sorgu olarak iletilir. Bu sorguda adınız, telefonunuz, kapı/zil kodunuz, sipariş bilgileriniz ve hesap bilgileriniz yer almaz."
-    },
-    {
-     "type": "paragraph",
-     "text": "Bu aktarımlar, KVKK md. 9'da öngörülen şartlara (yeterli koruma bulunan ülke veya uygun güvenceler) uygun olarak gerçekleştirilir; açık rızaya dayandırılmaz."
-    },
-    {
-     "type": "section",
-     "text": "7. Saklama Süreleri"
-    },
-    {
-     "type": "bullets",
-     "items": [
-      "Kişisel verileriniz, işleme amacının gerektirdiği süre boyunca ve ilgili mevzuattaki zamanaşımı/saklama süreleri kadar saklanır.",
-      "Hesabınızı sildiğinizde: talebiniz alınır, yaklaşık 30 günlük bekleme/iptal penceresinin ardından kişisel verileriniz anonimleştirilir. Vergi ve ticaret mevzuatı gereği faturaya/işleme esas kayıtlar, ilgili yasal saklama süresi (10 yıla kadar) boyunca saklanır; bu süre sonunda silinir/yok edilir."
-     ]
-    },
-    {
-     "type": "section",
-     "text": "8. İlgili Kişi Olarak Haklarınız (KVKK md. 11)"
-    },
-    {
-     "type": "paragraph",
-     "text": "Veri sorumlusuna başvurarak; kişisel verinizin işlenip işlenmediğini öğrenme, işlenmişse buna ilişkin bilgi talep etme, işlenme amacını ve amacına uygun kullanılıp kullanılmadığını öğrenme, yurt içi/yurt dışı aktarıldığı üçüncü kişileri bilme, eksik/yanlış işlenmişse düzeltilmesini, şartları oluştuğunda silinmesini/yok edilmesini ve bunların aktarıldığı üçüncü kişilere bildirilmesini isteme, işlenen verilerin münhasıran otomatik sistemlerle analizi sonucu aleyhinize bir sonucun ortaya çıkmasına itiraz etme ve kanuna aykırı işleme nedeniyle zararınızın giderilmesini talep etme haklarına sahipsiniz."
-    },
-    {
-     "type": "section",
-     "text": "9. Başvuru"
-    },
-    {
-     "type": "paragraph",
-     "text": "Haklarınızı kullanmak için \"KVKK İlgili Kişi Başvuru Formu\"nu doldurarak; Sakızağacı Mahallesi İskele Caddesi No:15-B, 34142 Bakırköy/İstanbul adresine yazılı olarak veya destek@yikat.tech e-posta adresine iletebilirsiniz. Başvurunuz, talebin niteliğine göre en geç 30 gün içinde sonuçlandırılır. Uygulama içinden hesap silme talebinizi doğrudan iletebilirsiniz."
-    },
-    {
-     "type": "section",
-     "text": "10. Mağaza Kampanyalarının Reklam Ölçümü"
-    },
-    {
-     "type": "paragraph",
-     "text": "Meta reklamlarının mağaza satışlarına katkısını ölçmek için satın alma olayları Meta ile paylaşılır. Bu aktarım yalnızca, sipariş kaynağı Meta reklamı olarak kaydedilmiş, ilgili Meta kampanyasıyla açıkça eşleştirilmiş ve ödemesi tamamlanmış mağaza siparişleri için yapılır. Veriler gönderilmeden önce siparişin durumu tekrar kontrol edilir; iptal edilmiş, tamamen veya kısmen iade edilmiş, ödemesi tamamlanmamış ya da tutarı sıfır olan siparişler gönderilmez. İndirim veya kampanya kodu kullanılması tek başına bu aktarımı başlatmaz."
-    },
-    {
-     "type": "paragraph",
-     "text": "Paylaşılan sınırlı veriler; ülke koduyla standartlaştırılmış telefon numaranızın SHA-256 özet değeri, sipariş ve olay numarası, ödemenin zamanı, indirim sonrası tahsil edilen tutar, para birimi (TRY) ve eşleştirilen Meta kampanyasının kimliğidir. Telefon numaranız bu ölçüm aktarımında açık olarak gönderilmez; adınız, adresiniz, mesaj içeriğiniz ve kart bilgileriniz bu satın alma olayına eklenmez."
-    },
-    {
-     "type": "paragraph",
-     "text": "SHA-256 özetleme, telefon numarasını anonim hâle getirmez. Meta bu değeri kendi kayıtlarıyla eşleştirerek reklam ile sipariş arasındaki ilişkiyi belirleyebilir. Ölçüm; reklamın siparişe katkısını ve satın alma başına maliyeti değerlendirmek amacıyla yapılır."
-    },
-    {
-     "type": "paragraph",
-     "text": "WhatsApp mesajlaşma entegrasyonu kullanıma alındığında, reklamdan gelen ilk mesajla iletilen telefon numarası (wa_id), reklam tıklama kimliği (ctwa_clid), reklam kimliği ve zaman bilgisi siparişle eşleştirme için kaydedilir. Uygun mesajlaşma olaylarının ölçümünde, örneğin mağazayı ziyaret etme niyetinizi belirttiğinizde, olay türü ve zamanı ile reklam tıklama kimliği ve işletmemizin WhatsApp hesap kimliği Meta ile paylaşılır. Bu bağlantı kurulmadan mesajlaşma olayları gönderilmez; mağazada gerçekleşen satın alma, mağaza olayı olarak ölçülür."
-    },
-    {
-     "type": "paragraph",
-     "text": "Bu ölçüm verilerinin alıcısı Meta olup veriler Meta hizmetlerinin yurt dışındaki sistemlerinde işlenir. Reklam ölçümü, uygulama içi kullanım analitiği ve hizmet bildirimlerinden ayrı bir veri işleme amacıdır. Bu bilgilendirme açık rıza beyanı değildir."
-    },
-    {
-     "type": "paragraph",
-     "text": "KVKK md. 11 kapsamındaki haklarınız ve reklam ölçümüne ilişkin bilgi, düzeltme, silme veya itiraz talepleriniz için destek@yikat.tech adresine ya da Sakızağacı Mahallesi İskele Caddesi No:15-B, 34142 Bakırköy/İstanbul adresine başvurabilirsiniz. Talebiniz en geç 30 gün içinde yanıtlanır."
-    }
-   ]
-  },
-  "kullanim": {
-   "navTitle": "Kullanım Koşulları",
-   "heading": "Üyelik ve Kullanım Koşulları",
-   "blocks": [
-    {
-     "type": "paragraph",
-     "text": "Yıkat mobil uygulamasını (\"Uygulama\") kullanarak bu koşulları kabul etmiş olursunuz. Hizmet sağlayıcı: Ahmet Kaan Evrensel (şahıs işletmesi) (\"Yıkat\") · Sakızağacı Mahallesi İskele Caddesi No:15-B, 34142 Bakırköy/İstanbul · destek@yikat.tech · 0850 303 31 93."
-    },
-    {
-     "type": "section",
-     "text": "1. Üyelik ve Hesap"
-    },
-    {
-     "type": "bullets",
-     "items": [
-      "Hizmeti kullanmak için 18 yaşını doldurmuş olmanız gerekir.",
-      "Kayıt ve girişte verdiğiniz bilgilerin doğru ve güncel olmasından siz sorumlusunuz.",
-      "Girişi e-posta adresinize gönderilen tek kullanımlık kodla, belirlediğiniz şifreyle veya dilerseniz Google ya da Apple hesabınızla yapabilirsiniz. Hangi yöntemi seçerseniz seçin, hesabınızın ve o hesaba erişiminizin güvenliği sizin sorumluluğunuzdadır."
-     ]
-    },
-    {
-     "type": "section",
+     "id": "bolum-a-2",
      "text": "2. Hizmet"
     },
     {
-     "type": "bullets",
-     "items": [
-      "Yıkat, kapıdan alıp teslim ederek kuru temizleme, çamaşır yıkama, ütü, ayakkabı temizliği ve hacimli ürün yıkama hizmetleri sunar. Hizmet, belirtilen hizmet bölgeleriyle sınırlıdır.",
-      "Kuru temizleme siparişleri, ilgili bölgedeki iş ortağı kuru temizlemeciler tarafından ifa edilebilir; Yıkat bu süreçte koordinasyon ve özen yükümlülüğünü üstlenir.",
-      "Hizmet, makul özen ve beceriyle, iyi sektör uygulamalarına uygun olarak sunulur."
-     ]
-    },
-    {
-     "type": "section",
-     "text": "3. Ürünlerin Uygunluğu, Bakım Etiketi ve Uygun Olmayan Ürünler"
-    },
-    {
-     "type": "bullets",
-     "items": [
-      "Yıkamaya/temizliğe verdiğiniz ürünlerin hizmete uygun olduğunu ve üretici bakım etiketinin üzerinde bulunduğunu kabul edersiniz. İşlem, bakım etiketindeki talimatlara göre yapılır.",
-      "Etiketsiz, yanlış etiketli veya özel işlem gerektiren (deri, süet, ipek, kaşmir, kürk, tül vb.) ürünler ile hasarlı/aşınmış/lekeli ürünlerde sonuç garanti edilemez; bu tür ürünler, onayınızla ve sorumluluğu size ait olmak üzere işleme alınabilir.",
-      "Ürünlerin cebinde/üzerinde yabancı cisim (iğne, bozuk para, kalem, takı, kart vb.) bırakmayın. Bu tür cisimlerden doğan zararlardan (ürüne veya içindeki eşyaya) Yıkat sorumlu değildir; kaybolan değerli eşyalar iade edilmeyebilir.",
-      "Hizmet kapsamı dışı / tehlikeli ürünleri vermeyin. Yıkat, uygun olmadığını değerlendirdiği bir ürünü işleme almayı reddedip iade edebilir."
-     ]
-    },
-    {
-     "type": "section",
-     "text": "4. Ürünlerin Teslim Alınması, Teslimi ve Kapıda Bırakma"
-    },
-    {
-     "type": "bullets",
-     "items": [
-      "Ürünler, uygulamada belirttiğiniz adresten alınır ve seçtiğiniz zaman aralıklarında teslim edilir. Yıkat bu aralıklara uymak için makul çabayı gösterir ancak gecikmelerden doğan dolaylı zararlardan sorumlu değildir.",
-      "Alım/teslim sırasında adreste sizin veya belirttiğiniz alıcının bulunması sizin sorumluluğunuzdadır.",
-      "Kapıda / anlaşılan bir noktada bırakma: Talebiniz/onayınızla ürünün, teslim alınmadan (imza/teslim teyidi olmadan) belirli bir yere bırakılmasını isterseniz, bu tamamen sizin sorumluluğunuzdadır; bu durumda doğacak kayıp/hasardan Yıkat sorumlu tutulamaz. Müşteri, uygulama üzerinden \"kapıya/güvenli bir noktaya bırakılsın\" izni vererek aşağıdaki tekrar teslimat bedelinden kaçınabilir; bu şekilde bırakılan ürünlerin sorumluluğu teslim anından itibaren müşteriye aittir.",
-      "Teslimat anında müşteriye veya belirlediği kişiye ulaşılamazsa, sonraki her teslimat denemesi için uygulamada gösterilen makul bir tekrar teslimat bedeli uygulanabilir; ek ücret sipariş özetinde/bilgilendirmede belirtilir."
-     ]
-    },
-    {
-     "type": "section",
-     "text": "5. Teslim Alınamayan / Sahipsiz Ürünler"
-    },
-    {
      "type": "paragraph",
-     "text": "Teslim edilemeyen bir ürünü, teslim tarihinden itibaren 30 gün boyunca makul biçimde saklarız ve sizinle iletişime geçeriz. Bu süre içinde teslim alınmayan/yeniden teslim ayarlanmayan ürünleri, bilgilendirme sonrasında bağışlayabilir veya tasfiye edebiliriz."
+     "text": "Ayakkabılarının adresinden alınması, temizlenmesi ve adresine geri teslim edilmesi. Tamir, dikiş, yapıştırma, boyama, rötuş boyası ve çoraplık değişimi hizmete dahil değildir."
     },
     {
      "type": "section",
-     "text": "6. Siparişler ve Fiyatlar"
-    },
-    {
-     "type": "bullets",
-     "items": [
-      "Fiyatlar uygulamada gösterilir; tartı/inceleme ile netleşen hizmetlerde (örn. kiloyla çamaşır) tutar tahminîdir, kesin tutar ürün teslim alınınca belirlenir (bkz. Mesafeli Satış Sözleşmesi).",
-      "Ödeme kapıda nakit, kapıda kart veya sabit fiyatlı hizmetlerde uygulamadan online kart ile yapılır. Kart bilgileri Yıkat'ta saklanmaz (bkz. Ödeme ve Güvenli Alışveriş). İptal/iade için: İptal ve İade Koşulları.",
-      "Sipariş, Yıkat'ın teyidi/ifaya başlamasıyla bağlayıcı olur. Sipariş numarası sunucu tarafından üretilir."
-     ]
-    },
-    {
-     "type": "section",
-     "text": "7. Hizmet Standardı, Sorumluluk ve Hasar/Kayıp Tazminatı"
-    },
-    {
-     "type": "bullets",
-     "items": [
-      "Yıkat hizmeti makul özenle sunar ve kusuru hâlinde aşağıdaki çerçevede sorumludur.",
-      "Hasar/kayıp bildirimi: Teslim aldığınız ürünleri kontrol edin; kayıp veya hasar olduğunu düşünüyorsanız teslimden itibaren 48 saat içinde bize bildirin. Bu süreden sonra yapılan bildirimler takdiren değerlendirilir. Yıkat, iddia edilen hasarı inceleme ve fotoğraflama hakkını saklı tutar; gerektiğinde alış/değer belgesi isteyebilir.",
-      "Tazminat üst sınırı: Yıkat'ın kusurundan doğan kanıtlı hasar/kayıpta tazminat, ilgili ürün için alınan hizmet bedelinin 10 katı ile ve her hâlükârda ürün başına en fazla ₺2.500 ile sınırlıdır. (Tüketici mevzuatından doğan haklarınız saklıdır.)",
-      "Satın alma kanıtı şartı: Tazminat talebinde ürünün değerini gösteren satın alma kanıtı (fatura, fiş, banka/kart ekstresi veya eşdeğer belge) sunulması zorunludur. Kanıt sunulamayan taleplerde tazminat, Yıkat'ın takdirinde ve sınırlı tutarda değerlendirilir.",
-      "Yıpranma indirimi: Tazminat tutarı, ürünün yaşı ve kullanım durumuna göre makul yıpranma payı düşülerek hesaplanır.",
-      "Onarım önceliği: Hasarlı ürünlerde öncelikle onarım denenir; onarım mümkün değilse tazminat sürecine geçilir.",
-      "Alıkoyma hakkı: Bedeli tazmin edilen ürünü Yıkat teslim alma hakkını saklı tutar.",
-      "Ödeme süresi: Kanıtlanan tazminat, mutabakatı takiben 15 iş günü içinde ödenir.",
-      "Kayıp sayılma süresi: Teslim alınan bir ürün 20 iş günü içinde bulunamazsa kayıp sayılır.",
-      "Envanter kaydı: Yıkat, kalite kontrol ve kayıp önleme amacıyla teslim alınan ürünleri fotoğraflayarak envanter kaydı tutabilir.",
-      "Yüksek değerli ürünler: Değeri ₺3.000 üzerindeki ürünleri, işleme alınmadan önce bize bildirmeniz gerekir; aksi hâlde bu ürünler için de yukarıdaki üst sınır uygulanır.",
-      "Sorumluluk dışı hâller: Yıkat aşağıdakilerden sorumlu değildir: renk akması/solması, renk geçişi, çekme (özellikle yıkama-kurutma hizmetinde); normal yıpranma; düğme, fermuar, boncuk, aksesuar ve benzeri parçalardaki hasar; önceden var olan hasar/leke; etiketsiz, yanlış etiketli veya talimatı tarafınızca yanlış verilen ürünler; içindeki yabancı cisimden doğan zararlar; mücbir sebep (bkz. §10).",
-      "Yıkama-kurutma (load usulü) notu: Bu hizmette çamaşırlar topluca yıkanır ve her parçanın bakım etiketi ayrı ayrı incelenmez; bu nedenle özel işlem gerektiren parçaların bu hizmete verilmemesi gerekir.",
-      "Mevzuatın izin verdiği ölçüde Yıkat, dolaylı/sonuçsal zararlardan sorumlu tutulamaz."
-     ]
-    },
-    {
-     "type": "section",
-     "text": "8. Kalite Garantisi — Yeniden Yıkama"
-    },
-    {
-     "type": "paragraph",
-     "text": "Sonuçtan memnun kalmazsanız, teslimden itibaren 24 saat içinde bize bildirin; ilgili ürünü ücretsiz yeniden işleme alırız. 24 saatten sonraki talepler takdiren değerlendirilir."
-    },
-    {
-     "type": "section",
-     "text": "9. Kullanıcının Yükümlülükleri"
-    },
-    {
-     "type": "bullets",
-     "items": [
-      "Uygulamayı hukuka uygun kullanmak; başkasının hesabını/bilgilerini izinsiz kullanmamak; sisteme zarar verecek, yanıltıcı veya kötüye kullanım niteliğindeki davranışlardan kaçınmak.",
-      "§3'teki ürün uygunluk kurallarına uymak."
-     ]
-    },
-    {
-     "type": "section",
-     "text": "10. Mücbir Sebep"
-    },
-    {
-     "type": "paragraph",
-     "text": "Doğal afet, olumsuz hava koşulları, yangın, salgın, grev, altyapı/iletişim kesintisi, resmî kısıtlamalar gibi makul kontrolü dışındaki olaylarda Yıkat'ın yükümlülükleri, olay süresince askıya alınır; Yıkat sizi bilgilendirir ve makul alternatif sunmaya çalışır."
-    },
-    {
-     "type": "section",
-     "text": "11. Fikri Mülkiyet"
-    },
-    {
-     "type": "paragraph",
-     "text": "Uygulama, Yıkat markası, tasarımı, içerikleri ve yazılımı üzerindeki tüm haklar Yıkat'a (veya lisans verenlerine) aittir; izinsiz kullanılamaz, kopyalanamaz."
-    },
-    {
-     "type": "section",
-     "text": "12. Askıya Alma / Fesih"
-    },
-    {
-     "type": "paragraph",
-     "text": "Kötüye kullanım, hukuka aykırılık veya bu koşulların ihlali hâlinde Yıkat hesabı askıya alabilir veya sonlandırabilir. Siz de dilediğiniz zaman uygulamadan hesabınızı silebilirsiniz (bkz. KVKK Aydınlatma Metni §7)."
-    },
-    {
-     "type": "section",
-     "text": "13. Değişiklikler"
-    },
-    {
-     "type": "paragraph",
-     "text": "Yıkat bu koşulları güncelleyebilir; önemli değişiklikler uygulamadan duyurulur. Güncel sürüm uygulamada yer alır."
-    },
-    {
-     "type": "section",
-     "text": "14. Uygulanacak Hukuk ve Yetki"
-    },
-    {
-     "type": "paragraph",
-     "text": "Bu koşullara Türk hukuku uygulanır. Uyuşmazlıklarda Tüketici Hakem Heyetleri ve Tüketici Mahkemeleri yetkilidir."
-    },
-    {
-     "type": "section",
-     "text": "15. İletişim"
-    },
-    {
-     "type": "paragraph",
-     "text": "0850 303 31 93 · destek@yikat.tech · Sakızağacı Mahallesi İskele Caddesi No:15-B, 34142 Bakırköy/İstanbul"
-    }
-   ]
-  },
-  "odeme": {
-   "navTitle": "Ödeme Güvenliği",
-   "heading": "Ödeme ve Güvenli Alışveriş",
-   "subtitle": "Güncelleme: 9 Aralık 2026",
-   "blocks": [
-    {
-     "type": "paragraph",
-     "text": "Bu metin, Yıkat'ta ödeme yöntemlerini, online kart ödemelerinin güvenliğini ve ön provizyonun (bloke) nasıl çalıştığını açıklar."
-    },
-    {
-     "type": "section",
-     "text": "1. Ödeme Yöntemleri"
-    },
-    {
-     "type": "bullets",
-     "items": [
-      "Kapıda nakit: teslimde nakit.",
-      "Kapıda kart: teslimde POS cihazıyla kart.",
-      "Online kart: sipariş sırasında uygulamadan, iyzico güvenli ödeme sayfasında kartla ödeme. Tutarı sipariş anında kesinleşen hizmetlerde seçilebilir."
-     ]
-    },
-    {
-     "type": "section",
-     "text": "2. Online Kart Ödemesi Nasıl Çalışır"
-    },
-    {
-     "type": "bullets",
-     "items": [
-      "Online kart ödemeniz; iyzico (iyzi Ödeme ve Elektronik Para Hizmetleri A.Ş. — TCMB lisanslı ödeme ve elektronik para kuruluşu) güvenli ödeme altyapısı aracılığıyla işlenir.",
-      "Kart bilgileriniz Yıkat tarafından görülmez, işlenmez ve saklanmaz. Kart numaranızı doğrudan iyzico'nun güvenli ödeme sayfasında girersiniz; Yıkat yalnızca ödemenin başarılı/başarısız sonucunu ve maskelenmiş kart bilgisini (örn. son 4 hane, kart markası) öğrenir.",
-      "3D Secure: ödemeler, kartınızı veren bankanın 3D Secure doğrulamasıyla (SMS/onay) güvence altına alınır.",
-      "Kart saklama: Kartınızı sonraki ödemeler için kaydetmeyi, ödeme sırasında iyzico'nun ödeme sayfasında siz seçersiniz; bu seçenek hiçbir zaman önceden işaretli gelmez. Kayıtlı kartınız iyzico'nun PCI DSS sertifikalı altyapısında saklanır; Yıkat kart numaranızı görmez. Kayıtlı kartınızın silinmesini dilediğiniz zaman destek@yikat.tech adresine yazarak isteyebilirsiniz (bkz. Kart Saklama Metni)."
-     ]
-    },
-    {
-     "type": "section",
-     "text": "3. Ön Provizyon (Bloke) Nasıl Çalışır"
-    },
-    {
-     "type": "bullets",
-     "items": [
-      "Siparişi onayladığınızda tutar kartınızdan çekilmez, kartınızda bloke edilir. Bankanız bunu genellikle \"provizyon\", \"bloke\" veya \"bekleyen işlem\" olarak gösterir.",
-      "Bloke edilen tutar kartınızın kullanılabilir limitinden düşer, hesabınızdan çıkmaz.",
-      "İlk sipariş için hizmet tamamlandığında kesin tutar, bloke edilen tutarı aşmayacak şekilde tahsil edilir; kalan kısım serbest bırakılır. Ayrı ayakkabı kategori farkı ödemesi, aşağıda açıklandığı gibi temizlikten önce tahsil edilir.",
-      "İlk sipariş hizmete başlanmadan iptal edilirse ilk siparişin blokesinin tamamı serbest bırakılır ve bu tutar tahsil edilmez. Ayrı kategori farkı için alınmış bir ödeme varsa iade koşulları uygulanır.",
-      "Serbest bırakılan tutarın kart ekstrenizde görünmesi bankanızın süreçlerine bağlıdır ve birkaç iş günü sürebilir. Bu süre Yıkat'ın kontrolünde değildir."
-     ]
-    },
-    {
-     "type": "section",
-     "text": "4. Tutar ve Para Birimi"
-    },
-    {
-     "type": "bullets",
-     "items": [
-      "Tüm tutarlar Türk Lirası (₺) cinsindendir ve tüm vergiler dâhildir.",
-      "Ayakkabı kategori farkı: Fotoğraf kaydı sırasında yeni koşulları gösterilmiş çiftlerde, dükkânda kategori veya çocuk ayakkabısı seçimi farklı teyit edilirse ek tutar sipariş detayında gösterilir ve ayrıca onayınıza sunulur. Fark, o çiftin fotoğraf kaydında korunan malzeme fiyatları ve çocuk indirimi üzerinden hesaplanır; ilk siparişin fiyat ve kampanya kayıtları değiştirilmez. Bu ayrı ödeme, uygulamada onayınızla temizlikten önce tahsil edilir; ön provizyon tek başına tahsilat sayılmaz. Ana sipariş kapıda ödemeli olsa da fark uygulamadan ödenir. Onaylanmayan veya ödenmeyen çift yıkanmadan geri gönderilir. Yeni koşullar gösterilmeden oluşturulan çift kayıtlarının önceki koşulları korunur; bu çiftlerde kategori farkı Yıkat tarafından karşılanır.",
-      "Online kart ödemesi, tutarı sipariş anında kesinleşen (sabit fiyatlı) hizmetlerde seçilebilir. Tartı/inceleme ile netleşen hizmetlerde (örn. kiloyla çamaşır) uygulamada gösterilen tutar tahminîdir; kesin tutar ürün teslim alınıp tartıldığında belirlenir ve ödeme teslimde kapıda alınır (bkz. Mesafeli Satış Sözleşmesi). Ön provizyon uygulanan hâllerde bloke edilen tutarı aşmayacak şekilde kesin tutar tahsil edilir; ayrıntı: İptal ve İade Koşulları §3."
-     ]
-    },
-    {
-     "type": "section",
-     "text": "5. Güvenlik"
-    },
-    {
-     "type": "bullets",
-     "items": [
-      "Tüm ödeme iletişimi şifreli (TLS) kanallarla yapılır.",
-      "Kart verisi Yıkat sunucularında tutulmaz/loglanmaz; ödeme sırlarına yalnızca güvenli sunucu tarafı erişir, uygulamaya gömülü değildir.",
-      "Ödeme altyapısı sağlayıcılarımız PCI DSS (Payment Card Industry Data Security Standard) sertifikalıdır; kart verileriniz bu standartlara uygun işlenir.",
-      "Şüpheli/dolandırıcılık amaçlı işlemlere karşı bankanın ve ödeme altyapısının güvenlik kontrolleri uygulanır."
-     ]
-    },
-    {
-     "type": "section",
-     "text": "6. Sorun / İtiraz"
-    },
-    {
-     "type": "paragraph",
-     "text": "Ödemeyle ilgili bir sorun (çift çekim, başarısız ama tutar bloke vb.) yaşarsanız 0850 303 31 93 / destek@yikat.tech üzerinden bize ulaşın; ödeme altyapısı (iyzico) ile inceleyip çözüme kavuştururuz. İade koşulları için: İptal ve İade Koşulları."
-    }
-   ]
-  },
-  "kartSaklama": {
-   "navTitle": "Kart Saklama",
-   "heading": "Kart Saklama ve Saklı Kartla Ödeme Aydınlatma ve Rıza Metni",
-   "subtitle": "6698 sayılı KVKK md. 10 uyarınca — kayıtlı kartla ödeme özelliğine özel aydınlatma · Güncelleme: 9 Aralık 2026",
-   "blocks": [
-    {
-     "type": "section",
-     "text": "1. Veri Sorumlusu"
+     "id": "bolum-a-3",
+     "text": "3. Siparişin ve toplam bedel"
     },
     {
      "type": "rows",
      "rows": [
       {
-       "label": "Ünvan",
+       "label": "Çiftler ve türleri",
+       "value": "{çift sayısı ve her çiftin türü}",
+       "field": "pairs"
+      },
+      {
+       "label": "Temizlik ücreti",
+       "value": "{tutar} TL",
+       "field": "cleaning"
+      },
+      {
+       "label": "Hizmet bedeli",
+       "value": "{tutar} TL",
+       "field": "serviceFee"
+      },
+      {
+       "label": "Ödenecek toplam, vergiler dahil",
+       "value": "{toplam} TL",
+       "field": "total"
+      },
+      {
+       "label": "Alım adresi",
+       "value": "{adres}",
+       "field": "pickupAddress"
+      },
+      {
+       "label": "Alım günü ve aralığı",
+       "value": "{gün}, {aralık}",
+       "field": "pickupSlot"
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Hizmet bedeli 199 TL'dir; sipariş toplamı 1.250 TL ve üstündeyse ve ilk siparişinde alınmaz."
+    },
+    {
+     "type": "section",
+     "id": "bolum-a-4",
+     "text": "4. Siparişten sonra doğabilecek bedeller"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "DURUM",
+      "BEDEL"
+     ],
+     "rows": [
+      [
+       "Kurye alım için kapına vardı ama sana ulaşılamadı ya da iptalin kurye vardıktan sonra geldi",
+       "240 TL tazminat bedeli"
+      ],
+      [
+       "Kurye teslim için kapına vardı, sana ulaşılamadı ve \"kapıcıya ya da komşuya bırak\" seçeneğini kullanmamıştın",
+       "Yeniden teslim için 240 TL tazminat bedeli"
+      ],
+      [
+       "Çift teslim alındıktan sonra işlem yapılmadan geri gönderilirse",
+       "Gidiş ve dönüş kurye masrafı, en fazla 480 TL"
+      ],
+      [
+       "Siparişte fotoğrafını çektiğinden farklı bir çift verirsen",
+       "Tür farkı; ödemezsen sipariş iptal edilir ve gidiş dönüş kurye masrafı (en fazla 480 TL) düşülür"
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Bu tutarlar, kurye firmasının Yıkat'tan tahsil ettiği bedeli aşamaz. Bedellerin tamamı Bölüm D'dedir; orada yazmayan hiçbir bedel istenmez."
+    },
+    {
+     "type": "section",
+     "id": "bolum-a-5",
+     "text": "5. Ödeme"
+    },
+    {
+     "type": "paragraph",
+     "text": "Ödeme yalnız banka ya da kredi kartıyla, çevrim içi olarak ve iyzico üzerinden yapılır. Tutar, siparişi onayladığında kartından tahsil edilir. Kapıda ödeme yoktur. Kart bilgilerin Yıkat'ta tutulmaz. Her sipariş için e-Arşiv fatura düzenlenir ve e-posta adresine gönderilir."
+    },
+    {
+     "type": "section",
+     "id": "bolum-a-6",
+     "text": "6. Alım, teslim süresi ve geri teslim"
+    },
+    {
+     "type": "bullets",
+     "items": [
+      "Alım, seçtiğin gün ve aralıkta (12.00–15.00, 15.00–18.00, 18.00–22.00) Yıkat'ın anlaşmalı kurye firması tarafından yapılır.",
+      "Tahmini teslim süresi, çiftin teslim alındığı günden itibaren 4–5 iş günüdür. Özel durum varsa süre uzayabilir; yeni tarih sana bildirilir. Süre hiçbir hâlde 30 iş gününü geçemez.",
+      "Çift hazır olduğunda geri teslim gününü ve saat aralığını sen seçersin.",
+      "Hizmet şimdilik İstanbul'da, kurye firmasının hizmet verdiği bölgelerde sunulur. Hizmet verilmeyen adresten sipariş oluşturulamaz."
+     ]
+    },
+    {
+     "type": "section",
+     "id": "bolum-a-7",
+     "text": "7. Cayma hakkı"
+    },
+    {
+     "type": "bullets",
+     "items": [
+      "Sözleşmenin kurulduğu günden itibaren 14 gün içinde, gerekçe göstermeden ve ceza ödemeden cayabilirsin.",
+      "Hizmet, seçtiğin alım aralığının başlangıcında başlar; cayma hakkın bu anda sona erer. Sözleşmeyi onayladığında hizmetin cayma süresi dolmadan başlamasını kabul etmiş olursun (Mesafeli Sözleşmeler Yönetmeliği madde 15/1-h).",
+      "Caymak için uygulamadaki \"Siparişi iptal et\" düğmesini kullanabilir, destek@yikat.tech adresine yazabilir ya da 0850 303 31 93'ü arayabilirsin."
+     ]
+    },
+    {
+     "type": "section",
+     "id": "bolum-a-8",
+     "text": "8. İptal ve iade"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "DURUM",
+      "ÖDEYECEĞİN",
+      "İADE"
+     ],
+     "rows": [
+      [
+       "Alım aralığı başlamadan iptal",
+       "0 TL",
+       "Tamamı, hizmet bedeli dahil"
+      ],
+      [
+       "Alım aralığı içinde, kurye kapına varmadan iptal",
+       "0 TL",
+       "Tamamı, hizmet bedeli dahil"
+      ],
+      [
+       "Kurye kapına vardıktan sonra iptal",
+       "240 TL",
+       "Ödediğin tutardan 240 TL düşülür"
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "İade, en geç 14 gün içinde ödemeyi yaptığın karta yapılır."
+    },
+    {
+     "type": "section",
+     "id": "bolum-a-9",
+     "text": "9. Kusurlu iş, hasar ve kayıp"
+    },
+    {
+     "type": "bullets",
+     "items": [
+      "Sonuçtan memnun kalmazsan çiftin ücretsiz olarak yeniden yıkanır. Kanundan doğan diğer hakların (ücretsiz onarım, bedelden indirim, sözleşmeden dönme) saklıdır.",
+      "Çift, teslim alındığı andan sana geri teslim edildiği ana kadar Yıkat'ın sorumluluğundadır. Hasar ve kayıpta tazminatın nasıl hesaplandığı Bölüm C'dedir.",
+      "Ayakkabında bilmemiz gereken bir durum varsa sipariş sırasında not ve fotoğrafla bildirmelisin. Bildirmediğin ve teslim alırken görülemeyecek bir durumdan doğan zarar tazmin kapsamına girmez."
+     ]
+    },
+    {
+     "type": "section",
+     "id": "bolum-a-10",
+     "text": "10. Şikâyet ve başvuru yolları"
+    },
+    {
+     "type": "bullets",
+     "items": [
+      "Şikâyetini uygulamadan, destek@yikat.tech adresinden ya da 0850 303 31 93'ten iletebilirsin. En geç 14 gün içinde yanıt verilir.",
+      "Her yıl ilan edilen parasal sınıra kadar olan taleplerin için yerleşim yerindeki ya da hizmetin verildiği yerdeki tüketici hakem heyetine başvurabilirsin.",
+      "Bu sınırın üzerindeki uyuşmazlıklarda dava açmadan önce arabulucuya başvurmak zorunludur; anlaşma olmazsa tüketici mahkemesine gidebilirsin."
+     ]
+    },
+    {
+     "type": "section",
+     "id": "bolum-a-11",
+     "text": "11. Kayıt"
+    },
+    {
+     "type": "paragraph",
+     "text": "Bu form ve onayın, sürüm numarası ve zamanıyla birlikte sipariş kaydında saklanır. Onayladığın metinlere sipariş detayındaki \"Onayladığım koşullar\" bağlantısından her zaman ulaşabilirsin."
+    },
+    {
+     "type": "part",
+     "id": "bolum-b",
+     "text": "Bölüm B: Mesafeli Hizmet Sözleşmesi"
+    },
+    {
+     "type": "paragraph",
+     "text": "Bu sözleşme, Yıkat uygulamasından ya da Yıkat'ın WhatsApp hattından verilen her ayakkabı temizliği siparişi için ayrı ayrı kurulur. Önceki \"Mesafeli Satış Sözleşmesi\" ile \"Ayakkabı Sipariş Koşulları\"nın yerine geçer."
+    },
+    {
+     "type": "section",
+     "id": "bolum-b-1",
+     "text": "1. Taraflar"
+    },
+    {
+     "type": "label",
+     "text": "Sağlayıcı (Yıkat)"
+    },
+    {
+     "type": "rows",
+     "rows": [
+      {
+       "label": "Ad soyad",
        "value": "Ahmet Kaan Evrensel (şahıs işletmesi)"
+      },
+      {
+       "label": "Marka",
+       "value": "Yıkat (tescilli marka)"
       },
       {
        "label": "Adres",
        "value": "Sakızağacı Mahallesi İskele Caddesi No:15-B, 34142 Bakırköy/İstanbul"
       },
       {
+       "label": "Vergi dairesi ve vergi kimlik no",
+       "value": "Bakırköy V.D. · 3830369314"
+      },
+      {
+       "label": "Telefon ve WhatsApp",
+       "value": "0850 303 31 93"
+      },
+      {
        "label": "E-posta",
        "value": "destek@yikat.tech"
       },
       {
-       "label": "Telefon",
-       "value": "0850 303 31 93"
+       "label": "Web",
+       "value": "www.yikat.tech"
       }
      ]
     },
     {
+     "type": "paragraph",
+     "lead": "Müşteri:",
+     "text": "Siparişi veren, ad soyad, telefon, e-posta ve adres bilgisi sipariş kaydında yer alan kişi."
+    },
+    {
      "type": "section",
-     "text": "2. Hangi Veriler, Nerede Saklanır"
+     "id": "bolum-b-2",
+     "text": "2. Konu ve kapsam"
     },
     {
      "type": "paragraph",
-     "text": "Kayıtlı kartla ödeme özelliğini kullanmayı tercih ederseniz kart bilgileriniz aşağıdaki şekilde saklanır:"
+     "text": "2.1. Sözleşmenin konusu, Müşteri'nin siparişinde yer alan ayakkabıların Müşteri'nin adresinden alınması, temizlenmesi ve Müşteri'ye geri teslim edilmesidir."
+    },
+    {
+     "type": "paragraph",
+     "text": "2.2. Hizmet yalnız ayakkabı temizliğidir. Tamir, dikiş, yapıştırma, tam boyama, rötuş boyası ve çoraplık (iç astar) değişimi bu sözleşmenin kapsamında değildir."
+    },
+    {
+     "type": "paragraph",
+     "text": "2.3. Sipariş özeti, Bölüm A (Ön Bilgilendirme Formu), Bölüm C (Hasar, Kayıp ve Tazmin Kuralları), Bölüm D (Ücret Tablosu), Bölüm E (Teslimat, İptal ve İade) ve Bölüm F (Ödeme ve Güvenli Alışveriş) bu sözleşmenin ayrılmaz parçasıdır. Müşteri bu metni onayladığında bütün bölümlerini onaylamış olur."
+    },
+    {
+     "type": "paragraph",
+     "text": "2.4. Sözleşme, Müşteri'nin sözleşmeyi onaylayıp ödemeyi tamamladığı anda kurulur."
+    },
+    {
+     "type": "section",
+     "id": "bolum-b-3",
+     "text": "3. Fiyat"
+    },
+    {
+     "type": "paragraph",
+     "text": "3.1. Her çiftin fiyatı, ayakkabının türüne göre belirlenir ve ödemeden önce sipariş özetinde gösterilir. Bütün fiyatlar Türk lirasıdır ve vergiler dahildir."
+    },
+    {
+     "type": "paragraph",
+     "text": "3.2. Sipariş toplamı Bölüm D'de yazan ücretsiz eşiğin altındaysa siparişe Bölüm D'de yazan hizmet bedeli eklenir. Müşteri'nin ilk siparişinde hizmet bedeli alınmaz."
+    },
+    {
+     "type": "paragraph",
+     "text": "3.3. Fiyat, sipariş anında sabitlenir. Yıkat, onaylanmış bir siparişin fiyatını sonradan Müşteri aleyhine değiştiremez."
+    },
+    {
+     "type": "paragraph",
+     "text": "3.4. Müşteri'den, sipariş özetinde gösterilen toplam ile Bölüm D'de tutarı yazan bedeller dışında hiçbir ödeme istenmez."
+    },
+    {
+     "type": "section",
+     "id": "bolum-b-4",
+     "text": "4. Ödeme ve fatura"
+    },
+    {
+     "type": "paragraph",
+     "text": "4.1. Ödeme yalnız banka ya da kredi kartıyla, çevrim içi olarak ve iyzico altyapısı üzerinden yapılır. Kapıda nakit ya da kapıda kartla ödeme yoktur."
+    },
+    {
+     "type": "paragraph",
+     "text": "4.2. Sipariş tutarı, sipariş onaylandığı anda karttan tahsil edilir. Ödeme sağlayıcısı ödemeyi doğrulamadan sipariş kesinleşmez; kurye ve temizlik işlemi başlatılmaz."
+    },
+    {
+     "type": "paragraph",
+     "text": "4.3. Kart bilgileri yalnız iyzico'nun ödeme ekranına girilir. Yıkat kart numarasını ve güvenlik kodunu görmez, saklamaz."
+    },
+    {
+     "type": "paragraph",
+     "text": "4.4. Siparişten sonra doğan bir bedel (Bölüm D) Müşteri'ye gönderilen ödeme bağlantısıyla ya da iade tutarından düşülerek tahsil edilir. Ödeme bağlantısı 24 saat geçerlidir; süresi dolarsa Müşteri'nin talebiyle yenisi gönderilir."
+    },
+    {
+     "type": "paragraph",
+     "text": "4.5. Yıkat her sipariş için e-Arşiv fatura düzenler ve Müşteri'nin kayıtlı e-posta adresine gönderir."
+    },
+    {
+     "type": "section",
+     "id": "bolum-b-5",
+     "text": "5. Fotoğraf, tür belirleme ve farklı çift"
+    },
+    {
+     "type": "paragraph",
+     "text": "5.1. Müşteri sipariş verirken her çiftin fotoğrafını çeker. Ayakkabının türünü, bu fotoğraf üzerinden yapay zekâ destekli bir sistem belirler. Fotoğraf değerlendirilemezse tür ve fiyat atanmaz; Müşteri'den yeni fotoğraf istenir."
+    },
+    {
+     "type": "paragraph",
+     "text": "5.2. Sistem, fotoğrafı çekilen çiftin türünü yanlış belirlediyse aradaki fark Yıkat'a aittir; Müşteri'den ek ödeme istenmez."
+    },
+    {
+     "type": "paragraph",
+     "text": "5.3. Hizmet yalnız siparişte fotoğrafı çekilip türü belirlenen çift için verilir. Kuryeye siparişte kayıtlı olandan farklı bir çift verilirse:"
     },
     {
      "type": "bullets",
      "items": [
-      "Kart bilgisi (kart numarası, son kullanma tarihi) iyzico'nun (iyzi Ödeme ve Elektronik Para Hizmetleri A.Ş.) PCI DSS sertifikalı altyapısında saklanır.",
-      "Yıkat sistemlerine yalnızca maskelenmiş kart bilgisi (son 4 hane, kart markası) ve ödeme referansı (token) ulaşır.",
-      "Kart numaranızın tamamı ve CVV/CVC, Yıkat sistemlerine hiçbir aşamada ulaşmaz ve Yıkat tarafından saklanmaz."
+      "Yıkat, gönderilen çiftin türüne göre fark ücretini Müşteri'ye bildirir.",
+      "Fark ödenene kadar işleme başlanmaz. Ödeme bağlantısı 24 saat geçerlidir; süresi dolarsa Müşteri'nin talebiyle yenisi gönderilir; çift bu sürede Yıkat'ta bekler ve 15. madde uygulanır.",
+      "Müşteri farkı ödemek istemezse sipariş iptal edilir ve çift geri gönderilir. Ödenen tutardan gidiş ve dönüş kurye masrafı (Bölüm D, en fazla 480 TL) düşülür, kalan iade edilir.",
+      "Siparişte kayıtlı olmayan çift için bu sözleşmedeki süre ve tazmin taahhütleri geçerli değildir."
      ]
     },
     {
+     "type": "paragraph",
+     "text": "5.4. Farklı çift verildiği, Müşteri'nin sipariş fotoğrafı ile Yıkat'ın kabul fotoğrafı karşılaştırılarak belirlenir."
+    },
+    {
      "type": "section",
-     "text": "3. Amaçlar"
+     "id": "bolum-b-6",
+     "text": "6. Özel durum beyanı"
+    },
+    {
+     "type": "paragraph",
+     "text": "6.1. Müşteri, ayakkabıda Yıkat'ın bilmesi gereken her durumu sipariş sırasında ilgili çiftin not ve ek fotoğraf alanında bildirir. Örnek: önceki bir yıkamada oluşan bozulma, açılmış yapışma, sökük, renk atma, boya ya da tamir görmüş bölge."
+    },
+    {
+     "type": "paragraph",
+     "text": "6.2. Müşteri'nin bildirmediği ve çift teslim alınırken dışarıdan görülemeyecek bir durumdan doğan zarar, Bölüm C uyarınca tazmin kapsamında değildir."
+    },
+    {
+     "type": "section",
+     "id": "bolum-b-7",
+     "text": "7. Alım"
+    },
+    {
+     "type": "paragraph",
+     "text": "7.1. Müşteri sipariş verirken alım gününü ve alım aralığını seçer. Alım aralıkları 12.00–15.00, 15.00–18.00 ve 18.00–22.00'dir (İstanbul saati)."
+    },
+    {
+     "type": "paragraph",
+     "text": "7.2. Alımı, Yıkat adına Yıkat'ın anlaşmalı kurye firması (bu sürümün yayın tarihinde Paket Taxi) yapar. Kuryeye yalnız teslimat için gereken bilgiler verilir: ad, telefon, adres ve varsa teslimat notu."
+    },
+    {
+     "type": "paragraph",
+     "text": "7.3. Müşteri, seçtiği aralıkta adreste bulunur ya da çifti teslim edecek birini bulundurur."
+    },
+    {
+     "type": "paragraph",
+     "text": "7.4. Kurye adrese vardığında Müşteri'ye ulaşamazsa kapıda 5 dakika bekler ve Müşteri'yi 2 kez arar. Varış saati, aramalar ve kapının fotoğrafı kayda geçer. Bu kayıt, kuryenin kapıya vardığının kanıtıdır."
+    },
+    {
+     "type": "paragraph",
+     "text": "7.5. Yıkat seçilen aralıkta gelemeyecekse Müşteri'ye önceden haber verir ve yeni bir aralık önerir. Müşteri yeni aralığı kabul etmezse siparişi ücretsiz iptal eder; ödediği tutarın tamamı iade edilir."
+    },
+    {
+     "type": "paragraph",
+     "text": "7.6. Çift, kurye tarafından teslim alındığı andan itibaren Yıkat'ın sorumluluğundadır."
+    },
+    {
+     "type": "section",
+     "id": "bolum-b-8",
+     "text": "8. Hizmetin başlaması ve cayma hakkı"
+    },
+    {
+     "type": "paragraph",
+     "text": "8.1. Müşteri, sözleşmenin kurulduğu günden itibaren 14 gün içinde, gerekçe göstermeden ve cezai şart ödemeden sözleşmeden cayabilir."
+    },
+    {
+     "type": "paragraph",
+     "text": "8.2. Müşteri, hizmetin cayma süresi dolmadan başlamasını bu sözleşmeyi onaylayarak kabul eder. Hizmet, Müşteri'nin seçtiği alım aralığının başlangıcında başlar; cayma hakkı bu anda sona erer. Dayanak: Mesafeli Sözleşmeler Yönetmeliği madde 15/1-h."
+    },
+    {
+     "type": "paragraph",
+     "text": "8.3. Cayma bildirimi uygulamadaki \"Siparişi iptal et\" düğmesiyle, destek@yikat.tech adresine e-postayla ya da 0850 303 31 93 numaralı hattan yapılır."
+    },
+    {
+     "type": "paragraph",
+     "text": "8.4. Cayma hâlinde ödenen tutarın tamamı, hizmet bedeli dahil, 9.4. maddedeki sürede iade edilir."
+    },
+    {
+     "type": "section",
+     "id": "bolum-b-9",
+     "text": "9. İptal ve tazminat bedeli"
+    },
+    {
+     "type": "paragraph",
+     "text": "9.1. Alım aralığı başladıktan sonra da Müşteri siparişi iptal edebilir. Uygulanacak kural aşağıdaki tablodadır."
+    },
+    {
+     "type": "table",
+     "columns": [
+      "DURUM",
+      "MÜŞTERİ'NİN ÖDEYECEĞİ",
+      "İADE"
+     ],
+     "rows": [
+      [
+       "Alım aralığı başlamadan iptal",
+       "0 TL",
+       "Ödenen tutarın tamamı, hizmet bedeli dahil"
+      ],
+      [
+       "Alım aralığı içinde, kurye kapıya varmadan iptal",
+       "0 TL",
+       "Ödenen tutarın tamamı, hizmet bedeli dahil"
+      ],
+      [
+       "Kurye kapıya vardı (Müşteri'ye ulaşılamadı ya da iptal kuryenin varışından sonra geldi) ve sipariş iptal edildi",
+       "240 TL tazminat bedeli",
+       "Ödenen tutardan 240 TL düşülür, kalan iade edilir. Hizmet bedeli ayrıca kesilmez"
+      ],
+      [
+       "Kurye kapıya vardı, Müşteri'ye ulaşılamadı; Müşteri siparişi iptal etmiyor, yeniden kurye istiyor",
+       "240 TL tazminat bedeli, ödeme bağlantısıyla",
+       "İade yok; sipariş sürer. Bedel ödenince yeni alım aralığı seçilir"
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Örnek: Hizmet bedeli dahil 848 TL ödenmiş bir siparişte kurye kapıdan boş döner ve sipariş iptal edilirse Müşteri'ye 608 TL iade edilir."
+    },
+    {
+     "type": "paragraph",
+     "text": "9.2. Tazminat bedeli, boşa giden kurye için kurye firmasının Yıkat'tan tahsil ettiği tutarın karşılığıdır ve bu tutarı aşamaz. Tek yön 240 TL, gidiş ve dönüş birlikte en fazla 480 TL'dir (Bölüm D)."
+    },
+    {
+     "type": "paragraph",
+     "text": "9.3. Çift kurye tarafından teslim alındıktan sonra sipariş uygulamadan iptal edilemez. Bu aşamada Müşteri'nin talebi destek hattından alınır; işlem yapılmadan iade istenirse ödenen tutardan gidiş ve dönüş kurye masrafı (en fazla 480 TL) düşülür."
+    },
+    {
+     "type": "paragraph",
+     "text": "9.4. İade, iptalin ya da caymanın Yıkat'a ulaştığı günden itibaren en geç 14 gün içinde, ödemenin yapıldığı karta ve Müşteri'ye masraf yüklenmeden yapılır. Tutarın karta yansıma süresi bankaya göre değişebilir."
+    },
+    {
+     "type": "section",
+     "id": "bolum-b-10",
+     "text": "10. Teslim süresi"
+    },
+    {
+     "type": "paragraph",
+     "text": "10.1. Tahmini teslim süresi, çiftin kurye tarafından teslim alındığı günden itibaren 4–5 iş günüdür."
+    },
+    {
+     "type": "paragraph",
+     "text": "10.2. Müşteri özel durum bildirdiyse (6. madde) ya da çift kabul edilirken özel bir durum tespit edildiyse süre uzayabilir. Bu hâlde Yıkat yeni tahmini teslim tarihini Müşteri'ye bildirir."
+    },
+    {
+     "type": "paragraph",
+     "text": "10.3. Teslim süresi hiçbir hâlde 30 iş gününü geçemez. Bu süre aşılırsa Müşteri sözleşmeden dönebilir; ödediği tutarın tamamı iade edilir ve çift ücretsiz geri teslim edilir."
+    },
+    {
+     "type": "section",
+     "id": "bolum-b-11",
+     "text": "11. Risk bildirimi"
+    },
+    {
+     "type": "paragraph",
+     "text": "11.1. Yıkat, çift kabul edilirken ya da işlem sırasında sonucu etkileyebilecek bir risk fark ederse (örnek: çıkmayabilecek leke, renk atma ihtimali, açılan yapışma) işleme devam etmeden önce Müşteri'ye fotoğrafla bildirir."
+    },
+    {
+     "type": "paragraph",
+     "text": "11.2. Müşteri \"devam\" ya da \"işlem yapma\" yanıtını verir; yanıt sipariş kaydına işlenir."
+    },
+    {
+     "type": "paragraph",
+     "text": "11.3. Müşteri \"devam\" derse, bildirilen riskin gerçekleşmesinden doğan sonuç tazmin kapsamında değildir."
+    },
+    {
+     "type": "paragraph",
+     "text": "11.4. Müşteri \"işlem yapma\" derse çift işlem yapılmadan geri teslim edilir. O çiftin ücreti iade edilir; iade tutarından gidiş ve dönüş kurye masrafı (Bölüm D, en fazla 480 TL) düşülür."
+    },
+    {
+     "type": "section",
+     "id": "bolum-b-12",
+     "text": "12. Geri teslim"
+    },
+    {
+     "type": "paragraph",
+     "text": "12.1. Çift hazır olduğunda Yıkat, Müşteri'ye uygulama bildirimi gönderir ve geri teslim gününü ve saat aralığını seçmesini ister. Müşteri 2 saat içinde seçim yapmazsa aynı bildirim WhatsApp'tan da gönderilir."
+    },
+    {
+     "type": "paragraph",
+     "text": "12.2. Müşteri adreste olmayacaksa, teslim aralığını seçerken \"kapıcıya ya da komşuya bırak\" seçeneğiyle çiftin bırakılacağı kişiyi ya da yeri yazabilir. Bu seçenek, Müşteri \"Yazdığım kişiye ya da yere yapılan teslimin sorumluluğunu kabul ediyorum.\" kutusunu işaretlemeden kaydedilemez."
+    },
+    {
+     "type": "paragraph",
+     "text": "12.3. Müşteri'nin yazdığı kişiye ya da yere yapılan teslim, Müşteri'ye yapılmış sayılır. Teslim anından sonra çiftin sorumluluğu Müşteri'dedir."
+    },
+    {
+     "type": "paragraph",
+     "text": "12.4. Kurye teslim için adrese vardığında Müşteri'ye ulaşamazsa ve 12.2. maddedeki seçenek kullanılmamışsa kapıda 5 dakika bekler ve Müşteri'yi 2 kez arar; varış saati, aramalar ve kapının fotoğrafı kayda geçer. Çift dükkâna geri döner."
+    },
+    {
+     "type": "paragraph",
+     "text": "12.5. Bu durumda Müşteri'ye 240 TL tazminat bedeli için ödeme bağlantısı gönderilir. Ödeme bağlantısı 24 saat geçerlidir; süresi dolarsa Müşteri'nin talebiyle yenisi gönderilir; ödeme yapıldığında Müşteri yeni teslim aralığını seçer ve çift yeniden gönderilir. Çift bu sürede Yıkat'ta bekler ve 15. madde uygulanır."
+    },
+    {
+     "type": "paragraph",
+     "text": "12.6. Çift Müşteri'ye ya da Müşteri'nin gösterdiği kişiye teslim edilirken teslim fotoğrafı çekilir ve sipariş kaydına eklenir."
+    },
+    {
+     "type": "section",
+     "id": "bolum-b-13",
+     "text": "13. Kusurlu iş"
+    },
+    {
+     "type": "paragraph",
+     "text": "13.1. Müşteri temizlik sonucundan memnun kalmazsa (örnek: kir ya da leke kaldıysa) Yıkat çifti ücretsiz olarak yeniden yıkar. Alım ve geri teslim kuryesi için Müşteri'den bedel alınmaz."
+    },
+    {
+     "type": "paragraph",
+     "text": "13.2. Yeniden yıkama, normal teslim süresinde (10. madde) tamamlanır."
+    },
+    {
+     "type": "paragraph",
+     "text": "13.3. Müşteri'nin kanundan doğan diğer seçimlik hakları (ücretsiz onarım, bedelden indirim, sözleşmeden dönme) saklıdır."
+    },
+    {
+     "type": "paragraph",
+     "text": "13.4. Yıkat, Müşteri'den sorunu fark eder etmez uygulamadan ya da destek hattından bildirmesini rica eder. Bu bir hak düşürücü süre değildir; erken bildirim sorunun kaynağının belirlenmesini kolaylaştırır. Kusurlu işten doğan sorumluluk, hizmetin tamamlandığı günden itibaren 2 yıldır."
+    },
+    {
+     "type": "section",
+     "id": "bolum-b-14",
+     "text": "14. Hasar ve kayıp"
+    },
+    {
+     "type": "paragraph",
+     "text": "14.1. Çift, Yıkat adına teslim alındığı andan Müşteri'ye geri teslim edildiği ana kadar Yıkat'ın sorumluluğundadır. Kuryenin ve Yıkat'ın birlikte çalıştığı kişilerin verdiği zarardan Müşteri'ye karşı Yıkat sorumludur."
+    },
+    {
+     "type": "paragraph",
+     "text": "14.2. Hasar ve kayıp hâlinde tazminin kapsamı, tutarın nasıl hesaplanacağı, istenecek belgeler ve ödeme adımları Bölüm C'de yazılıdır."
+    },
+    {
+     "type": "paragraph",
+     "text": "14.3. Geri teslim edilemeyen ve 20 iş günü içinde bulunamayan çift kayıp sayılır ve Bölüm C'ye göre tazmin edilir."
+    },
+    {
+     "type": "section",
+     "id": "bolum-b-15",
+     "text": "15. Teslim alınmayan çift"
+    },
+    {
+     "type": "paragraph",
+     "text": "15.1. Hazır olduğu Müşteri'ye bildirilen çift, bildirim gününden itibaren 60 gün boyunca Yıkat'ta ücretsiz saklanır. Saklama bedeli alınmaz."
+    },
+    {
+     "type": "paragraph",
+     "text": "15.2. Yıkat bu süre içinde Müşteri'ye en az üç kez yazılı hatırlatma yapar (uygulama bildirimi ve WhatsApp)."
+    },
+    {
+     "type": "paragraph",
+     "text": "15.3. Müşteri 60 gün içinde çifti teslim almazsa ya da ödenmesi gereken bedeli ödemezse Yıkat, çiftin teslimi ve alacağının tahsili için yasal yollara başvurabilir."
+    },
+    {
+     "type": "paragraph",
+     "text": "15.4. Müşteri'nin ödemediği bir bedel varsa Yıkat, bedel ödenene kadar çifti alıkoyabilir."
+    },
+    {
+     "type": "section",
+     "id": "bolum-b-16",
+     "text": "16. Kayıtlar, fotoğraflar ve bildirimler"
+    },
+    {
+     "type": "paragraph",
+     "text": "16.1. Her siparişte dört fotoğraf kaydı tutulur: Müşteri'nin sipariş fotoğrafı, Yıkat'ın kabul fotoğrafı, işlem sonrası bitiş fotoğrafı ve teslim fotoğrafı. Bu fotoğraflar hizmetin tamamlandığı günden itibaren en az 2 yıl saklanır."
+    },
+    {
+     "type": "paragraph",
+     "text": "16.2. Müşteri uygulamada kendi fotoğrafını, kabul fotoğrafını ve bitiş fotoğrafını görür. Kurye fotoğrafları yalnız Yıkat'ın kayıtlarında tutulur."
+    },
+    {
+     "type": "paragraph",
+     "text": "16.3. Yıkat sipariş, fotoğraf, bildirim ve teslim kayıtlarını saklar ve uyuşmazlık hâlinde delil olarak sunar. Müşteri'nin delil sunma hakkı saklıdır."
+    },
+    {
+     "type": "paragraph",
+     "text": "16.4. Siparişle ilgili bildirimler uygulama bildirimiyle gönderilir. Müşteri isterse aynı bildirimleri WhatsApp'tan da alır; bu tercih tanıtım iletisi izni değildir."
+    },
+    {
+     "type": "paragraph",
+     "text": "16.5. Kişisel verilerin işlenmesine ilişkin bilgiler Gizlilik ve KVKK Aydınlatma Metni'ndedir. Müşteri'nin fotoğrafları, ayrı ve isteğe bağlı izni olmadan tanıtım amacıyla paylaşılmaz."
+    },
+    {
+     "type": "section",
+     "id": "bolum-b-17",
+     "text": "17. Mücbir sebep"
+    },
+    {
+     "type": "paragraph",
+     "text": "17.1. Tarafların denetimi dışında gelişen, öngörülemeyen ve işin yapılmasını geçici ya da kalıcı olarak engelleyen olaylar mücbir sebep sayılır: doğal afet, yangın, salgın, resmî makam yasağı, genel ulaşım ya da iletişim kesintisi."
+    },
+    {
+     "type": "paragraph",
+     "text": "17.2. Yıkat mücbir sebebi öğrenir öğrenmez Müşteri'ye bildirir ve yeni bir tarih önerir. Müşteri kabul etmezse sözleşmeden dönebilir; henüz yapılmamış hizmetin bedeli iade edilir, çift ücretsiz geri teslim edilir."
+    },
+    {
+     "type": "section",
+     "id": "bolum-b-18",
+     "text": "18. Şikâyet ve uyuşmazlık"
+    },
+    {
+     "type": "paragraph",
+     "text": "18.1. Müşteri şikâyetini uygulamadan, destek@yikat.tech adresinden ya da 0850 303 31 93 numaralı hattan iletir. Yıkat şikâyete en geç 14 gün içinde yanıt verir."
+    },
+    {
+     "type": "paragraph",
+     "text": "18.2. Uyuşmazlık hâlinde Müşteri, her yıl ilan edilen parasal sınıra kadar olan talepleri için yerleşim yerindeki ya da hizmetin verildiği yerdeki tüketici hakem heyetine başvurabilir."
+    },
+    {
+     "type": "paragraph",
+     "text": "18.3. Bu sınırın üzerindeki uyuşmazlıklarda dava açmadan önce arabulucuya başvurmak zorunludur. Arabuluculukta anlaşma sağlanamazsa tüketici mahkemesinde dava açılabilir."
+    },
+    {
+     "type": "paragraph",
+     "text": "18.4. Bu sözleşmeye Türk hukuku uygulanır. Müşteri'nin kanundan doğan ve sözleşmeyle kaldırılamayan hakları saklıdır."
+    },
+    {
+     "type": "section",
+     "id": "bolum-b-19",
+     "text": "19. Sürüm, değişiklik ve yürürlük"
+    },
+    {
+     "type": "paragraph",
+     "text": "19.1. Her siparişe, o siparişin verildiği anda Müşteri'nin onayladığı sözleşme sürümü uygulanır. Sonradan yapılan değişiklik verilmiş siparişi etkilemez."
+    },
+    {
+     "type": "paragraph",
+     "text": "19.2. Bu metnin herhangi bir bölümü değiştiğinde yeni sürüm uygulamada duyurulur; Müşteri bir sonraki siparişinde yeni sürümü görür ve yeniden onaylar. Onay, sürüm numarası ve zamanıyla birlikte kayda geçer."
+    },
+    {
+     "type": "paragraph",
+     "text": "19.3. Müşteri, onayladığı sözleşme sürümüne her zaman sipariş detayındaki \"Onayladığım koşullar\" bağlantısından ulaşabilir."
+    },
+    {
+     "type": "paragraph",
+     "text": "19.4. Bu sözleşme, Müşteri'nin elektronik ortamda onayıyla yürürlüğe girer."
+    },
+    {
+     "type": "part",
+     "id": "bolum-c",
+     "text": "Bölüm C: Hasar, Kayıp ve Tazmin Kuralları"
+    },
+    {
+     "type": "paragraph",
+     "text": "Bu bölüm, Yıkat'ın sorumluluğundayken hasar gören ya da kaybolan ayakkabı için ödenecek tazminatın nasıl belirlendiğini anlatır. Önceki metinlerdeki \"çift başına en çok 2.500 TL\", \"hizmet bedelinin 10 katı\", \"48 saat içinde bildirim\" ve \"3.000 TL üstü çift için beyan\" kurallarının yerine geçer."
+    },
+    {
+     "type": "section",
+     "id": "bolum-c-1",
+     "text": "1. Sorumluluğun süresi"
+    },
+    {
+     "type": "paragraph",
+     "text": "1.1. Çift, Yıkat adına teslim alındığı andan Müşteri'ye ya da Müşteri'nin gösterdiği kişiye geri teslim edildiği ana kadar Yıkat'ın sorumluluğundadır. Kuryenin ve Yıkat'ın birlikte çalıştığı kişilerin verdiği zarar da bu kapsamdadır."
+    },
+    {
+     "type": "paragraph",
+     "text": "1.2. Geri teslimden sonra oluşan kir, yıpranma ve hasar Yıkat'ın sorumluluğunda değildir. Teslim anındaki durum, bitiş ve teslim fotoğraflarıyla belirlenir."
+    },
+    {
+     "type": "section",
+     "id": "bolum-c-2",
+     "text": "2. Fotoğraf kayıtları"
+    },
+    {
+     "type": "paragraph",
+     "text": "Her siparişte dört fotoğraf kaydı tutulur ve en az 2 yıl saklanır: Müşteri'nin sipariş fotoğrafı, Yıkat'ın kabul fotoğrafı, işlem sonrası bitiş fotoğrafı ve teslim fotoğrafı. Hasarın ne zaman oluştuğu bu kayıtlar karşılaştırılarak belirlenir."
+    },
+    {
+     "type": "section",
+     "id": "bolum-c-3",
+     "text": "3. Tazmin kapsamında olmayan durumlar"
+    },
+    {
+     "type": "paragraph",
+     "text": "Aşağıdaki durumlar tazmin kapsamında değildir:"
     },
     {
      "type": "bullets",
      "items": [
-      "Sonraki siparişlerde kartı yeniden girmeden hızlı ödeme yapabilmeniz,",
-      "Ödeme güvenliğinin sağlanması ve dolandırıcılığın önlenmesi,",
-      "Ödeme işlemlerinin kaydı ve mevzuattan doğan yükümlülüklerin yerine getirilmesi."
+      "Müşteri'nin sipariş sırasında bildirdiği ya da kabul fotoğrafında görünen mevcut kusur.",
+      "Müşteri'nin bildirmediği ve çift teslim alınırken dışarıdan görülemeyecek bir durumdan doğan zarar (Bölüm B, 6. madde).",
+      "Yıkat'ın işlemden önce fotoğrafla bildirdiği ve Müşteri'nin \"devam\" yanıtı verdiği riskin gerçekleşmesi (Bölüm B, 11. madde).",
+      "Kullanımdan doğan olağan yıpranma ve geri teslimden sonra oluşan durumlar.",
+      "Siparişte kayıtlı olmayan çift (Bölüm B, 5.3. madde)."
      ]
     },
     {
+     "type": "paragraph",
+     "text": "Bunların dışında, Yıkat'ın kusurlu işleminden doğan hasar bu bölüme göre tazmin edilir."
+    },
+    {
      "type": "section",
-     "text": "4. Hukuki Sebepler"
+     "id": "bolum-c-4",
+     "text": "4. Ayakkabının değeri nasıl belirlenir"
     },
     {
      "type": "paragraph",
-     "text": "Kartınızın SAKLANMASI yalnızca açık rızanıza dayanır (KVKK md. 5/1; Kişisel Verileri Koruma Kurulu'nun 2023/567 sayılı kararı uyarınca gelecekteki alışverişler için kart saklama açık rıza gerektirir). Tekil ödeme işlemleri ise sözleşmenin ifası kapsamındadır (md. 5/2-c). Rıza vermemeniz hâlinde her ödemede kart bilgilerinizi yeniden girersiniz; bu durum hizmetten yararlanmanızı engellemez."
+     "lead": "4.1. Güncel fiyat.",
+     "text": "Hesabın başlangıcı, aynı modelin yetkili satıcıdaki bugünkü satış fiyatıdır."
+    },
+    {
+     "type": "paragraph",
+     "lead": "4.2. Model satışta değilse.",
+     "text": "Aynı model için yayımlanmış üç ikinci el ilanın ortalaması alınır; bu durumda yaş katsayısı uygulanmaz."
+    },
+    {
+     "type": "paragraph",
+     "lead": "4.3. Yaş katsayısı.",
+     "text": "Güncel fiyat, ayakkabının yaşına göre aşağıdaki oranla çarpılır. Yaş, satın alma belgesindeki tarihten Yıkat'ın çifti teslim aldığı güne kadar geçen süredir."
+    },
+    {
+     "type": "table",
+     "columns": [
+      "AYAKKABININ YAŞI",
+      "ORAN"
+     ],
+     "rows": [
+      [
+       "0–1 ay",
+       "%100"
+      ],
+      [
+       "1–3 ay",
+       "%90"
+      ],
+      [
+       "3–6 ay",
+       "%80"
+      ],
+      [
+       "6–12 ay",
+       "%65"
+      ],
+      [
+       "1–2 yıl",
+       "%50"
+      ],
+      [
+       "2–3 yıl",
+       "%35"
+      ],
+      [
+       "3–4 yıl",
+       "%25"
+      ],
+      [
+       "4 yıl ve üstü",
+       "%15"
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Örnek: Güncel fiyatı 6.000 TL olan ve 8 ay önce alınmış bir çiftin değeri 6.000 × %65 = 3.900 TL'dir."
+    },
+    {
+     "type": "paragraph",
+     "text": "4.4. Ayakkabının kondisyonu için ayrıca bir indirim yapılmaz; hesapta yalnız yaş katsayısı kullanılır."
     },
     {
      "type": "section",
-     "text": "5. Aktarım"
+     "id": "bolum-c-5",
+     "text": "5. Satın alma belgesi"
+    },
+    {
+     "type": "paragraph",
+     "text": "5.1. Değer üzerinden tazmin için Müşteri'nin satın alma belgesi sunması gerekir. Belge olarak şunlar kabul edilir: fatura ya da e-Arşiv fatura, satış fişi, satıcının sipariş kaydı, alışverişe ait banka ya da kart işlem kaydı."
+    },
+    {
+     "type": "paragraph",
+     "text": "5.2. Yıkat sunulan her belgeyi ve kanıtı değerlendirir ve doğruluğunu kontrol eder. Kontrol üç adımdır:"
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "text": "Faturanın Gelir İdaresi'nin e-Arşiv sorgusunda doğrulanması."
+      },
+      {
+       "text": "Satıcının, markanın yetkili satıcısı olduğunun doğrulanması."
+      },
+      {
+       "text": "Belgedeki ürün kodunun ayakkabının iç etiketiyle eşleşmesi."
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "5.3. Yurt dışı alışverişi gibi bu adımlarla doğrulanamayan belgeler için Yıkat ayrıca araştırma yapar ve Müşteri'den ek bilgi isteyebilir."
+    },
+    {
+     "type": "paragraph",
+     "text": "5.4. Sahte, değiştirilmiş ya da ayakkabıyla eşleşmeyen belge kabul edilmez."
+    },
+    {
+     "type": "section",
+     "id": "bolum-c-6",
+     "text": "6. Belge sunulmazsa"
+    },
+    {
+     "type": "paragraph",
+     "text": "Müşteri satın alma belgesi sunmazsa ya da sunduğu belge doğrulanamazsa tazmin şeklini Yıkat belirler ve şu şekilde uygular:"
     },
     {
      "type": "bullets",
      "items": [
-      "iyzico (iyzi Ödeme ve Elektronik Para Hizmetleri A.Ş. — TCMB lisanslı ödeme ve elektronik para kuruluşu)."
+      "O çift için ödenen temizlik ücreti iade edilir.",
+      "Hasarın giderilmesi için gereken onarım ücreti ödenir. Onarım ücreti, aynı iş için piyasadaki ortalama lostra ya da tamir ücretidir."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Belgeyle hesaplanan tazminat, bu maddeye göre ödenecek tutarın altına düşemez."
+    },
+    {
+     "type": "section",
+     "id": "bolum-c-7",
+     "text": "7. Müşteri'nin seçeceği iki yol"
+    },
+    {
+     "type": "paragraph",
+     "text": "Belgeli hasarda Yıkat, Müşteri'ye iki seçenek sunar; seçimi Müşteri yapar:"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "SEÇENEK",
+      "YIKAT'IN ÖDEDİĞİ",
+      "AYAKKABI"
+     ],
+     "rows": [
+      [
+       "A",
+       "4. maddeye göre hesaplanan tutarın tamamı",
+       "Yıkat'ta kalır"
+      ],
+      [
+       "B",
+       "4. maddeye göre hesaplanan tutarın yarısı ve ücretsiz tamir denemesi (tamirin sonucu için garanti verilmez)",
+       "Müşteri'ye geri teslim edilir"
+      ]
      ]
     },
     {
      "type": "section",
-     "text": "6. Saklı Kartı Silme"
+     "id": "bolum-c-8",
+     "text": "8. Tazminatın tutarı"
+    },
+    {
+     "type": "paragraph",
+     "text": "8.1. Taraflar, ayakkabının değerinin ve tazminat tutarının bu bölümdeki yöntemle belirleneceğini kabul eder. Bu yöntemle hesaplanan tutarın üzerinde talepte bulunulamaz."
+    },
+    {
+     "type": "paragraph",
+     "text": "8.2. Yıkat'ın kastı ya da ağır kusuru hâli ile Müşteri'nin kanundan doğan ve sözleşmeyle kaldırılamayan hakları saklıdır."
+    },
+    {
+     "type": "section",
+     "id": "bolum-c-9",
+     "text": "9. Kayıp"
+    },
+    {
+     "type": "paragraph",
+     "text": "Geri teslim edilemeyen ve 20 iş günü içinde bulunamayan çift kayıp sayılır. Kayıp çift, belge varsa 4. maddeye göre hesaplanan tutarın tamamıyla, belge yoksa 6. maddeye göre tazmin edilir; ayrıca o çift için ödenen temizlik ücreti iade edilir."
+    },
+    {
+     "type": "section",
+     "id": "bolum-c-10",
+     "text": "10. Başvuru, uzlaşma ve ödeme adımları"
+    },
+    {
+     "type": "steps",
+     "items": [
+      {
+       "lead": "Bildirim.",
+       "text": "Hasarı Yıkat fark ederse Müşteri'ye fotoğraflarla bildirir. Müşteri fark ederse uygulamadan, destek@yikat.tech adresinden ya da 0850 303 31 93 numaralı hattan fotoğrafla bildirir."
+      },
+      {
+       "lead": "İnceleme.",
+       "text": "Yıkat fotoğraf kayıtlarını karşılaştırır ve en geç 14 gün içinde Müşteri'ye yanıt verir."
+      },
+      {
+       "lead": "Belge.",
+       "text": "Müşteri satın alma belgesini gönderir; Yıkat 5. maddedeki kontrolü yapar."
+      },
+      {
+       "lead": "Teklif.",
+       "text": "Yıkat hesapladığı tutarı, hesabın dayanağını ve 7. maddedeki iki seçeneği Müşteri'ye yazılı olarak bildirir."
+      },
+      {
+       "lead": "Uzlaşma.",
+       "text": "Müşteri seçtiği yolu ve tutarı yazılı olarak kabul eder (\"anlaştık\"). Kabul, sipariş kaydına işlenir."
+      },
+      {
+       "lead": "Ödeme.",
+       "text": "Tazminat, yazılı uzlaşma tarihinden itibaren en geç 30 iş günü içinde Müşteri'nin bildirdiği banka hesabına ödenir. İade edilecek temizlik ücreti, en geç 14 gün içinde ödemenin yapıldığı karta iade edilir."
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Müşteri teklifi kabul etmezse Bölüm B'nin 18. maddesindeki yollara başvurabilir."
+    },
+    {
+     "type": "section",
+     "id": "bolum-c-11",
+     "text": "11. Dükkân müşterisi"
+    },
+    {
+     "type": "paragraph",
+     "text": "Bu bölümdeki kurallar, siparişini Yıkat dükkânından veren müşteri için de aynen geçerlidir (Kullanım Koşulları, Bölüm B, 7. madde)."
+    },
+    {
+     "type": "part",
+     "id": "bolum-d",
+     "text": "Bölüm D: Ücret Tablosu"
+    },
+    {
+     "type": "paragraph",
+     "text": "Müşteri'den istenebilecek bütün bedeller bu tablodadır. Tabloda yazmayan hiçbir bedel istenmez. Bütün tutarlar Türk lirasıdır ve KDV dahildir."
+    },
+    {
+     "type": "section",
+     "id": "bolum-d-1",
+     "text": "1. Siparişte ödenen bedeller"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "BEDEL",
+      "TUTAR",
+      "NE ZAMAN"
+     ],
+     "rows": [
+      [
+       "Temizlik ücreti",
+       "Ayakkabının türüne göre; ödemeden önce sipariş özetinde gösterilen tutar",
+       "Her siparişte, çift başına"
+      ],
+      [
+       "Hizmet bedeli",
+       "199 TL",
+       "Sipariş toplamı 1.250 TL'nin altındaysa. Toplam 1.250 TL ve üstündeyse alınmaz. Müşteri'nin ilk siparişinde alınmaz"
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Hizmet bedeli, sipariş iptal edildiğinde her durumda iade edilir."
+    },
+    {
+     "type": "section",
+     "id": "bolum-d-2",
+     "text": "2. Siparişten sonra doğabilecek bedeller"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "BEDEL",
+      "TUTAR",
+      "HANGİ DURUMDA",
+      "BÖLÜM B MADDESİ"
+     ],
+     "rows": [
+      [
+       "Tazminat bedeli, alım",
+       "240 TL",
+       "Kurye alım için kapıya vardı; Müşteri'ye ulaşılamadı ya da iptal kuryenin varışından sonra geldi",
+       "9"
+      ],
+      [
+       "Tazminat bedeli, geri teslim",
+       "240 TL",
+       "Kurye teslim için kapıya vardı; Müşteri'ye ulaşılamadı ve \"kapıcıya ya da komşuya bırak\" seçeneği kullanılmamıştı. Çiftin yeniden gönderilmesi için ödenir",
+       "12"
+      ],
+      [
+       "Kurye masrafı, gidiş ve dönüş",
+       "En fazla 480 TL",
+       "Çift teslim alındıktan sonra işlem yapılmadan geri gönderilirse: farklı çift için fark ödenmezse, risk bildirimine \"işlem yapma\" denirse ya da Müşteri teslim alınan çifti işlem yapılmadan geri isterse",
+       "5.3, 9.3, 11.4"
+      ],
+      [
+       "Tür farkı",
+       "Gönderilen çiftin türünün liste fiyatı ile siparişte ödenen fiyat arasındaki fark",
+       "Kuryeye siparişte kayıtlı olandan farklı bir çift verilirse",
+       "5.3"
+      ]
+     ]
+    },
+    {
+     "type": "section",
+     "id": "bolum-d-3",
+     "text": "3. Tazminat bedelinin sınırı"
+    },
+    {
+     "type": "paragraph",
+     "text": "Tazminat bedeli ve kurye masrafı, kurye firmasının o iş için Yıkat'tan tahsil ettiği tutarı aşamaz. Tek yön 240 TL, gidiş ve dönüş birlikte en fazla 480 TL'dir."
+    },
+    {
+     "type": "section",
+     "id": "bolum-d-4",
+     "text": "4. Alınmayan bedeller"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "KONU",
+      "BEDEL"
+     ],
+     "rows": [
+      [
+       "Alım aralığı başlamadan ya da kurye kapıya varmadan iptal",
+       "Yok"
+      ],
+      [
+       "Kusurlu iş nedeniyle yeniden yıkama, kuryesi dahil",
+       "Yok"
+      ],
+      [
+       "Teslim alınmayan çiftin 60 gün saklanması",
+       "Yok"
+      ],
+      [
+       "Tür tanıma sisteminin hatasından doğan fiyat farkı",
+       "Yok; fark Yıkat'a aittir"
+      ]
+     ]
+    },
+    {
+     "type": "section",
+     "id": "bolum-d-5",
+     "text": "5. Tutarların değişmesi"
+    },
+    {
+     "type": "paragraph",
+     "text": "Bu tablodaki bir tutar değiştiğinde sözleşmenin yeni sürümü yayımlanır. Yeni tutar yalnız yeni sürümü onaylayarak verilen siparişlere uygulanır."
+    },
+    {
+     "type": "part",
+     "id": "bolum-e",
+     "text": "Bölüm E: Teslimat, İptal ve İade"
+    },
+    {
+     "type": "paragraph",
+     "text": "Bu bölüm, Bölüm B'deki alım, teslim, iptal ve iade kurallarının özetidir. Sitedeki \"Teslimat ve İade\" ile uygulamadaki \"İptal ve İade Koşulları\" sayfalarının yerine geçer. Özet ile Bölüm B arasında fark olursa Bölüm B geçerlidir."
+    },
+    {
+     "type": "section",
+     "id": "bolum-e-1",
+     "text": "1. Alım"
     },
     {
      "type": "bullets",
      "items": [
-      "Kayıtlı kartınızın silinmesini dilediğiniz an destek@yikat.tech adresine yazarak isteyebilirsiniz.",
-      "Hesap silme talebinizde kayıtlı kartlarınız otomatik olarak silinir.",
-      "İşlem kayıtları, vergi mevzuatının öngördüğü süre boyunca saklanır (kart bilgisi değil, işlem kaydı)."
+      "Alım gününü ve aralığını siparişte sen seçersin: 12.00–15.00, 15.00–18.00 ya da 18.00–22.00.",
+      "Alımı Yıkat'ın anlaşmalı kurye firması yapar. Hizmet İstanbul'da, kurye firmasının hizmet verdiği bölgelerde sunulur; hizmet verilmeyen adresten sipariş oluşturulamaz.",
+      "Yıkat seçtiğin aralıkta gelemeyecekse önceden haber verir ve yeni aralık önerir. Kabul etmezsen siparişini ücretsiz iptal edersin.",
+      "Kurye kapına vardığında sana ulaşamazsa 5 dakika bekler ve seni 2 kez arar."
      ]
     },
     {
      "type": "section",
-     "text": "7. Haklarınız"
+     "id": "bolum-e-2",
+     "text": "2. Teslim süresi ve geri teslim"
     },
     {
-     "type": "paragraph",
-     "text": "KVKK md. 11 kapsamındaki haklarınızı \"KVKK İlgili Kişi Başvuru Formu\" üzerinden kullanabilirsiniz."
+     "type": "bullets",
+     "items": [
+      "Tahmini teslim süresi, çiftin teslim alındığı günden itibaren 4–5 iş günüdür. Özel durum varsa süre uzayabilir ve yeni tarih sana bildirilir. Süre hiçbir hâlde 30 iş gününü geçemez.",
+      "Çift hazır olduğunda uygulama bildirimi alırsın ve geri teslim gününü ve saat aralığını seçersin. 2 saat içinde seçmezsen aynı bildirim WhatsApp'tan da gelir.",
+      "Adreste olmayacaksan \"kapıcıya ya da komşuya bırak\" seçeneğiyle çiftin bırakılacağı kişiyi ya da yeri yazabilirsin. Yazdığın kişiye ya da yere yapılan teslimden sonra sorumluluk sendedir.",
+      "Kurye teslim için kapına varır, sana ulaşamaz ve bu seçeneği kullanmamışsan çift dükkâna döner. Yeniden gönderilmesi için 240 TL tazminat bedeli ödeme bağlantısıyla alınır; ödediğinde yeni teslim aralığını seçersin.",
+      "Hazır olduğu bildirilen çift 60 gün ücretsiz saklanır."
+     ]
     },
     {
      "type": "section",
-     "text": "8. Rıza Nasıl Alınır"
+     "id": "bolum-e-3",
+     "text": "3. Cayma hakkı"
     },
     {
      "type": "paragraph",
-     "text": "Kartınızı kaydetmeyi ödeme sırasında iyzico'nun ödeme sayfasında siz seçersiniz; bu seçenek hiçbir zaman önceden işaretli gelmez. Rıza vermek isteğe bağlıdır; kartınızı kaydetmezseniz her ödemede kart bilginizi yeniden girersiniz ve hizmetten yararlanmanız etkilenmez."
+     "text": "14 gün içinde gerekçe göstermeden cayabilirsin. Hizmet, seçtiğin alım aralığının başlangıcında başlar; cayma hakkın bu anda sona erer."
     },
     {
-     "type": "note",
-     "text": "Kart saklama kullanıma açıktır. Kartınız iyzico'da saklanır; Yıkat kart numaranızı hiçbir aşamada görmez. Kayıtlı kartınızın silinmesini dilediğiniz zaman destek@yikat.tech adresine yazarak isteyebilirsiniz."
+     "type": "section",
+     "id": "bolum-e-4",
+     "text": "4. İptal"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "DURUM",
+      "ÖDEYECEĞİN",
+      "İADE"
+     ],
+     "rows": [
+      [
+       "Alım aralığı başlamadan iptal",
+       "0 TL",
+       "Tamamı, hizmet bedeli dahil"
+      ],
+      [
+       "Alım aralığı içinde, kurye kapına varmadan iptal",
+       "0 TL",
+       "Tamamı, hizmet bedeli dahil"
+      ],
+      [
+       "Kurye kapına vardıktan sonra iptal",
+       "240 TL tazminat bedeli",
+       "Ödediğin tutardan 240 TL düşülür"
+      ],
+      [
+       "Kurye kapına vardı, sana ulaşılamadı; siparişi iptal etmiyor, yeniden kurye istiyorsun",
+       "240 TL tazminat bedeli, ödeme bağlantısıyla",
+       "İade yok; sipariş sürer"
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Siparişini uygulamadaki \"Siparişi iptal et\" düğmesiyle, destek@yikat.tech adresinden ya da 0850 303 31 93'ten iptal edebilirsin. Çift teslim alındıktan sonra iptal uygulamadan yapılamaz; destek hattına yazman gerekir."
+    },
+    {
+     "type": "section",
+     "id": "bolum-e-5",
+     "text": "5. İade"
+    },
+    {
+     "type": "paragraph",
+     "text": "İade, iptalden itibaren en geç 14 gün içinde ödemeyi yaptığın karta yapılır; senden masraf alınmaz. Tutarın kartına yansıma süresi bankana göre değişebilir."
+    },
+    {
+     "type": "section",
+     "id": "bolum-e-6",
+     "text": "6. Sonuçtan memnun kalmazsan"
+    },
+    {
+     "type": "paragraph",
+     "text": "Çiftin ücretsiz olarak yeniden yıkanır; kuryesi için bedel alınmaz. Kanundan doğan diğer hakların saklıdır. Hasar ve kayıpta uygulanacak kurallar Bölüm C'dedir."
+    },
+    {
+     "type": "part",
+     "id": "bolum-f",
+     "text": "Bölüm F: Ödeme ve Güvenli Alışveriş"
+    },
+    {
+     "type": "section",
+     "id": "bolum-f-1",
+     "text": "1. Ödeme yöntemi"
+    },
+    {
+     "type": "paragraph",
+     "text": "Ödeme yalnız banka ya da kredi kartıyla ve çevrim içi olarak yapılır. Kapıda nakit ya da kapıda kartla ödeme yoktur."
+    },
+    {
+     "type": "section",
+     "id": "bolum-f-2",
+     "text": "2. Tutar ne zaman çekilir"
+    },
+    {
+     "type": "paragraph",
+     "text": "Sipariş tutarı, siparişi onayladığında kartından tahsil edilir. Ödeme sağlayıcısı ödemeyi doğrulamadan sipariş kesinleşmez. Yarıda bırakılan ya da başarısız olan ödeme denemesi sipariş oluşturmaz."
+    },
+    {
+     "type": "section",
+     "id": "bolum-f-3",
+     "text": "3. Ödeme güvenliği"
+    },
+    {
+     "type": "bullets",
+     "items": [
+      "Ödeme, lisanslı ödeme kuruluşu iyzico'nun ödeme ekranında yapılır. Kart bilgilerini yalnız bu ekrana girersin.",
+      "Yıkat kart numaranın tamamını ve güvenlik kodunu görmez, saklamaz.",
+      "Bankan gerekli gördüğünde 3D Secure doğrulaması istenir.",
+      "TC kimlik numaran istenmez."
+     ]
+    },
+    {
+     "type": "section",
+     "id": "bolum-f-4",
+     "text": "4. Kart saklama"
+    },
+    {
+     "type": "paragraph",
+     "text": "Rıza verirsen kartın sonraki ödemeler için iyzico tarafından saklanır. Rıza yalnız iyzico'nun ödeme ekranında verilir ve isteğe bağlıdır. Ayrıntı Gizlilik ve KVKK Aydınlatma Metni'nin Bölüm C'sindedir (4. madde)."
+    },
+    {
+     "type": "section",
+     "id": "bolum-f-5",
+     "text": "5. Siparişten sonra doğan bedeller"
+    },
+    {
+     "type": "paragraph",
+     "text": "Siparişten sonra bir bedel doğarsa (örnek: kapıya varıp boş dönen kurye için 240 TL tazminat bedeli) bu bedel sana gönderilen ödeme bağlantısıyla ya da iade tutarından düşülerek tahsil edilir. Ödeme bağlantısı 24 saat geçerlidir; süresi dolarsa talebinle yenisi gönderilir. İstenebilecek bütün bedeller Bölüm D'dedir."
+    },
+    {
+     "type": "section",
+     "id": "bolum-f-6",
+     "text": "6. İade"
+    },
+    {
+     "type": "paragraph",
+     "text": "İadeler, en geç 14 gün içinde ödemeyi yaptığın karta yapılır. Tutarın kartına yansıma süresi bankana göre değişebilir."
+    },
+    {
+     "type": "section",
+     "id": "bolum-f-7",
+     "text": "7. Fatura"
+    },
+    {
+     "type": "paragraph",
+     "text": "Her sipariş için e-Arşiv fatura düzenlenir ve kayıtlı e-posta adresine gönderilir."
+    },
+    {
+     "type": "section",
+     "id": "bolum-f-8",
+     "text": "8. İletişim"
+    },
+    {
+     "type": "paragraph",
+     "text": "Ödemeyle ilgili soruların için: destek@yikat.tech · 0850 303 31 93"
+    }
+   ],
+   "parts": [
+    {
+     "id": "bolum-a",
+     "letter": "a",
+     "title": "Bölüm A: Ön Bilgilendirme Formu"
+    },
+    {
+     "id": "bolum-b",
+     "letter": "b",
+     "title": "Bölüm B: Mesafeli Hizmet Sözleşmesi"
+    },
+    {
+     "id": "bolum-c",
+     "letter": "c",
+     "title": "Bölüm C: Hasar, Kayıp ve Tazmin Kuralları"
+    },
+    {
+     "id": "bolum-d",
+     "letter": "d",
+     "title": "Bölüm D: Ücret Tablosu"
+    },
+    {
+     "id": "bolum-e",
+     "letter": "e",
+     "title": "Bölüm E: Teslimat, İptal ve İade"
+    },
+    {
+     "id": "bolum-f",
+     "letter": "f",
+     "title": "Bölüm F: Ödeme ve Güvenli Alışveriş"
     }
    ]
   },
-  "acikRiza": {
-   "navTitle": "Açık Rıza",
-   "heading": "Açık Rıza Metni",
-   "subtitle": "KVKK md. 5/1 kapsamında rıza gerektiren işlemeler ve bugünkü durum · 10 Ekim 2026 · Güncelleme: 9 Aralık 2026",
+  "gizlilik-ve-kvkk": {
+   "navTitle": "Gizlilik ve KVKK Aydınlatma Metni",
+   "heading": "Gizlilik ve KVKK Aydınlatma Metni",
+   "subtitle": "Sürüm 3.0 · Hazırlanma tarihi: 9 Aralık 2026 · Yürürlük: yayımlandığı gün",
+   "version": "3.0",
+   "date": "9 Aralık 2026",
    "blocks": [
     {
      "type": "paragraph",
-     "text": "Bu metin, Yıkat'ın hangi kişisel veri işleme faaliyetlerini açık rızaya bağlı saydığını ve bu rızaların nasıl alınacağını açıklar. KVKK Aydınlatma Metni ile birlikte okunmalıdır."
+     "text": "Bu metin, kişisel verilerinin nasıl işlendiğini anlatır ve beş bölümdür. Bilgilendirme amaçlıdır: hesap açarken \"Gizlilik ve KVKK Aydınlatma Metni'ni okudum.\" kutusuyla okuduğunu onaylaman istenir. Bu onay açık rıza değildir; Bölüm C'deki izinlerin hiçbirini vermiş olmazsın. O izinler ekranda ayrı, boş gelen ve isteğe bağlı kutularla sorulur."
     },
     {
-     "type": "note",
-     "text": "Aşağıdaki başlıklardan ikisi açık rızanıza dayanır: ticari elektronik ileti (§1) ve kart saklama (§4). Ticari elektronik ileti için rızayı Profil › Gizlilik Tercihleri ekranından dilediğiniz zaman verebilir, aynı kolaylıkla geri alabilirsiniz; her karar, konusu, metin sürümü ve tarihiyle kayda alınır. Kart saklama için rızanızı, ödeme sırasında iyzico'nun ödeme sayfasında kartınızı kaydetmeyi seçerek verirsiniz; bu seçenek hiçbir zaman önceden işaretli gelmez. Bu rızayı, destek@yikat.tech adresine yazıp kayıtlı kartınızın silinmesini isteyerek geri alabilirsiniz. §2 (yurt dışına aktarım) ve §3 (hizmet iyileştirme) rızaya dayanmaz — bu ikisinin hukuki dayanağı ilgili başlıkta ayrıca belirtilmiştir — bu nedenle onlar için açılıp kapanan bir seçenek bulunmaz."
-    },
-    {
-     "type": "section",
-     "text": "1. Ticari Elektronik İleti / Pazarlama Bildirimleri"
-    },
-    {
-     "type": "paragraph",
-     "text": "Durum: Yıkat şu anda toplu kampanya, indirim veya duyuru amaçlı ticari elektronik ileti göndermemektedir; size SMS gönderilmemektedir. Aldığınız bildirimler yalnızca kendi siparişinize ve kendi davet ödülünüze ilişkindir. Toplu kampanya iletilerine başlamadan önce, 6563 sayılı Kanun ve KVKK md. 5/1 uyarınca onayınız uygulama içinde ayrıca istenecek, İleti Yönetim Sistemi'ne (İYS) kaydedilecek ve her iletide çıkış (ret) imkânı sunulacaktır."
-    },
-    {
-     "type": "note",
-     "text": "Not: Sipariş durumu, teslimat ve hesabınıza ilişkin işlevsel/zorunlu bildirimler ticari elektronik ileti değildir; rızadan bağımsız olarak, hizmetin parçası olarak gönderilir. Bu bildirimleri cihazınızın bildirim ayarlarından kapatabilirsiniz."
-    },
-    {
-     "type": "section",
-     "text": "2. Yurt Dışına Aktarım"
-    },
-    {
-     "type": "paragraph",
-     "text": "Durum: Barındırma, e-posta, anlık bildirim, kullanım analitiği, hata kaydı ve adres–koordinat çevirisi hizmetlerimizin sunucuları yurt dışındadır (ayrıntı: KVKK Aydınlatma Metni §6). Bu aktarımlar açık rızaya değil, KVKK md. 9'da öngörülen güvence mekanizmalarına dayandırılmaktadır. Bu nedenle sizden yurt dışına aktarım için ayrıca rıza istenmez."
-    },
-    {
-     "type": "section",
-     "text": "3. Değerlendirme ve Hizmet İyileştirme"
-    },
-    {
-     "type": "paragraph",
-     "text": "Durum: Sipariş ve değerlendirme verilerinin hizmet kalitesini ölçmek için analiz edilmesi ile uygulama içi kullanım analitiği ve hata kayıtları, açık rızaya değil KVKK md. 5/2-f'deki meşru menfaate dayanır (ayrıntı: Gizlilik Politikası §4). Bu işlemeye itiraz etme ve durdurulmasını isteme hakkınız vardır; talebinizi §5'teki iletişim yollarından iletebilirsiniz."
-    },
-    {
-     "type": "section",
-     "text": "4. Kart Saklama"
+     "type": "table",
+     "columns": [
+      "BÖLÜM",
+      "İÇERİK"
+     ],
+     "rows": [
+      [
+       "A",
+       "Gizlilik Politikası: kısa özet"
+      ],
+      [
+       "B",
+       "KVKK Aydınlatma Metni"
+      ],
+      [
+       "C",
+       "İzne Bağlı İşlemler: tanıtım iletisi, fotoğraf paylaşımı, ölçüm, kart saklama"
+      ],
+      [
+       "D",
+       "Uygulama İzinleri ve Çerezler"
+      ],
+      [
+       "E",
+       "Kısa sürümler: WhatsApp ve Instagram satırı, dükkân levhası"
+      ]
+     ]
     },
     {
      "type": "paragraph",
-     "text": "Durum: Kart saklama kullanıma açıktır. Kartınızı kaydetmeyi ödeme sırasında iyzico'nun ödeme sayfasında siz seçersiniz; bu seçim açık rızanızdır ve seçenek hiçbir zaman önceden işaretli gelmez. Kartınız iyzico'da saklanır; Yıkat kart numaranızı görmez. Kayıtlı kartınızın silinmesini destek@yikat.tech adresine yazarak isteyebilirsiniz (ayrıntı: Kart Saklama Metni)."
+     "text": "Önceki KVKK Aydınlatma Metni, Gizlilik Politikası, Açık Rıza ve İzin Metinleri, Kart Saklama Metni ile Uygulama İzinleri ve Çerez Metni'nin yerine geçer; bu metinlerin bütün maddeleri buradadır. Bir bölümde \"madde\" denildiğinde, aksi yazmıyorsa o bölümün maddesi kastedilir."
+    },
+    {
+     "type": "part",
+     "id": "bolum-a",
+     "text": "Bölüm A: Gizlilik Politikası"
+    },
+    {
+     "type": "paragraph",
+     "text": "Bu bölüm, Bölüm B'deki aydınlatma metninin sade özetidir. İkisi arasında fark olursa Bölüm B geçerlidir."
     },
     {
      "type": "section",
-     "text": "5. Rıza Verme ve Geri Alma"
+     "id": "bolum-a-1",
+     "text": "1. Hangi verileri topluyoruz"
     },
     {
      "type": "bullets",
      "items": [
-      "Rıza istenen her işleme için rıza ayrı ayrı verilir; birini vermemeniz diğerlerini etkilemez ve Yıkat'ın temel hizmetlerinden (sipariş verme, teslimat, ödeme) yararlanmanıza engel olmaz.",
-      "Profil › Gizlilik Tercihleri ekranından verdiğiniz her rıza; hangi konuya ilişkin olduğu, metin sürümü ve tarihiyle birlikte kayda alınır.",
-      "Rızanızı dilediğiniz zaman geri alabilirsiniz ve geri almak, vermek kadar kolaydır. Uygulamada ticari elektronik ileti için Profil › Gizlilik Tercihleri ekranından ilgili rızayı kapatmanız yeterlidir; bu anında geçerli olur. Kart saklama rızası için kayıtlı kartınızın silinmesini destek@yikat.tech adresine yazarak istemeniz yeterlidir. Dilerseniz destek@yikat.tech adresine yazarak veya 0850 303 31 93 numarasını arayarak da geri alabilirsiniz; bu yolla ulaşan talepler en geç 30 gün içinde sonuçlandırılır.",
-      "Rızanızı geri aldığınızda, geri alma anından itibaren ilgili işleme durdurulur; geçmişte hukuka uygun olarak yapılmış işlemeler bundan etkilenmez."
+      "Adın, telefonun, e-postan ve adresin.",
+      "Siparişlerin, ödeme durumun ve kartının yalnız son dört hanesi.",
+      "Ayakkabı fotoğrafları: senin çektiğin, dükkânın kabul ve bitişte çektiği, kuryenin alım ve teslimde çektiği.",
+      "WhatsApp, Instagram ve uygulama içinden bize yazdıkların.",
+      "Uygulamanın çalışması için gereken teknik kayıtlar."
      ]
+    },
+    {
+     "type": "section",
+     "id": "bolum-a-2",
+     "text": "2. Neden topluyoruz"
+    },
+    {
+     "type": "paragraph",
+     "text": "Siparişini almak, ayakkabını alıp temizleyip geri getirmek, ödemeni almak, faturanı kesmek, sorularını yanıtlamak ve bir sorun çıktığında ne olduğunu kayıtlardan görebilmek için."
+    },
+    {
+     "type": "section",
+     "id": "bolum-a-3",
+     "text": "3. Kimlerle paylaşıyoruz"
+    },
+    {
+     "type": "paragraph",
+     "text": "Verilerini yalnız hizmeti verebilmek için birlikte çalıştığımız firmalarla paylaşıyoruz: kurye firması (Paket Taxi), ödeme kuruluşu (iyzico), e-fatura sağlayıcısı (Robom), SMS sağlayıcısı (Netgsm), yapay zekâ sağlayıcısı ve uygulamanın altyapı sağlayıcıları. Tam liste ve hangi verinin kime gittiği Bölüm B'nin 6. maddesindedir. Verilerini satmıyoruz."
+    },
+    {
+     "type": "section",
+     "id": "bolum-a-4",
+     "text": "4. Yapay zekâ"
+    },
+    {
+     "type": "paragraph",
+     "text": "Ayakkabının türünü fotoğraftan yapay zekâ destekli bir sistem belirler. Sorularını yapay zekâ destekli bir asistan yanıtlayabilir. Sonuca itiraz edersen bir Yıkat çalışanı inceler."
+    },
+    {
+     "type": "section",
+     "id": "bolum-a-5",
+     "text": "5. Ne kadar saklıyoruz"
+    },
+    {
+     "type": "paragraph",
+     "text": "Ayakkabı fotoğraflarını en az 2 yıl, sipariş kayıtlarını 3 yıl, fatura kayıtlarını 10 yıl saklıyoruz. Hesabını sildiğinde verilerin 30 gün sonra anonim hâle getirilir; yasal olarak saklanması gereken kayıtlar süresi boyunca tutulur."
+    },
+    {
+     "type": "section",
+     "id": "bolum-a-6",
+     "text": "6. İzne bağlı işlemler"
+    },
+    {
+     "type": "paragraph",
+     "text": "Şunları yalnız ayrıca izin verirsen yaparız; izin vermek zorunda değilsin ve istediğin zaman geri alabilirsin:"
+    },
+    {
+     "type": "bullets",
+     "items": [
+      "Kampanya ve tanıtım iletisi göndermek.",
+      "Ayakkabının önce ve sonra fotoğrafını paylaşmak.",
+      "Ölçüm ve reklam izlemesi yapmak.",
+      "Kartını sonraki ödemeler için iyzico'da saklamak."
+     ]
+    },
+    {
+     "type": "section",
+     "id": "bolum-a-7",
+     "text": "7. Güvenlik"
+    },
+    {
+     "type": "paragraph",
+     "text": "Verilerine yalnız yetkili kişiler erişir; bağlantılar şifrelidir; fotoğraflar herkese açık olmayan depolamada tutulur. Verilerini etkileyen bir ihlal olursa en geç 72 saat içinde Kişisel Verileri Koruma Kurulu'na ve ardından sana bildiririz."
+    },
+    {
+     "type": "section",
+     "id": "bolum-a-8",
+     "text": "8. Çocuklar"
+    },
+    {
+     "type": "paragraph",
+     "text": "Uygulama 18 yaşından büyükler içindir. 18 yaşından küçük birine ait veri bilerek toplanmaz."
+    },
+    {
+     "type": "section",
+     "id": "bolum-a-9",
+     "text": "9. Hakların ve iletişim"
+    },
+    {
+     "type": "paragraph",
+     "text": "Verilerinin ne olduğunu öğrenebilir, düzeltilmesini ya da silinmesini isteyebilirsin. Başvuru: www.yikat.tech/kvkk-basvuru-formu · destek@yikat.tech · 0850 303 31 93. Başvurun en geç 30 gün içinde yanıtlanır."
+    },
+    {
+     "type": "part",
+     "id": "bolum-b",
+     "text": "Bölüm B: KVKK Aydınlatma Metni"
+    },
+    {
+     "type": "paragraph",
+     "text": "Bu metin, 6698 sayılı Kişisel Verilerin Korunması Kanunu'nun (KVKK) 10. maddesi uyarınca, kişisel verilerinin kim tarafından, hangi amaçla ve hangi hukuki sebeple işlendiğini, kimlere aktarıldığını ve haklarını anlatır. Bilgilendirme amaçlıdır. Hesap açarken okuduğunu onaylaman istenir; bu onay açık rıza değildir ve hiçbir izni vermiş olmazsın."
+    },
+    {
+     "type": "section",
+     "id": "bolum-b-1",
+     "text": "1. Veri sorumlusu"
+    },
+    {
+     "type": "paragraph",
+     "text": "Ahmet Kaan Evrensel (şahıs işletmesi, marka: Yıkat) · Sakızağacı Mahallesi İskele Caddesi No:15-B, 34142 Bakırköy/İstanbul · Vergi kimlik no: 3830369314 · Telefon: 0850 303 31 93 · E-posta: destek@yikat.tech"
+    },
+    {
+     "type": "paragraph",
+     "text": "Bu metin Yıkat uygulamasını, www.yikat.tech sitesini, Yıkat'ın WhatsApp ve Instagram hesaplarını ve Yıkat dükkânını kapsar."
+    },
+    {
+     "type": "section",
+     "id": "bolum-b-2",
+     "text": "2. İşlenen kişisel veriler"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "VERİ GRUBU",
+      "İÇERİK"
+     ],
+     "rows": [
+      [
+       "Kimlik",
+       "Ad, soyad. Google ya da Apple ile girişte bu bilgiler sağlayıcıdan gelir"
+      ],
+      [
+       "İletişim",
+       "E-posta, telefon, teslimat alıcısının adı ve telefonu"
+      ],
+      [
+       "Adres",
+       "Alım ve teslim adresi, adresten türetilen yaklaşık konum, teslimat notu (\"kapıcıya ya da komşuya bırak\" notu dahil). Cihazının anlık konumu yalnız adres formunu doldurmak için, iznin varsa kullanılır; saklanmaz"
+      ],
+      [
+       "Sipariş ve işlem",
+       "Sipariş içeriği ve geçmişi, ayakkabı türü, notlar, özel durum beyanı, tutar, iade ve ek bedel kayıtları, onayladığın metinlerin sürümü ve onay zamanı, puan ve yorum"
+      ],
+      [
+       "Ödeme",
+       "Ödeme durumu, tutar, kartın maskelenmiş hâli (son dört hane). Kart numarasının tamamı ve güvenlik kodu Yıkat'a ulaşmaz"
+      ],
+      [
+       "Ayakkabı fotoğrafları",
+       "Senin sipariş fotoğrafın ve ek fotoğrafların, dükkânın kabul ve bitiş fotoğrafları, kuryenin alım ve teslim fotoğrafları"
+      ],
+      [
+       "Yazışmalar",
+       "WhatsApp, Instagram, e-posta ve uygulama içi destek yazışmalarının içeriği"
+      ],
+      [
+       "Güvenlik ve cihaz",
+       "Tek kullanımlık giriş kodu kayıtları, giriş sağlayıcısındaki kullanıcı kimliği, bildirim anahtarı, ödeme sırasında IP adresi, teknik kayıtlar"
+      ],
+      [
+       "Kullanım ve hata kayıtları",
+       "Takma adlı kullanım olayları, hata izleri, cihaz ve uygulama sürümü"
+      ],
+      [
+       "Dükkân müşterisi",
+       "Ad, varsa telefon, sipariş içeriği, kabul ve bitiş fotoğrafları"
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Sağlık, din, biyometri gibi özel nitelikli kişisel veri toplanmaz."
+    },
+    {
+     "type": "section",
+     "id": "bolum-b-3",
+     "text": "3. İşleme amaçları ve hukuki sebepler"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "AMAÇ",
+      "HUKUKİ SEBEP (KVKK MD. 5)"
+     ],
+     "rows": [
+      [
+       "Üyelik ve kimlik doğrulama",
+       "Sözleşmenin kurulması ve ifası (md. 5/2-c)"
+      ],
+      [
+       "Siparişin alınması, alım, temizlik, geri teslim",
+       "Sözleşmenin ifası (md. 5/2-c)"
+      ],
+      [
+       "Ödeme, iade ve ek bedellerin tahsili",
+       "Sözleşmenin ifası (md. 5/2-c)"
+      ],
+      [
+       "Fatura düzenlenmesi ve yasal kayıtların saklanması",
+       "Hukuki yükümlülük (md. 5/2-ç)"
+      ],
+      [
+       "Sipariş ve teslimat bildirimleri",
+       "Sözleşmenin ifası (md. 5/2-c)"
+      ],
+      [
+       "Destek, şikâyet, hasar ve tazmin süreçleri; fotoğraf kayıtlarının delil olarak saklanması",
+       "Hakkın tesisi, kullanılması ve korunması (md. 5/2-e)"
+      ],
+      [
+       "Güvenlik, kötüye kullanımın önlenmesi, hata kayıtları",
+       "Meşru menfaat (md. 5/2-f)"
+      ],
+      [
+       "Tanıtım iletisi gönderilmesi",
+       "Açık rıza (md. 5/1)"
+      ],
+      [
+       "Ölçüm ve reklam izlemesi",
+       "Açık rıza (md. 5/1)"
+      ],
+      [
+       "Önce ve sonra fotoğraflarının paylaşılması",
+       "Açık rıza (md. 5/1)"
+      ],
+      [
+       "Kartın sonraki ödemeler için saklanması (iyzico tarafından)",
+       "Açık rıza (md. 5/1)"
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Açık rızaya dayanan işlemler için rızan bu metnin onayından ayrı olarak, ekranda ayrı kutuyla istenir (Bölüm C); vermek zorunda değilsin ve istediğin zaman geri alabilirsin."
+    },
+    {
+     "type": "section",
+     "id": "bolum-b-4",
+     "text": "4. Yapay zekâ ile işleme"
+    },
+    {
+     "type": "paragraph",
+     "lead": "4.1. Tür belirleme.",
+     "text": "Sipariş verirken çektiğin ayakkabı fotoğrafı, ayakkabının türünü ve buna bağlı fiyatı belirlemek için yapay zekâ destekli bir sistemle işlenir. Fotoğraf bu amaçla yapay zekâ sağlayıcısına iletilir."
+    },
+    {
+     "type": "paragraph",
+     "lead": "4.2. Destek asistanı.",
+     "text": "Uygulamadaki \"Bize sor\" alanında ve WhatsApp hattında yazdıkların, sana yanıt vermek için yapay zekâ destekli bir asistan tarafından işlenebilir."
+    },
+    {
+     "type": "paragraph",
+     "text": "4.3. Yalnız otomatik işleme dayanan ve aleyhine olan bir sonuca (örnek: yanlış belirlenen tür) itiraz edebilirsin; itirazını bir Yıkat çalışanı inceler."
+    },
+    {
+     "type": "section",
+     "id": "bolum-b-5",
+     "text": "5. Verilerin toplanma yöntemi"
+    },
+    {
+     "type": "paragraph",
+     "text": "Veriler; uygulama, site, WhatsApp, Instagram, e-posta, telefon ve dükkân üzerinden, doğrudan senden ve kısmen otomatik yollarla toplanır. Google ya da Apple ile giriş yaparsan ad, soyad ve e-posta bu sağlayıcıdan gelir. Kurye fotoğrafları kurye firmasından gelir."
+    },
+    {
+     "type": "section",
+     "id": "bolum-b-6",
+     "text": "6. Verilerin aktarıldığı taraflar"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "ALICI",
+      "AKTARILAN VERİ VE AMAÇ",
+      "ÜLKE"
+     ],
+     "rows": [
+      [
+       "Paket Taxi (kurye firması)",
+       "Ad, telefon, adres, teslimat notu; yalnız alım ve teslim için",
+       "Türkiye"
+      ],
+      [
+       "iyzico (ödeme kuruluşu)",
+       "Ad, soyad, e-posta, telefon, adres, IP, sipariş numarası, tutar; ödeme ve rızan varsa kart saklama için",
+       "Türkiye"
+      ],
+      [
+       "Robom (e-fatura sağlayıcısı)",
+       "Ad, soyad, adres, e-posta, sipariş içeriği ve tutarı; e-Arşiv fatura için",
+       "Türkiye"
+      ],
+      [
+       "Netgsm (SMS sağlayıcısı)",
+       "Telefon numarası ve ileti içeriği; giriş kodu ve bildirim için",
+       "Türkiye"
+      ],
+      [
+       "Yapay zekâ sağlayıcısı [SAĞLAYICI ADI]",
+       "Ayakkabı fotoğrafı ve destek yazışması; tür belirleme ve asistan yanıtı için",
+       "[ÜLKE]"
+      ],
+      [
+       "Meta (WhatsApp ve Instagram)",
+       "Bu kanallardan yaptığın yazışmalar ve telefon numaran; rızan varsa reklam ölçümü için telefonun özet değeri, sipariş numarası, tutar ve zaman",
+       "[ÜLKE]"
+      ],
+      [
+       "Supabase",
+       "Veritabanı ve dosya barındırma (bütün hesap, sipariş ve fotoğraf verileri)",
+       "Almanya"
+      ],
+      [
+       "Resend",
+       "E-posta adresi ve ileti içeriği; e-posta gönderimi için",
+       "[ÜLKE]"
+      ],
+      [
+       "Expo",
+       "Bildirim anahtarı ve bildirim içeriği; anlık bildirim için",
+       "[ÜLKE]"
+      ],
+      [
+       "PostHog",
+       "Takma adlı kullanım olayları; rızan varsa",
+       "Almanya"
+      ],
+      [
+       "Sentry",
+       "Hata ve çökme kayıtları",
+       "Almanya"
+      ],
+      [
+       "Google ve Apple",
+       "Giriş adımında ad, e-posta, kullanıcı kimliği",
+       "İrlanda ve ABD"
+      ],
+      [
+       "OpenStreetMap (Nominatim)",
+       "Yalnız adres metni; koordinata çevirmek için",
+       "Birleşik Krallık"
+      ],
+      [
+       "Vercel",
+       "Site barındırma, sunucu erişim kayıtları",
+       "[ÜLKE]"
+      ],
+      [
+       "Yetkili kamu kurumları",
+       "Mevzuatın gerektirdiği veriler, talep hâlinde",
+       "Türkiye"
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Verilerin, bu tabloda yazanlar dışında kimseye satılmaz ve reklam amacıyla verilmez."
+    },
+    {
+     "type": "section",
+     "id": "bolum-b-7",
+     "text": "7. Yurt dışına aktarım"
+    },
+    {
+     "type": "paragraph",
+     "text": "Yukarıdaki tabloda ülkesi Türkiye dışında olan sağlayıcılara aktarım, KVKK'nın 9. maddesi uyarınca, Kişisel Verileri Koruma Kurulu'nun ilan ettiği standart sözleşmeyle ve Kurum'a bildirim yapılarak gerçekleştirilir. [YAYIN ÖNCESİ: bu cümle, standart sözleşmeler imzalanıp Kurum'a bildirildikten sonra kesinleşir.]"
+    },
+    {
+     "type": "section",
+     "id": "bolum-b-8",
+     "text": "8. Saklama süreleri"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "VERİ",
+      "SÜRE"
+     ],
+     "rows": [
+      [
+       "Sipariş, kabul, bitiş ve teslim fotoğrafları",
+       "Hizmetin tamamlandığı günden itibaren en az 2 yıl"
+      ],
+      [
+       "Sipariş, onay ve teslimat kayıtları",
+       "3 yıl"
+      ],
+      [
+       "Fatura ve ödeme kayıtları",
+       "10 yıl (vergi ve ticaret mevzuatı)"
+      ],
+      [
+       "Tanıtım iletisi izin ve ret kayıtları",
+       "İznin sona ermesinden itibaren 3 yıl"
+      ],
+      [
+       "Destek yazışmaları",
+       "2 yıl"
+      ],
+      [
+       "Hesap verileri",
+       "Hesap açık olduğu sürece; silme talebinden 30 gün sonra anonim hâle getirilir"
+      ],
+      [
+       "Sitedeki toplu ölçüm sayımları",
+       "90 gün"
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Süresi dolan veriler silinir, yok edilir ya da anonim hâle getirilir."
+    },
+    {
+     "type": "section",
+     "id": "bolum-b-9",
+     "text": "9. Veri güvenliği ve ihlal bildirimi"
+    },
+    {
+     "type": "paragraph",
+     "text": "Yıkat, verilerini korumak için gerekli teknik ve idari önlemleri alır: erişim yetkilendirmesi, şifreli bağlantı, fotoğrafların özel depolamada tutulması. Kişisel verilerini etkileyen bir ihlal olursa Yıkat, ihlali öğrendikten sonra en geç 72 saat içinde Kişisel Verileri Koruma Kurulu'na, ardından en kısa sürede sana bildirir."
+    },
+    {
+     "type": "section",
+     "id": "bolum-b-10",
+     "text": "10. Hakların"
+    },
+    {
+     "type": "paragraph",
+     "text": "KVKK'nın 11. maddesine göre şunları isteyebilirsin:"
+    },
+    {
+     "type": "bullets",
+     "items": [
+      "Verilerinin işlenip işlenmediğini ve işlendiyse buna ilişkin bilgiyi öğrenmek.",
+      "İşlenme amacını ve amacına uygun kullanılıp kullanılmadığını öğrenmek.",
+      "Yurt içinde ve yurt dışında aktarıldığı tarafları öğrenmek.",
+      "Eksik ya da yanlış işlenmiş verinin düzeltilmesini istemek.",
+      "Koşulları oluştuğunda silinmesini ya da yok edilmesini ve bunun aktarılan taraflara bildirilmesini istemek.",
+      "Yalnız otomatik sistemlerle yapılan analiz sonucunda aleyhine bir sonuç çıkmasına itiraz etmek.",
+      "Kanuna aykırı işleme nedeniyle zarara uğradıysan zararının giderilmesini talep etmek."
+     ]
+    },
+    {
+     "type": "section",
+     "id": "bolum-b-11",
+     "text": "11. Başvuru"
+    },
+    {
+     "type": "paragraph",
+     "text": "Başvurunu www.yikat.tech/kvkk-basvuru-formu adresindeki formla, destek@yikat.tech adresine e-postayla ya da yukarıdaki adrese yazılı olarak yapabilirsin. Hesap silme talebini uygulamadan da iletebilirsin. Başvurun en geç 30 gün içinde ücretsiz yanıtlanır."
+    },
+    {
+     "type": "section",
+     "id": "bolum-b-12",
+     "text": "12. Site ziyaretçileri"
+    },
+    {
+     "type": "paragraph",
+     "text": "www.yikat.tech sitesinde üyelik ve ödeme yoktur. Zorunlu olmayan ölçüm ve reklam çerezleri yalnız izin verirsen çalışır; ayrıntı Bölüm D'dedir. Sunucu erişim kayıtları (IP, tarayıcı, cihaz) güvenlik amacıyla işlenir."
+    },
+    {
+     "type": "part",
+     "id": "bolum-c",
+     "text": "Bölüm C: İzne Bağlı İşlemler"
+    },
+    {
+     "type": "paragraph",
+     "text": "Bu bölüm, ekranda sana ayrıca sorulan izinlerin neyi kapsadığını anlatır. Bu metni okuduğunu onaylaman bu izinleri vermiş olman anlamına gelmez."
+    },
+    {
+     "type": "paragraph",
+     "text": "Aşağıdaki izinlerin her biri ayrıdır ve isteğe bağlıdır. Kutular boş gelir; işaretlemeden de sipariş verebilirsin. Verdiğin izni istediğin zaman, ücretsiz olarak geri alabilirsin. Bu izinler sözleşme onayından ayrı tutulur ve verildiği ya da geri alındığı an kayda geçer."
+    },
+    {
+     "type": "section",
+     "id": "bolum-c-1",
+     "text": "1. Tanıtım iletisi izni"
+    },
+    {
+     "type": "paragraph",
+     "lead": "Neye izin veriyorsun:",
+     "text": "Yıkat'ın sana kampanya, indirim ve tanıtım içerikli ileti göndermesine. İzin kanal kanal verilir; yalnız işaretlediğin kanaldan ileti alırsın."
+    },
+    {
+     "type": "table",
+     "columns": [
+      "KANAL",
+      "KUTU METNİ"
+     ],
+     "rows": [
+      [
+       "SMS",
+       "Yıkat'ın bana SMS ile kampanya ve tanıtım iletisi göndermesine izin veriyorum."
+      ],
+      [
+       "E-posta",
+       "Yıkat'ın bana e-postayla kampanya ve tanıtım iletisi göndermesine izin veriyorum."
+      ],
+      [
+       "Arama",
+       "Yıkat'ın beni kampanya ve tanıtım için aramasına izin veriyorum."
+      ],
+      [
+       "WhatsApp",
+       "Yıkat'ın bana WhatsApp'tan kampanya ve tanıtım iletisi göndermesine izin veriyorum."
+      ],
+      [
+       "Uygulama bildirimi",
+       "Yıkat'ın bana uygulama bildirimiyle kampanya ve tanıtım iletisi göndermesine izin veriyorum."
+      ]
+     ]
+    },
+    {
+     "type": "label",
+     "text": "Bilmen gerekenler"
+    },
+    {
+     "type": "bullets",
+     "items": [
+      "Siparişinle ilgili bildirimler (alım, hazır olma, teslim, ödeme) bu izne bağlı değildir; izin vermesen de gönderilir ve tanıtım içermez.",
+      "Her tanıtım iletisinde gönderenin Yıkat olduğu ve iletiyi nasıl reddedeceğin yazar. İletiye \"DUR\" yazarak ya da profilindeki \"Gizlilik Tercihleri\"nden izni geri alabilirsin. Ret talebin en geç 3 iş günü içinde uygulanır.",
+      "Tanıtım iletisi gönderilmeye başlandığında iznin ve reddin İleti Yönetim Sistemi'ne (İYS) kaydedilir.",
+      "İşlenen veri: telefon numaran, e-posta adresin, bildirim anahtarın. Hukuki sebep: açık rıza (KVKK md. 5/1) ve 6563 sayılı Kanun md. 6."
+     ]
+    },
+    {
+     "type": "section",
+     "id": "bolum-c-2",
+     "text": "2. Önce ve sonra fotoğrafının paylaşılması"
+    },
+    {
+     "type": "paragraph",
+     "lead": "Kutu metni:",
+     "text": "Ayakkabımın temizlik öncesi ve sonrası fotoğraflarının Yıkat'ın sosyal medya hesaplarında ve reklamlarında paylaşılmasına izin veriyorum."
+    },
+    {
+     "type": "label",
+     "text": "Bilmen gerekenler"
+    },
+    {
+     "type": "bullets",
+     "items": [
+      "Yalnız dükkânın çektiği kabul ve bitiş fotoğrafları paylaşılır. Adın, adresin ya da seni tanıtacak başka bir bilgi paylaşılmaz.",
+      "İzni destek@yikat.tech adresine yazarak geri alabilirsin. Geri aldığında fotoğraf, Yıkat'ın kendi hesaplarından gecikmeden kaldırılır."
+     ]
+    },
+    {
+     "type": "section",
+     "id": "bolum-c-3",
+     "text": "3. Ölçüm ve reklam izlemesi"
+    },
+    {
+     "type": "paragraph",
+     "lead": "Kutu metni:",
+     "text": "Uygulamayı ve siteyi nasıl kullandığımın ölçülmesine ve verdiğim siparişin, beni Yıkat'a getiren reklamla eşleştirilmesine izin veriyorum."
+    },
+    {
+     "type": "label",
+     "text": "Bilmen gerekenler"
+    },
+    {
+     "type": "bullets",
+     "items": [
+      "İzin verirsen: uygulama içi kullanım olayları takma adla ölçülür (PostHog); Meta reklamından gelip sipariş verdiysen telefon numaranın özet değeri, sipariş numarası, tutar ve zaman reklam ölçümü için Meta'ya iletilir. Özet değer, verinin anonim olduğu anlamına gelmez; Meta bu değeri kendi kayıtlarıyla eşleştirebilir.",
+      "İzin vermezsen bu ölçümler yapılmaz; uygulama ve site aynı şekilde çalışır.",
+      "Sitede izin, ilk ziyarette çıkan izin çubuğundan; uygulamada ilk açılışta çıkan ekrandan verilir. \"Kabul et\" ve \"Reddet\" seçenekleri aynı görünürlüktedir. Tercihini sonradan sitedeki \"Çerez tercihleri\" bağlantısından ve uygulamadaki \"Gizlilik Tercihleri\"nden değiştirebilirsin."
+     ]
+    },
+    {
+     "type": "section",
+     "id": "bolum-c-4",
+     "text": "4. Kart saklama"
+    },
+    {
+     "type": "paragraph",
+     "text": "Kartının sonraki ödemeler için saklanmasına ilişkin rıza, iyzico'nun ödeme ekranında verilir. Ayrıntı aşağıdadır."
+    },
+    {
+     "type": "paragraph",
+     "lead": "4.1. Kartını kim saklar.",
+     "text": "Kart bilgilerin Yıkat'ta tutulmaz. Rıza verirsen kartın, lisanslı ödeme kuruluşu iyzico (iyzi Ödeme ve Elektronik Para Hizmetleri A.Ş.) tarafından saklanır. Yıkat kart numarasının tamamını ve güvenlik kodunu görmez; yalnız kartın son dört hanesini ve kart türünü görür."
+    },
+    {
+     "type": "paragraph",
+     "lead": "4.2. Rıza nasıl verilir.",
+     "text": "Kart saklama rızası yalnız iyzico'nun ödeme ekranında verilir. Ekrandaki kart saklama kutusu boş gelir; işaretlemeden de ödeme yapabilirsin. Uygulamada kart ekleme ya da kayıtlı kartlar sayfası yoktur."
+    },
+    {
+     "type": "paragraph",
+     "lead": "4.3. Saklanan kartla ödeme.",
+     "text": "Kartını sakladıysan sonraki siparişlerinde iyzico'nun ödeme ekranında saklı kartını seçerek ödersin. Bankan gerekli gördüğünde 3D Secure doğrulaması istenir. Yıkat, senin onayladığın bir sipariş ya da sana gönderilen ödeme bağlantısı dışında kartından tahsilat yapmaz."
+    },
+    {
+     "type": "paragraph",
+     "lead": "4.4. Rızayı geri alma.",
+     "text": "Saklı kartının silinmesini destek@yikat.tech adresine yazarak isteyebilirsin. Silme talebin gecikmeden uygulanır; sonraki ödemelerde kart bilgilerini yeniden girersin."
+    },
+    {
+     "type": "paragraph",
+     "lead": "4.5. Hukuki sebep.",
+     "text": "Kartın saklanması açık rızana dayanır (KVKK md. 5/1). Rıza vermek siparişin şartı değildir."
+    },
+    {
+     "type": "part",
+     "id": "bolum-d",
+     "text": "Bölüm D: Uygulama İzinleri ve Çerezler"
+    },
+    {
+     "type": "section",
+     "id": "bolum-d-1",
+     "text": "1. Uygulamanın istediği cihaz izinleri"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "İZİN",
+      "NE İÇİN",
+      "VERMEZSEN"
+     ],
+     "rows": [
+      [
+       "Kamera ve fotoğraflar",
+       "Sipariş verirken ayakkabının fotoğrafını çekmek ve ek fotoğraf eklemek",
+       "Fotoğraf çekemezsin; siparişini destek hattından verebilirsin"
+      ],
+      [
+       "Bildirim",
+       "Siparişinle ilgili bildirimleri almak",
+       "Bildirimleri uygulamayı açtığında görürsün; istersen WhatsApp'tan alırsın"
+      ],
+      [
+       "Konum",
+       "Adres formunu senin yerine doldurmak",
+       "Adresini elle yazarsın. Anlık konumun saklanmaz"
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Bu izinleri telefonunun ayarlarından istediğin zaman kapatabilirsin."
+    },
+    {
+     "type": "section",
+     "id": "bolum-d-2",
+     "text": "2. Ölçüm izni"
+    },
+    {
+     "type": "paragraph",
+     "text": "Uygulamayı ilk açtığında ve siteyi ilk ziyaret ettiğinde ölçüm ve reklam izlemesi için iznin sorulur. \"Kabul et\" ve \"Reddet\" seçenekleri aynı görünürlüktedir. İzin vermezsen ölçüm yapılmaz; uygulama ve site aynı şekilde çalışır. Ayrıntı Bölüm C'nin 3. maddesindedir."
+    },
+    {
+     "type": "section",
+     "id": "bolum-d-3",
+     "text": "3. Sitedeki çerezler ve benzeri teknolojiler"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "TÜR",
+      "NE YAPAR",
+      "İZİN"
+     ],
+     "rows": [
+      [
+       "Zorunlu",
+       "Sitenin çalışması, güvenlik, çerez tercihinin hatırlanması",
+       "Gerekmez"
+      ],
+      [
+       "Ölçüm",
+       "Sitenin nasıl kullanıldığının toplu olarak ölçülmesi",
+       "İzin verirsen çalışır"
+      ],
+      [
+       "Reklam",
+       "Reklamdan gelen ziyaretin ve siparişin eşleştirilmesi",
+       "İzin verirsen çalışır"
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Tercihini sitedeki \"Çerez tercihleri\" bağlantısından ve uygulamadaki \"Gizlilik Tercihleri\"nden istediğin zaman değiştirebilirsin."
+    },
+    {
+     "type": "section",
+     "id": "bolum-d-4",
+     "text": "4. İlgili bölümler"
+    },
+    {
+     "type": "paragraph",
+     "text": "Kişisel verilerinin nasıl işlendiği Bölüm B'de, izne bağlı işlemler Bölüm C'de yazılıdır."
+    },
+    {
+     "type": "part",
+     "id": "bolum-e",
+     "text": "Bölüm E: Kısa sürümler"
+    },
+    {
+     "type": "label",
+     "text": "WhatsApp ve Instagram karşılama mesajına eklenecek satır"
+    },
+    {
+     "type": "paragraph",
+     "text": "Yıkat'a yazdığında adın, numaran ve mesajların siparişini almak ve sana yanıt vermek için işlenir. Ayrıntı: www.yikat.tech/kvkk"
+    },
+    {
+     "type": "label",
+     "text": "Dükkân tezgâhındaki levha"
+    },
+    {
+     "type": "paragraph",
+     "text": "Yıkat (Ahmet Kaan Evrensel), siparişini almak, ayakkabını teslim etmek ve sana siparişinle ilgili bilgi vermek için adını, telefonunu ve ayakkabının fotoğraflarını işler. Aydınlatma metninin tamamı için karekodu okut ya da www.yikat.tech/kvkk adresine gir."
+    }
+   ],
+   "parts": [
+    {
+     "id": "bolum-a",
+     "letter": "a",
+     "title": "Bölüm A: Gizlilik Politikası"
+    },
+    {
+     "id": "bolum-b",
+     "letter": "b",
+     "title": "Bölüm B: KVKK Aydınlatma Metni"
+    },
+    {
+     "id": "bolum-c",
+     "letter": "c",
+     "title": "Bölüm C: İzne Bağlı İşlemler"
+    },
+    {
+     "id": "bolum-d",
+     "letter": "d",
+     "title": "Bölüm D: Uygulama İzinleri ve Çerezler"
+    },
+    {
+     "id": "bolum-e",
+     "letter": "e",
+     "title": "Bölüm E: Kısa sürümler"
     }
    ]
-  },
+  }
+ },
+ "docs": {
   "kvkkBasvuru": {
    "navTitle": "KVKK Başvuru",
    "heading": "KVKK İlgili Kişi Başvuru Formu",
@@ -1300,5 +2646,43 @@
     }
    ]
   }
- }
+ },
+ "redirects": [
+  {
+   "source": "/mesafeli-satis-sozlesmesi",
+   "destination": "/on-bilgilendirme-ve-mesafeli-hizmet-sozlesmesi#bolum-b"
+  },
+  {
+   "source": "/teslimat-ve-iade",
+   "destination": "/on-bilgilendirme-ve-mesafeli-hizmet-sozlesmesi#bolum-e"
+  },
+  {
+   "source": "/odeme-ve-guvenli-alisveris",
+   "destination": "/on-bilgilendirme-ve-mesafeli-hizmet-sozlesmesi#bolum-f"
+  },
+  {
+   "source": "/gizlilik-politikasi",
+   "destination": "/gizlilik-ve-kvkk#bolum-a"
+  },
+  {
+   "source": "/gizlilik",
+   "destination": "/gizlilik-ve-kvkk#bolum-a"
+  },
+  {
+   "source": "/privacy",
+   "destination": "/gizlilik-ve-kvkk#bolum-a"
+  },
+  {
+   "source": "/kvkk",
+   "destination": "/gizlilik-ve-kvkk#bolum-b"
+  },
+  {
+   "source": "/acik-riza-metni",
+   "destination": "/gizlilik-ve-kvkk#bolum-c"
+  },
+  {
+   "source": "/kart-saklama-metni",
+   "destination": "/gizlilik-ve-kvkk#bolum-c-4"
+  }
+ ]
 }
