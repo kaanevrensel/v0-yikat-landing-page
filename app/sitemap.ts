@@ -32,14 +32,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${siteConfig.url}/sneaker-yikama`, lastModified: latest("2026-10-21", casesUpdated) },
     { url: `${siteConfig.url}/suet-nubuk-temizleme`, lastModified: latest("2026-10-21", casesUpdated) },
     { url: `${siteConfig.url}/deri-ayakkabi-bakimi`, lastModified: latest("2026-10-21", casesUpdated) },
-    { url: `${siteConfig.url}/kvkk`, lastModified: new Date("2026-10-15") },
-    // Legal texts the contract and privacy pages cite by name (published 2026-10-15).
-    ...["/kullanim-kosullari", "/odeme-ve-guvenli-alisveris", "/kvkk-basvuru-formu", "/acik-riza-metni", "/kart-saklama-metni"].map(path => ({ url: `${siteConfig.url}${path}`, lastModified: new Date("2026-10-15") })),
-    { url: `${siteConfig.url}/mesafeli-satis-sozlesmesi`, lastModified: new Date("2026-10-15") },
-    { url: `${siteConfig.url}/gizlilik-politikasi`, lastModified: new Date("2026-10-15") },
+    // Sözleşme Seti v3.0 (9 Aralık 2026): three legal texts; the retired pages answer 301 and are not listed.
+    ...["/kullanim-kosullari", "/on-bilgilendirme-ve-mesafeli-hizmet-sozlesmesi", "/gizlilik-ve-kvkk"].map(path => ({ url: `${siteConfig.url}${path}`, lastModified: new Date("2026-12-09") })),
+    { url: `${siteConfig.url}/kvkk-basvuru-formu`, lastModified: new Date("2026-10-15") },
     { url: `${siteConfig.url}/hesap-silme`, lastModified: new Date("2026-10-15") },
-    // 2026-12-02: İptal ve İade Koşulları synced with docs.ts (courier cancellation window).
-    { url: `${siteConfig.url}/teslimat-ve-iade`, lastModified: new Date("2026-12-02") },
     { url: `${siteConfig.url}/iletisim`, lastModified: new Date("2026-10-16") },
   ]
 }

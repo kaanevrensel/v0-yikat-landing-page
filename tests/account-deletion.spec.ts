@@ -24,7 +24,8 @@ test("deletion request is public and explains the actual email action", async ({
   await expect(page.getByRole("main")).toContainText("yaklaşık 30 günlük bekleme")
   await expect(page.getByRole("main")).toContainText("10 yıla kadar")
   await expect(page.getByRole("main")).toContainText("Profil → Hesap bilgilerim → Hesabımı sil")
-  await expect(page.getByRole("link", { name: "Gizlilik Politikası", exact: true })).toHaveAttribute("href", "/gizlilik-politikasi")
+  // Sözleşme Seti v3.0 (2026-12-09): the privacy policy is Metin 3 Bölüm A.
+  await expect(page.getByRole("link", { name: "Gizlilik Politikası", exact: true })).toHaveAttribute("href", "/gizlilik-ve-kvkk#bolum-a")
 })
 
 test("deletion help is discoverable from the footer and sitemap", async ({ page, request }) => {

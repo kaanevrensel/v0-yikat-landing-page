@@ -46,20 +46,23 @@ export function Footer({ showTechnologyCredit = false }: { showTechnologyCredit?
             <Link href="/iletisim" className="inline-flex min-h-11 items-center hover:underline">
               İletişim
             </Link>
-            <Link href="/gizlilik-politikasi" className="inline-flex min-h-11 items-center hover:underline">
-              Gizlilik Politikası
+            <Link href="/gizlilik-ve-kvkk#bolum-a" className="inline-flex min-h-11 items-center hover:underline">
+              Gizlilik
             </Link>
             <Link href="/hesap-silme" className="inline-flex min-h-11 items-center hover:underline">
               Hesap Silme
             </Link>
-            <Link href="/kvkk" className="inline-flex min-h-11 items-center hover:underline">
-              KVKK Aydınlatma Metni
+            <Link href="/gizlilik-ve-kvkk#bolum-b" className="inline-flex min-h-11 items-center hover:underline">
+              KVKK
             </Link>
-            <Link href="/mesafeli-satis-sozlesmesi" className="inline-flex min-h-11 items-center hover:underline">
-              Mesafeli Satış Sözleşmesi
+            <Link href="/on-bilgilendirme-ve-mesafeli-hizmet-sozlesmesi" className="inline-flex min-h-11 items-center hover:underline">
+              Mesafeli Hizmet Sözleşmesi
             </Link>
-            <Link href="/teslimat-ve-iade" className="inline-flex min-h-11 items-center hover:underline">
+            <Link href="/on-bilgilendirme-ve-mesafeli-hizmet-sozlesmesi#bolum-e" className="inline-flex min-h-11 items-center hover:underline">
               Teslimat ve İade
+            </Link>
+            <Link href="/on-bilgilendirme-ve-mesafeli-hizmet-sozlesmesi#bolum-f" className="inline-flex min-h-11 items-center hover:underline">
+              Ödeme
             </Link>
           </div>
         </div>

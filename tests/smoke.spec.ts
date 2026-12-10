@@ -38,52 +38,80 @@ test("eski aggregator rotaları ana sayfaya 308 döner", async ({ request }) => 
   }
 })
 
-test("gizlilik yönlendirmeleri yerel sayfaya gider", async ({ request }) => {
-  for (const path of ["/gizlilik", "/privacy"]) {
+// Sözleşme Seti v3.0 (2026-12-09, spec change): 13 legal texts became 3 pages. Every retired
+// address, including the ones App Store, Google Play and iyzico hold, answers 301 to its Bölüm.
+test("eski yasal adresler yeni metnin ilgili bölümüne 301 ile gider", async ({ request }) => {
+  const expected: [string, string][] = [
+    ["/gizlilik-politikasi", "/gizlilik-ve-kvkk#bolum-a"],
+    ["/gizlilik", "/gizlilik-ve-kvkk#bolum-a"],
+    ["/privacy", "/gizlilik-ve-kvkk#bolum-a"],
+    ["/kvkk", "/gizlilik-ve-kvkk#bolum-b"],
+    ["/acik-riza-metni", "/gizlilik-ve-kvkk#bolum-c"],
+    ["/kart-saklama-metni", "/gizlilik-ve-kvkk#bolum-c-4"],
+    ["/mesafeli-satis-sozlesmesi", "/on-bilgilendirme-ve-mesafeli-hizmet-sozlesmesi#bolum-b"],
+    ["/teslimat-ve-iade", "/on-bilgilendirme-ve-mesafeli-hizmet-sozlesmesi#bolum-e"],
+    ["/odeme-ve-guvenli-alisveris", "/on-bilgilendirme-ve-mesafeli-hizmet-sozlesmesi#bolum-f"],
+  ]
+  for (const [path, location] of expected) {
     const res = await request.get(path, { maxRedirects: 0 })
-    expect(res.status(), path).toBe(307)
-    expect(res.headers()["location"], path).toBe("/gizlilik-politikasi")
+    expect(res.status(), path).toBe(301)
+    expect(res.headers()["location"], path).toBe(location)
   }
 })
 
 test("legal + iletişim sayfaları canlı (iyzico eksik-belge listesi)", async ({ page }) => {
-  for (const path of [
-    "/kvkk",
-    "/mesafeli-satis-sozlesmesi",
-    "/gizlilik-politikasi",
-    "/teslimat-ve-iade",
-    "/iletisim",
-    ...legalRoutes.map((route) => route.href),
-  ]) {
+  for (const path of ["/iletisim", "/hesap-silme", ...legalRoutes.map((route) => route.href)]) {
     const res = await page.goto(path)
     expect(res?.status(), path).toBe(200)
     await expect(page.getByRole("heading", { level: 1 })).toBeVisible()
   }
+  // Version 3.0 and the date stand under every title; every Bölüm is an anchored heading.
+  for (const [path, parts] of [
+    ["/kullanim-kosullari", ["a", "b"]],
+    ["/on-bilgilendirme-ve-mesafeli-hizmet-sozlesmesi", ["a", "b", "c", "d", "e", "f"]],
+    ["/gizlilik-ve-kvkk", ["a", "b", "c", "d", "e"]],
+  ] as const) {
+    await page.goto(path)
+    await expect(page.locator("main"), path).toContainText("Sürüm 3.0 · Hazırlanma tarihi: 9 Aralık 2026")
+    for (const part of parts) await expect(page.locator(`main h2#bolum-${part}`), `${path}#bolum-${part}`).toContainText(`Bölüm ${part.toUpperCase()}:`)
+  }
 })
 
-// Every legal text another one cites by name must be reachable on this site.
-test("yasal metinlerdeki atıflar sitedeki sayfalara bağlanır", async ({ page }) => {
-  await page.goto("/teslimat-ve-iade")
-  await expect(page.locator("main a[href='/kullanim-kosullari']").first()).toContainText("Kullanım Koşulları")
-  await page.goto("/mesafeli-satis-sozlesmesi")
-  await expect(page.locator("main a[href='/odeme-ve-guvenli-alisveris']").first()).toContainText("Ödeme ve Güvenli Alışveriş")
-  await page.goto("/gizlilik-politikasi")
-  await expect(page.locator("main a[href='/kvkk']").first()).toContainText("KVKK Aydınlatma Metni")
-  await expect(page.locator("main a[href='/kvkk-basvuru-formu']").first()).toBeVisible()
-  // The KVKK notice is the canonical app text plus the website section, not the pre-pivot copy.
-  await page.goto("/kvkk")
+// Every legal text another one cites by name, and every Bölüm it cites, must resolve on this site.
+test("yasal metinlerdeki atıflar sitedeki sayfalara ve bölümlere bağlanır", async ({ page }) => {
+  await page.goto("/kullanim-kosullari")
+  await expect(page.locator("main a[href='/on-bilgilendirme-ve-mesafeli-hizmet-sozlesmesi']").first()).toContainText("Ön Bilgilendirme ve Mesafeli Hizmet Sözleşmesi")
+  await expect(page.locator("main a[href='/gizlilik-ve-kvkk#bolum-c']").first()).toContainText("Bölüm C")
+  await page.goto("/on-bilgilendirme-ve-mesafeli-hizmet-sozlesmesi")
+  await expect(page.locator("main a[href='#bolum-d']").first()).toContainText("Bölüm D")
+  // "(Kullanım Koşulları, Bölüm B, 7. madde)" names Metin 1's Bölüm B, not this page's.
+  await expect(page.locator("main a[href='/kullanim-kosullari#bolum-b']").first()).toContainText("Bölüm B")
+  await page.goto("/gizlilik-ve-kvkk")
   const main = page.locator("main")
-  await expect(main).toContainText("6. Kişisel Verilerin Aktarılması")
-  await expect(main).toContainText("Web Sitesi (www.yikat.tech)")
-  await expect(main).not.toContainText("çamaşırhanesinde")
-  await expect(main).not.toContainText("İkas")
+  await expect(main.locator("a[href='#bolum-b']").first()).toContainText("Bölüm B")
+  await expect(main).not.toContainText("Web Sitesi (www.yikat.tech)")
   await expect(main).not.toContainText("T.C. Kimlik No")
   for (const route of legalRoutes) {
     const res = await page.goto(route.href)
     expect(res?.status(), route.href).toBe(200)
-    const hrefs = await page.$$eval("main a[href^='/']", (links) => links.map((link) => link.getAttribute("href")!.split("#")[0]))
-    for (const href of new Set(hrefs)) expect((await page.request.get(href)).status(), `${route.href} → ${href}`).toBe(200)
+    const hrefs = await page.$$eval("main a[href^='/']", (links) => links.map((link) => link.getAttribute("href")!))
+    for (const href of new Set(hrefs)) {
+      const [target, anchor] = href.split("#")
+      expect((await page.request.get(target)).status(), `${route.href} → ${href}`).toBe(200)
+      if (anchor) expect(await page.request.get(target).then((r) => r.text()), `${route.href} → ${href}`).toContain(`id="${anchor}"`)
+    }
+    for (const anchor of await page.$$eval("main a[href^='#']", (links) => links.map((link) => link.getAttribute("href")!.slice(1)))) {
+      await expect(page.locator(`[id="${anchor}"]`), `${route.href} #${anchor}`).toHaveCount(1)
+    }
   }
+})
+
+test("footer yasal bağlantıları ilgili bölüme gider", async ({ page }) => {
+  await page.goto("/")
+  const links = page.locator("footer .legal-links")
+  await expect(links.getByRole("link", { name: "Gizlilik", exact: true })).toHaveAttribute("href", "/gizlilik-ve-kvkk#bolum-a")
+  await expect(links.getByRole("link", { name: "Teslimat ve iade", exact: true })).toHaveAttribute("href", "/on-bilgilendirme-ve-mesafeli-hizmet-sozlesmesi#bolum-e")
+  await expect(links.getByRole("link", { name: "Ödeme", exact: true })).toHaveAttribute("href", "/on-bilgilendirme-ve-mesafeli-hizmet-sozlesmesi#bolum-f")
 })
 
 // Owner rule (2026-10-12): no page of the website links or redirects to app.yikat.tech.
@@ -134,7 +162,7 @@ test("JSON-LD: business data is preserved without invisible FAQ content", async 
 })
 
 test("tax identity and the real drying cabinet are consistent", async ({ request }) => {
-  for (const path of ["/iletisim", "/mesafeli-satis-sozlesmesi"]) {
+  for (const path of ["/iletisim", "/on-bilgilendirme-ve-mesafeli-hizmet-sozlesmesi"]) {
     expect(await (await request.get(path)).text(), path).toContain("3830369314")
   }
   for (const path of ["/", "/ayakkabi-temizleme"]) {
@@ -209,13 +237,8 @@ test("axe: 404 ve legal sayfalar", async ({ page }) => {
   test.setTimeout(120_000)
   for (const path of [
     "/olmayan-bir-sayfa",
-    "/kvkk",
-    "/mesafeli-satis-sozlesmesi",
-    "/gizlilik-politikasi",
-    "/teslimat-ve-iade",
     "/iletisim",
-    "/kullanim-kosullari",
-    "/kvkk-basvuru-formu",
+    ...legalRoutes.map((route) => route.href),
     ...services.map((s) => `/${s.slug}`),
   ]) {
     await page.goto(path)

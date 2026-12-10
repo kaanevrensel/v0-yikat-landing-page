@@ -8,9 +8,8 @@ export function contactPagePaths(guideSlugs: string[], livePaths: string[] = [])
   return [
     "/", "/urun", "/partnerler", "/ayakkabi-temizleme", "/bakirkoy-ayakkabi-temizleme",
     "/rehber", "/sneaker-yikama", "/suet-nubuk-temizleme", "/deri-ayakkabi-bakimi",
-    "/kvkk", "/kullanim-kosullari", "/odeme-ve-guvenli-alisveris", "/kvkk-basvuru-formu",
-    "/acik-riza-metni", "/kart-saklama-metni", "/mesafeli-satis-sozlesmesi",
-    "/gizlilik-politikasi", "/hesap-silme", "/teslimat-ve-iade", "/iletisim",
+    "/kullanim-kosullari", "/on-bilgilendirme-ve-mesafeli-hizmet-sozlesmesi", "/gizlilik-ve-kvkk",
+    "/kvkk-basvuru-formu", "/hesap-silme", "/iletisim",
     ...guideSlugs.map(slug => `/rehber/${slug}`),
     ...livePaths,
   ]

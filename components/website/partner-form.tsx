@@ -192,7 +192,7 @@ export function PartnerForm() {
       <label className="consent-label">
         <input type="checkbox" name="kvkkConsent" required />
         <span>
-          <Link href="/kvkk" target="_blank">
+          <Link href="/gizlilik-ve-kvkk#bolum-b" target="_blank">
             KVKK Aydınlatma Metni
           </Link>
           ’ni okudum. Başvurum için paylaştığım bilgilerin işlenmesini kabul

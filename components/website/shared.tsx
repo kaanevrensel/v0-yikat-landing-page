@@ -377,11 +377,17 @@ export function WebsiteFooter() {
         </div>
       </div>
       <div className="wide footer-bottom">
+        {/* Sözleşme Seti v3.0 (Kaan, 2026-12-09): legal links open the Bölüm, not a separate page.
+            Gizlilik = Metin 3 Bölüm A; Teslimat ve iade = Metin 2 Bölüm E; Ödeme = Metin 2 Bölüm F.
+            Literal paths keep the legal texts out of this client bundle; tests/legal-content.test.mjs
+            checks every anchor against lib/legal-content.json. */}
         <div className="legal-links">
-          <Link href="/kvkk">KVKK</Link>
-          <Link href="/gizlilik-politikasi">Gizlilik</Link>
-          <Link href="/mesafeli-satis-sozlesmesi">Mesafeli satış</Link>
-          <Link href="/teslimat-ve-iade">Teslimat ve iade</Link>
+          <Link href="/kullanim-kosullari">Kullanım koşulları</Link>
+          <Link href="/on-bilgilendirme-ve-mesafeli-hizmet-sozlesmesi">Mesafeli hizmet sözleşmesi</Link>
+          <Link href="/gizlilik-ve-kvkk#bolum-a">Gizlilik</Link>
+          <Link href="/gizlilik-ve-kvkk#bolum-b">KVKK</Link>
+          <Link href="/on-bilgilendirme-ve-mesafeli-hizmet-sozlesmesi#bolum-e">Teslimat ve iade</Link>
+          <Link href="/on-bilgilendirme-ve-mesafeli-hizmet-sozlesmesi#bolum-f">Ödeme</Link>
           <Link href="/hesap-silme">Hesap silme</Link>
           <Link href="/iletisim">İletişim</Link>
         </div>
