@@ -4,6 +4,7 @@ import { PaymentBand } from "@/components/payment-band"
 import { services } from "@/lib/services"
 import { siteConfig } from "@/lib/site"
 import { Logo } from "@/components/logo"
+import { CookiePreferencesLink } from "@/components/cookie-consent"
 
 export function Footer({ showTechnologyCredit = false }: { showTechnologyCredit?: boolean }) {
   return (
@@ -64,6 +65,7 @@ export function Footer({ showTechnologyCredit = false }: { showTechnologyCredit?
             <Link href="/on-bilgilendirme-ve-mesafeli-hizmet-sozlesmesi#bolum-f" className="inline-flex min-h-11 items-center hover:underline">
               Ödeme
             </Link>
+            <CookiePreferencesLink className="inline-flex min-h-11 items-center hover:underline" />
           </div>
         </div>
         {/* iyzico üye işyeri incelemesi: "iyzico ile Öde" + Visa + Mastercard

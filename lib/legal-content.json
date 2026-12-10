@@ -2683,6 +2683,10 @@
   {
    "source": "/kart-saklama-metni",
    "destination": "/gizlilik-ve-kvkk#bolum-c-4"
+  },
+  {
+   "source": "/dukkan-kosullari",
+   "destination": "/kullanim-kosullari#bolum-b"
   }
  ]
 }

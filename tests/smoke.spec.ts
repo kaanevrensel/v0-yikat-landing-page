@@ -51,6 +51,8 @@ test("eski yasal adresler yeni metnin ilgili bölümüne 301 ile gider", async (
     ["/mesafeli-satis-sozlesmesi", "/on-bilgilendirme-ve-mesafeli-hizmet-sozlesmesi#bolum-b"],
     ["/teslimat-ve-iade", "/on-bilgilendirme-ve-mesafeli-hizmet-sozlesmesi#bolum-e"],
     ["/odeme-ve-guvenli-alisveris", "/on-bilgilendirme-ve-mesafeli-hizmet-sozlesmesi#bolum-f"],
+    // Fiş karekodu ve dükkânın hazır mesajı (OPS F12): Kullanım Koşulları, Bölüm B.
+    ["/dukkan-kosullari", "/kullanim-kosullari#bolum-b"],
   ]
   for (const [path, location] of expected) {
     const res = await request.get(path, { maxRedirects: 0 })

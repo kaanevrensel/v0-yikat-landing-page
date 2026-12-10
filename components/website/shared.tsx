@@ -13,6 +13,7 @@ import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { ArrowDown, Menu, MoveUpRight, Smartphone, X } from "lucide-react";
 import { WebsiteMotionProvider } from "./motion";
+import { CookiePreferencesLink } from "@/components/cookie-consent";
 import { motion, useReducedMotion } from "framer-motion";
 import {
   LensFilter,
@@ -390,6 +391,7 @@ export function WebsiteFooter() {
           <Link href="/on-bilgilendirme-ve-mesafeli-hizmet-sozlesmesi#bolum-f">Ödeme</Link>
           <Link href="/hesap-silme">Hesap silme</Link>
           <Link href="/iletisim">İletişim</Link>
+          <CookiePreferencesLink />
         </div>
         <PaymentBand tone="light" />
         <div className="copyright">

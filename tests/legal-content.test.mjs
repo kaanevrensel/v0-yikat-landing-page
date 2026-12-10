@@ -35,7 +35,8 @@ test('the retired payment model is gone from every published text', () => {
 
 test('every retired page answers 301 to an anchor that exists', async () => {
   const sources = legal.redirects.map((r) => r.source).sort();
-  assert.deepEqual(sources, ['/acik-riza-metni', '/gizlilik', '/gizlilik-politikasi', '/kart-saklama-metni', '/kvkk', '/mesafeli-satis-sozlesmesi', '/odeme-ve-guvenli-alisveris', '/privacy', '/teslimat-ve-iade']);
+  // Spec change (OPS F12, 2026-12-09): /dukkan-kosullari is the short address on counter receipts and ready messages.
+  assert.deepEqual(sources, ['/acik-riza-metni', '/dukkan-kosullari', '/gizlilik', '/gizlilik-politikasi', '/kart-saklama-metni', '/kvkk', '/mesafeli-satis-sozlesmesi', '/odeme-ve-guvenli-alisveris', '/privacy', '/teslimat-ve-iade']);
   for (const { source, destination } of legal.redirects) assert.ok(exists(destination), `${source} → ${destination}`);
   const { default: config } = await import('../next.config.mjs');
   const redirects = await config.redirects();
