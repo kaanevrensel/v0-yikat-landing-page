@@ -64,7 +64,7 @@
     },
     {
      "type": "paragraph",
-     "text": "2.2. Hesabına e-postana gelen tek kullanımlık kodla, şifreyle ya da Google veya Apple hesabınla girersin. Verdiğin bilgilerin doğru olmasından ve hesabının güvenliğinden sen sorumlusun."
+     "text": "2.2. Hesabına e-postana ya da telefonuna WhatsApp'tan gelen tek kullanımlık kodla, şifreyle ya da Google veya Apple hesabınla girersin. Verdiğin bilgilerin doğru olmasından ve hesabının güvenliğinden sen sorumlusun."
     },
     {
      "type": "paragraph",
@@ -107,7 +107,7 @@
     },
     {
      "type": "paragraph",
-     "text": "5.2. Uygulamadaki \"Bize sor\" alanında ve WhatsApp hattında sorularına yapay zekâ destekli bir asistan yanıt verebilir. İstediğinde bir Yıkat çalışanıyla görüşmeyi talep edebilirsin."
+     "text": "5.2. Uygulamadaki \"Bize sor\" alanında ve WhatsApp, Instagram ve Messenger yazışmalarında sorularına yapay zekâ destekli bir asistan yanıt verebilir. İstediğinde bir Yıkat çalışanıyla görüşmeyi talep edebilirsin."
     },
     {
      "type": "section",
@@ -521,7 +521,7 @@
     },
     {
      "type": "paragraph",
-     "text": "Hizmet bedeli 199 TL'dir; sipariş toplamı 1.250 TL ve üstündeyse ve ilk siparişinde alınmaz."
+     "text": "Hizmet bedeli 199 TL'dir; sipariş toplamı 1.250 TL ve üstündeyse ya da ilk siparişinse alınmaz."
     },
     {
      "type": "section",
@@ -549,7 +549,7 @@
       ],
       [
        "Siparişte fotoğrafını çektiğinden farklı bir çift verirsen",
-       "Tür farkı; ödemezsen sipariş iptal edilir ve gidiş dönüş kurye masrafı (en fazla 480 TL) düşülür"
+       "Daha pahalı türse tür farkı; ödemezsen sipariş iptal edilir ve gidiş dönüş kurye masrafı (en fazla 480 TL) düşülür"
       ]
      ]
     },
@@ -805,7 +805,7 @@
     {
      "type": "bullets",
      "items": [
-      "Yıkat, gönderilen çiftin türüne göre fark ücretini Müşteri'ye bildirir.",
+      "Gönderilen çiftin türü siparişteki türle aynı fiyatta ya da daha ucuzsa fark istenmez, aradaki tutar iade de edilmez ve işleme devam edilir. Daha pahalıysa Yıkat, fark ücretini Müşteri'ye bildirir.",
       "Fark ödenene kadar işleme başlanmaz. Ödeme bağlantısı 24 saat geçerlidir; süresi dolarsa Müşteri'nin talebiyle yenisi gönderilir; çift bu sürede Yıkat'ta bekler ve 15. madde uygulanır.",
       "Müşteri farkı ödemek istemezse sipariş iptal edilir ve çift geri gönderilir. Ödenen tutardan gidiş ve dönüş kurye masrafı (Bölüm D, en fazla 480 TL) düşülür, kalan iade edilir.",
       "Siparişte kayıtlı olmayan çift için bu sözleşmedeki süre ve tazmin taahhütleri geçerli değildir."
@@ -923,7 +923,7 @@
     },
     {
      "type": "paragraph",
-     "text": "9.2. Tazminat bedeli, boşa giden kurye için kurye firmasının Yıkat'tan tahsil ettiği tutarın karşılığıdır ve bu tutarı aşamaz. Tek yön 240 TL, gidiş ve dönüş birlikte en fazla 480 TL'dir (Bölüm D)."
+     "text": "9.2. Tazminat bedeli, boşa giden kurye için kurye firmasının Yıkat'tan tahsil ettiği tutarın karşılığıdır ve bu tutarı aşamaz. Tek yön 240 TL, gidiş ve dönüş birlikte sipariş başına en fazla 480 TL'dir (Bölüm D)."
     },
     {
      "type": "paragraph",
@@ -978,7 +978,7 @@
     },
     {
      "type": "paragraph",
-     "text": "12.1. Çift hazır olduğunda Yıkat, Müşteri'ye uygulama bildirimi gönderir ve geri teslim gününü ve saat aralığını seçmesini ister. Müşteri 2 saat içinde seçim yapmazsa aynı bildirim WhatsApp'tan da gönderilir."
+     "text": "12.1. Çift hazır olduğunda Yıkat, Müşteri'ye uygulama bildirimi gönderir ve geri teslim gününü ve saat aralığını seçmesini ister. Müşteri 2 saat içinde (yalnız 09.00–21.00 arası saatler sayılır) seçim yapmazsa aynı bildirim WhatsApp'tan da gönderilir."
     },
     {
      "type": "paragraph",
@@ -1481,13 +1481,13 @@
       ],
       [
        "Kurye masrafı, gidiş ve dönüş",
-       "En fazla 480 TL",
+       "En fazla 480 TL (sipariş başına toplam)",
        "Çift teslim alındıktan sonra işlem yapılmadan geri gönderilirse: farklı çift için fark ödenmezse, risk bildirimine \"işlem yapma\" denirse ya da Müşteri teslim alınan çifti işlem yapılmadan geri isterse",
        "5.3, 9.3, 11.4"
       ],
       [
        "Tür farkı",
-       "Gönderilen çiftin türünün liste fiyatı ile siparişte ödenen fiyat arasındaki fark",
+       "Gönderilen çiftin türünün liste fiyatı ile siparişte ödenen fiyat arasındaki fark. Gönderilen tür aynı fiyatta ya da daha ucuzsa fark istenmez ve iade edilmez",
        "Kuryeye siparişte kayıtlı olandan farklı bir çift verilirse",
        "5.3"
       ]
@@ -1500,7 +1500,7 @@
     },
     {
      "type": "paragraph",
-     "text": "Tazminat bedeli ve kurye masrafı, kurye firmasının o iş için Yıkat'tan tahsil ettiği tutarı aşamaz. Tek yön 240 TL, gidiş ve dönüş birlikte en fazla 480 TL'dir."
+     "text": "Tazminat bedeli ve kurye masrafı, kurye firmasının o iş için Yıkat'tan tahsil ettiği tutarı aşamaz. Tek yön 240 TL, gidiş ve dönüş birlikte sipariş başına en fazla 480 TL'dir."
     },
     {
      "type": "section",
@@ -1573,7 +1573,7 @@
      "type": "bullets",
      "items": [
       "Tahmini teslim süresi, çiftin teslim alındığı günden itibaren 4–5 iş günüdür. Özel durum varsa süre uzayabilir ve yeni tarih sana bildirilir. Süre hiçbir hâlde 30 iş gününü geçemez.",
-      "Çift hazır olduğunda uygulama bildirimi alırsın ve geri teslim gününü ve saat aralığını seçersin. 2 saat içinde seçmezsen aynı bildirim WhatsApp'tan da gelir.",
+      "Çift hazır olduğunda uygulama bildirimi alırsın ve geri teslim gününü ve saat aralığını seçersin. 2 saat içinde (yalnız 09.00–21.00 arası saatler sayılır) seçmezsen aynı bildirim WhatsApp'tan da gelir.",
       "Adreste olmayacaksan \"kapıcıya ya da komşuya bırak\" seçeneğiyle çiftin bırakılacağı kişiyi ya da yeri yazabilirsin. Yazdığın kişiye ya da yere yapılan teslimden sonra sorumluluk sendedir.",
       "Kurye teslim için kapına varır, sana ulaşamaz ve bu seçeneği kullanmamışsan çift dükkâna döner. Yeniden gönderilmesi için 240 TL tazminat bedeli ödeme bağlantısıyla alınır; ödediğinde yeni teslim aralığını seçersin.",
       "Hazır olduğu bildirilen çift 60 gün ücretsiz saklanır."
@@ -1797,7 +1797,7 @@
       ],
       [
        "E",
-       "Kısa sürümler: WhatsApp ve Instagram satırı, dükkân levhası"
+       "Kısa sürümler: WhatsApp, Instagram ve Messenger satırı, dükkân levhası"
       ]
      ]
     },
@@ -1825,7 +1825,7 @@
       "Adın, telefonun, e-postan ve adresin.",
       "Siparişlerin, ödeme durumun ve kartının yalnız son dört hanesi.",
       "Ayakkabı fotoğrafları: senin çektiğin, dükkânın kabul ve bitişte çektiği, kuryenin alım ve teslimde çektiği.",
-      "WhatsApp, Instagram ve uygulama içinden bize yazdıkların.",
+      "WhatsApp, Instagram, Messenger ve uygulama içinden bize yazdıkların.",
       "Uygulamanın çalışması için gereken teknik kayıtlar."
      ]
     },
@@ -1845,7 +1845,7 @@
     },
     {
      "type": "paragraph",
-     "text": "Verilerini yalnız hizmeti verebilmek için birlikte çalıştığımız firmalarla paylaşıyoruz: kurye firması (Paket Taxi), ödeme kuruluşu (iyzico), e-fatura sağlayıcısı (Robom), SMS sağlayıcısı (Netgsm), yapay zekâ sağlayıcısı ve uygulamanın altyapı sağlayıcıları. Tam liste ve hangi verinin kime gittiği Bölüm B'nin 6. maddesindedir. Verilerini satmıyoruz."
+     "text": "Verilerini yalnız hizmeti verebilmek için birlikte çalıştığımız firmalarla paylaşıyoruz: kurye firması (Paket Taxi), ödeme kuruluşu (iyzico), e-fatura sağlayıcısı (Robom), yapay zekâ sağlayıcısı (Anthropic) ve uygulamanın altyapı sağlayıcıları. Tam liste ve hangi verinin kime gittiği Bölüm B'nin 6. maddesindedir. Verilerini satmıyoruz."
     },
     {
      "type": "section",
@@ -1930,7 +1930,7 @@
     },
     {
      "type": "paragraph",
-     "text": "Bu metin Yıkat uygulamasını, www.yikat.tech sitesini, Yıkat'ın WhatsApp ve Instagram hesaplarını ve Yıkat dükkânını kapsar."
+     "text": "Bu metin Yıkat uygulamasını, www.yikat.tech sitesini, Yıkat'ın WhatsApp, Instagram ve Messenger hesaplarını ve Yıkat dükkânını kapsar."
     },
     {
      "type": "section",
@@ -1970,7 +1970,7 @@
       ],
       [
        "Yazışmalar",
-       "WhatsApp, Instagram, e-posta ve uygulama içi destek yazışmalarının içeriği"
+       "WhatsApp, Instagram, Messenger, e-posta ve uygulama içi destek yazışmalarının içeriği"
       ],
       [
        "Güvenlik ve cihaz",
@@ -2065,7 +2065,7 @@
     {
      "type": "paragraph",
      "lead": "4.2. Destek asistanı.",
-     "text": "Uygulamadaki \"Bize sor\" alanında ve WhatsApp hattında yazdıkların, sana yanıt vermek için yapay zekâ destekli bir asistan tarafından işlenebilir."
+     "text": "Uygulamadaki \"Bize sor\" alanında ve WhatsApp, Instagram ve Messenger yazışmalarında yazdıkların, sana yanıt vermek için yapay zekâ destekli bir asistan tarafından işlenebilir."
     },
     {
      "type": "paragraph",
@@ -2078,7 +2078,7 @@
     },
     {
      "type": "paragraph",
-     "text": "Veriler; uygulama, site, WhatsApp, Instagram, e-posta, telefon ve dükkân üzerinden, doğrudan senden ve kısmen otomatik yollarla toplanır. Google ya da Apple ile giriş yaparsan ad, soyad ve e-posta bu sağlayıcıdan gelir. Kurye fotoğrafları kurye firmasından gelir."
+     "text": "Veriler; uygulama, site, WhatsApp, Instagram, Messenger, e-posta, telefon ve dükkân üzerinden, doğrudan senden ve kısmen otomatik yollarla toplanır. Google ya da Apple ile giriş yaparsan ad, soyad ve e-posta bu sağlayıcıdan gelir. Kurye fotoğrafları kurye firmasından gelir."
     },
     {
      "type": "section",
@@ -2094,7 +2094,7 @@
      ],
      "rows": [
       [
-       "Paket Taxi (kurye firması)",
+       "Paket Taxi (Paket Lojistik ve Teknoloji A.Ş., kurye firması)",
        "Ad, telefon, adres, teslimat notu; yalnız alım ve teslim için",
        "Türkiye"
       ],
@@ -2109,19 +2109,14 @@
        "Türkiye"
       ],
       [
-       "Netgsm (SMS sağlayıcısı)",
-       "Telefon numarası ve ileti içeriği; giriş kodu ve bildirim için",
-       "Türkiye"
-      ],
-      [
-       "Yapay zekâ sağlayıcısı [SAĞLAYICI ADI]",
+       "Anthropic (Claude), yapay zekâ sağlayıcısı",
        "Ayakkabı fotoğrafı ve destek yazışması; tür belirleme ve asistan yanıtı için",
-       "[ÜLKE]"
+       "ABD"
       ],
       [
-       "Meta (WhatsApp ve Instagram)",
-       "Bu kanallardan yaptığın yazışmalar ve telefon numaran; rızan varsa reklam ölçümü için telefonun özet değeri, sipariş numarası, tutar ve zaman",
-       "[ÜLKE]"
+       "Meta (WhatsApp, Instagram ve Messenger)",
+       "Bu kanallardan yaptığın yazışmalar ve telefon numaran; WhatsApp ile gönderilen giriş kodu; rızan varsa reklam ölçümü için telefonun özet değeri, sipariş numarası, tutar ve zaman",
+       "İrlanda ve ABD"
       ],
       [
        "Supabase",
@@ -2131,12 +2126,12 @@
       [
        "Resend",
        "E-posta adresi ve ileti içeriği; e-posta gönderimi için",
-       "[ÜLKE]"
+       "ABD ve İrlanda"
       ],
       [
        "Expo",
        "Bildirim anahtarı ve bildirim içeriği; anlık bildirim için",
-       "[ÜLKE]"
+       "ABD"
       ],
       [
        "PostHog",
@@ -2150,18 +2145,18 @@
       ],
       [
        "Google ve Apple",
-       "Giriş adımında ad, e-posta, kullanıcı kimliği",
+       "Giriş adımında ad, e-posta, kullanıcı kimliği; bildirimlerin telefonuna iletilmesi için bildirim anahtarı ve içeriği; adres formunu konumunla doldurursan konumun adrese çevrilmesi",
        "İrlanda ve ABD"
       ],
       [
-       "OpenStreetMap (Nominatim)",
-       "Yalnız adres metni; koordinata çevirmek için",
-       "Birleşik Krallık"
+       "Google (Google Workspace)",
+       "Destek e-postalarının içeriği; sipariş, kabul, bitiş ve teslim fotoğraflarının saklanması (Google Drive)",
+       "AB ve ABD"
       ],
       [
        "Vercel",
-       "Site barındırma, sunucu erişim kayıtları",
-       "[ÜLKE]"
+       "Site barındırma, sunucu erişim kayıtları; WhatsApp asistanının çalıştığı sunucu (yazışmalar buradan geçer)",
+       "ABD ve Almanya"
       ],
       [
        "Yetkili kamu kurumları",
@@ -2212,8 +2207,8 @@
        "İznin sona ermesinden itibaren 3 yıl"
       ],
       [
-       "Destek yazışmaları",
-       "2 yıl"
+       "Destek yazışmaları (uygulama, WhatsApp, Instagram, Messenger, e-posta)",
+       "90 gün"
       ],
       [
        "Hesap verileri",
@@ -2227,7 +2222,7 @@
     },
     {
      "type": "paragraph",
-     "text": "Süresi dolan veriler silinir, yok edilir ya da anonim hâle getirilir."
+     "text": "Süresi dolan veriler silinir, yok edilir ya da anonim hâle getirilir. Uyuşmazlık süren bir siparişe ait kayıtlar ve yazışmalar, süreleri dolsa da uyuşmazlık sonuçlanana kadar saklanır."
     },
     {
      "type": "section",
@@ -2517,7 +2512,7 @@
     },
     {
      "type": "label",
-     "text": "WhatsApp ve Instagram karşılama mesajına eklenecek satır"
+     "text": "WhatsApp, Instagram ve Messenger karşılama mesajına eklenecek satır"
     },
     {
      "type": "paragraph",

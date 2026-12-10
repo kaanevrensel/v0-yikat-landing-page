@@ -57,3 +57,10 @@ test('footer legal links open the Bölüm Kaan named, and every anchor exists', 
     assert.ok(exists(href), `${name} → ${href}`);
   }
 });
+
+// The go-live gate (kaan-1210, TRAINB-GOLIVE.md): run with YIKAT_LEGAL_V3_GO_LIVE=1 before the PR is merged; it fails
+// while the generated texts still carry one of Kaan's bracketed notes (Metin 3 Bölüm B madde 7 until the KVKK standard
+// contracts are done).
+test('go-live: no bracketed note is published', { skip: process.env.YIKAT_LEGAL_V3_GO_LIVE !== '1' }, () => {
+  assert.deepEqual(JSON.stringify(legal.texts).match(/\[[A-ZÇĞİÖŞÜ][^\]]*\]/g), null);
+});

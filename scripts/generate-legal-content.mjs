@@ -6,6 +6,10 @@
 //   node scripts/generate-legal-content.mjs ../yikat-app            # write
 //   node scripts/generate-legal-content.mjs ../yikat-app --check    # exit 1 on drift
 //
+// Kaan's bracketed notes ("[YAYIN ÖNCESİ: …]", docs.ts legalV3PendingNotes) are never published: while docs.ts
+// still has one, both modes stop with exit 3. A branch that is not going live yet adds --allow-pending-notes
+// (TRAINB-GOLIVE.md: the go-live run leaves it out, so it stops until Kaan's final sentence is in docs.ts).
+//
 // The first argument is the yikat-app checkout (or docs.ts itself).
 
 import { mkdtempSync, readFileSync, rmSync, statSync, writeFileSync } from "node:fs"
@@ -18,6 +22,7 @@ const root = resolve(dirname(fileURLToPath(import.meta.url)), "..")
 const output = join(root, "lib", "legal-content.json")
 const args = process.argv.slice(2)
 const check = args.includes("--check")
+const allowPendingNotes = args.includes("--allow-pending-notes")
 const source = args.find((arg) => !arg.startsWith("--"))
 if (!source) {
   console.error("Usage: node scripts/generate-legal-content.mjs <yikat-app checkout | docs.ts> [--check]")
@@ -53,6 +58,17 @@ const {
 } = app
 
 if (!LEGAL_TEXTS || !LEGACY_SITE_TARGETS) throw new Error("docs.ts has no Sözleşme Seti v3.0 (LEGAL_TEXTS); use a yikat-app checkout from feat/1209-legal-v3 or later")
+
+// The go-live gate (kaan-1210): no bracketed note of Kaan's reaches the website.
+const pendingNotes = typeof app.legalV3PendingNotes === "function"
+  ? app.legalV3PendingNotes()
+  : [...JSON.stringify(LEGAL_TEXTS).matchAll(/\[[A-ZÇĞİÖŞÜ][^\]]*\]/g)].map((m) => ({ slug: "?", note: m[0] }))
+if (pendingNotes.length > 0 && !allowPendingNotes) {
+  console.error(`docs.ts still carries ${pendingNotes.length} bracketed note(s) of Kaan's, which are never published:`)
+  for (const { slug, note } of pendingNotes) console.error(`  ${slug}: ${note}`)
+  console.error("Go live only after Kaan's final wording is in docs.ts. For a draft branch, pass --allow-pending-notes.")
+  process.exit(3)
+}
 
 // Sözleşme Seti v3.0 (9 Aralık 2026): three texts, one page each (www.yikat.tech/<slug>), every
 // "Bölüm X" an in-page heading with the anchor #bolum-x. The KVKK application form is not part of
