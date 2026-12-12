@@ -3,6 +3,7 @@ import { Bricolage_Grotesque } from "next/font/google"
 import { Analytics } from "@vercel/analytics/next"
 import { WebVitalsReporter } from "@/components/web-vitals-reporter"
 import { ContactMeasurement } from "@/components/contact-measurement"
+import { CookieConsent } from "@/components/cookie-consent"
 import { contactPagePaths } from "@/lib/contact-measurement"
 import { careGuides } from "@/lib/care-guides"
 import { liveCasePaths } from "@/lib/customer-cases"
@@ -156,9 +157,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           publisher: { "@id": `${siteConfig.url}/#business` },
         }).replace(/</g, "\\u003c") }} />
         {children}
-        <Analytics />
-        <ContactMeasurement publicPaths={contactPagePaths(careGuides.map(guide => guide.slug), liveCasePaths())} />
-        <WebVitalsReporter />
+        {/* Sözleşme Seti v3.0: measurement runs only as the cookie bar allows (as before while legal_v3_enabled is off). */}
+        <CookieConsent>
+          <Analytics />
+          <ContactMeasurement publicPaths={contactPagePaths(careGuides.map(guide => guide.slug), liveCasePaths())} />
+          <WebVitalsReporter />
+        </CookieConsent>
       </body>
     </html>
   )

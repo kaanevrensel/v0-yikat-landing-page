@@ -96,11 +96,11 @@ export default function HesapSilmePage() {
         </p>
         <p>
           Verilerin işlenmesi ve saklanması hakkında ayrıntılar için{" "}
-          <Link href="/gizlilik-politikasi" className="font-medium text-foreground underline underline-offset-4">
+          <Link href="/gizlilik-ve-kvkk#bolum-a" className="font-medium text-foreground underline underline-offset-4">
             Gizlilik Politikası
           </Link>{" "}
           ve{" "}
-          <Link href="/kvkk" className="font-medium text-foreground underline underline-offset-4">
+          <Link href="/gizlilik-ve-kvkk#bolum-b" className="font-medium text-foreground underline underline-offset-4">
             KVKK Aydınlatma Metni
           </Link>{" "}
           sayfalarını inceleyebilirsiniz.

@@ -6,6 +6,10 @@
 //   node scripts/generate-legal-content.mjs ../yikat-app            # write
 //   node scripts/generate-legal-content.mjs ../yikat-app --check    # exit 1 on drift
 //
+// Kaan's bracketed notes ("[YAYIN ÖNCESİ: …]", docs.ts legalV3PendingNotes) are never published: while docs.ts
+// still has one, both modes stop with exit 3. A branch that is not going live yet adds --allow-pending-notes
+// (TRAINB-GOLIVE.md: the go-live run leaves it out, so it stops until Kaan's final sentence is in docs.ts).
+//
 // The first argument is the yikat-app checkout (or docs.ts itself).
 
 import { mkdtempSync, readFileSync, rmSync, statSync, writeFileSync } from "node:fs"
@@ -18,6 +22,7 @@ const root = resolve(dirname(fileURLToPath(import.meta.url)), "..")
 const output = join(root, "lib", "legal-content.json")
 const args = process.argv.slice(2)
 const check = args.includes("--check")
+const allowPendingNotes = args.includes("--allow-pending-notes")
 const source = args.find((arg) => !arg.startsWith("--"))
 if (!source) {
   console.error("Usage: node scripts/generate-legal-content.mjs <yikat-app checkout | docs.ts> [--check]")
@@ -40,71 +45,52 @@ try {
 } finally {
   rmSync(workDir, { recursive: true, force: true })
 }
-const { COMPANY, LEGAL_DOCS, LEGAL_EFFECTIVE_DATE } = app
+const {
+  COMPANY,
+  LEGAL_DOCS,
+  LEGAL_TEXTS,
+  LEGAL_TEXT_ORDER,
+  LEGAL_V3_VERSION,
+  LEGAL_V3_DATE,
+  LEGACY_SITE_TARGETS,
+  legalTextParts,
+  legalTextPath,
+} = app
 
-function doc(slug) {
-  const found = LEGAL_DOCS[slug]
-  if (!found) throw new Error(`docs.ts no longer has the "${slug}" document`)
-  return found
+if (!LEGAL_TEXTS || !LEGACY_SITE_TARGETS) throw new Error("docs.ts has no Sözleşme Seti v3.0 (LEGAL_TEXTS); use a yikat-app checkout from feat/1209-legal-v3 or later")
+
+// The go-live gate (kaan-1210): no bracketed note of Kaan's reaches the website.
+const pendingNotes = typeof app.legalV3PendingNotes === "function"
+  ? app.legalV3PendingNotes()
+  : [...JSON.stringify(LEGAL_TEXTS).matchAll(/\[[A-ZÇĞİÖŞÜ][^\]]*\]/g)].map((m) => ({ slug: "?", note: m[0] }))
+if (pendingNotes.length > 0 && !allowPendingNotes) {
+  console.error(`docs.ts still carries ${pendingNotes.length} bracketed note(s) of Kaan's, which are never published:`)
+  for (const { slug, note } of pendingNotes) console.error(`  ${slug}: ${note}`)
+  console.error("Go live only after Kaan's final wording is in docs.ts. For a draft branch, pass --allow-pending-notes.")
+  process.exit(3)
 }
 
-/** Blocks that follow a section heading, up to the next section heading. */
-function sectionBody(slug, matches) {
-  const blocks = doc(slug).blocks
-  const start = blocks.findIndex((block) => block.type === "section" && matches(block.text))
-  if (start < 0) throw new Error(`"${slug}" lost the section this picker needs`)
-  const rest = blocks.slice(start + 1)
-  const end = rest.findIndex((block) => block.type === "section")
-  return end < 0 ? rest : rest.slice(0, end)
-}
-
-/**
- * A document without the named identity rows. The website's KVKK notice names the
- * controller by title and address only; the tax number stays on /iletisim and in
- * the distance contract, where commerce rules ask for it (owner decision 2026-10-12:
- * do not repeat the sole proprietor's personal ID number on further pages).
- */
-function withoutRows(slug, labels) {
-  const source = doc(slug)
-  return {
-    ...source,
-    blocks: source.blocks.map((block) =>
-      block.type === "rows" ? { ...block, rows: block.rows.filter((row) => !labels.includes(row.label)) } : block,
-    ),
-  }
-}
-
+// Sözleşme Seti v3.0 (9 Aralık 2026): three texts, one page each (www.yikat.tech/<slug>), every
+// "Bölüm X" an in-page heading with the anchor #bolum-x. The KVKK application form is not part of
+// the set and keeps its page. Old pages answer 301 to the Bölüm that replaced them
+// (LEGACY_SITE_TARGETS in docs.ts; next.config.mjs reads `redirects`).
 const content = {
   _generated:
     "GENERATED FILE — do not edit. Source of truth: yikat-app mobile/src/features/legal/docs.ts. Regenerate with `node scripts/generate-legal-content.mjs <yikat-app checkout>`; CI-style drift check: add --check.",
   company: COMPANY,
-  effectiveDate: LEGAL_EFFECTIVE_DATE,
+  version: LEGAL_V3_VERSION,
+  date: LEGAL_V3_DATE,
+  order: LEGAL_TEXT_ORDER,
+  texts: Object.fromEntries(
+    LEGAL_TEXT_ORDER.map((slug) => [slug, { ...LEGAL_TEXTS[slug], parts: legalTextParts(slug) }]),
+  ),
   docs: {
-    gizlilik: doc("gizlilik"),
-    mesafeli: doc("mesafeli"),
-    onBilgilendirme: doc("on-bilgilendirme"),
-    iptalIade: doc("iptal-iade"),
-    // Website-only framing of the contract's delivery section (iyzico review heading).
-    teslimat: {
-      navTitle: "Teslimat",
-      heading: "Teslimat",
-      blocks: [
-        {
-          type: "paragraph",
-          text: "Yıkat hizmetlerinde teslimat; ürünlerin belirttiğiniz adresten teslim alınması ve işlem sonrası aynı adrese teslim edilmesi şeklinde gerçekleşir. Aşağıdaki koşullar, Mesafeli Satış Sözleşmesi’nin “İfa / Teslimat” bölümünün aynısıdır.",
-        },
-        ...sectionBody("mesafeli", (text) => text.includes("İfa / Teslimat")),
-      ],
-    },
-    // Documents the texts above refer to by name. Published on the website so
-    // every reference resolves without leaving www.yikat.tech (2026-10-12).
-    kvkk: withoutRows("kvkk", ["Vergi Dairesi / No"]),
-    kullanim: doc("kullanim"),
-    odeme: doc("odeme"),
-    kartSaklama: doc("kart-saklama"),
-    acikRiza: doc("acik-riza"),
-    kvkkBasvuru: doc("kvkk-basvuru"),
+    kvkkBasvuru: LEGAL_DOCS["kvkk-basvuru"],
   },
+  redirects: Object.entries(LEGACY_SITE_TARGETS).map(([source, target]) => ({
+    source,
+    destination: legalTextPath(target),
+  })),
 }
 
 const next = `${JSON.stringify(content, null, 1)}\n`

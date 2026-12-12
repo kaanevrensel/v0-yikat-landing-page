@@ -1,27 +1,14 @@
-import type { Metadata } from "next"
+import { LegalTextPage, legalTextMetadata } from "@/components/legal/legal-text-page"
 
-import { LegalBlocks, type LegalBlock } from "@/components/legal/legal-blocks"
-import { LegalPageShell } from "@/components/legal/legal-page-shell"
-import legal from "@/lib/legal-content.json"
+// Metin 1 (Sözleşme Seti v3.0). Bölüm A: Üyelik ve Uygulama Kullanımı (#bolum-a),
+// Bölüm B: Dükkân Hizmet Koşulları (#bolum-b; the receipt QR and the shop's
+// WhatsApp order message link here).
 
-// Generated legal text (source of truth: yikat-app docs.ts via
-// scripts/generate-legal-content.mjs). Published here so references from the
-// contract, refund and privacy texts resolve on www.yikat.tech. No wording is
-// written in this file.
-
-const path = "/kullanim-kosullari"
-
-export const metadata: Metadata = {
-  title: "Üyelik ve Kullanım Koşulları - Yıkat",
-  description: "Yıkat üyelik ve kullanım koşulları: hizmet kapsamı, teslim alma ve teslim, sorumluluk, hasar bildirimi ve yeniden yıkama.",
-  alternates: { canonical: `https://www.yikat.tech${path}` },
-}
+export const metadata = legalTextMetadata(
+  "kullanim-kosullari",
+  "Yıkat Kullanım Koşulları: uygulama üyeliği ve kullanımı (Bölüm A) ile dükkân hizmet koşulları (Bölüm B).",
+)
 
 export default function KullanimKosullariPage() {
-  const doc = legal.docs.kullanim
-  return (
-    <LegalPageShell title={doc.heading} currentHref={path}>
-      <LegalBlocks blocks={doc.blocks as LegalBlock[]} currentHref={path} />
-    </LegalPageShell>
-  )
+  return <LegalTextPage slug="kullanim-kosullari" />
 }

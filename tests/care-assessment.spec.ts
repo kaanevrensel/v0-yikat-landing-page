@@ -59,9 +59,13 @@ test("native selects keep keyboard focus while advice updates and clearing remov
 })
 
 test("selection stays local and photo enquiry carries only the public page context", async ({ page }) => {
+  // Finish the site's independent consent bootstrap before recording the storage baseline.
+  await page.route("**/api/legal-state", route => route.fulfill({ json: { legalV3Enabled: true } }))
   await page.goto("/ayakkabi-temizleme?private=not-for-sharing")
+  await expect(page.getByTestId("cookie-bar")).toBeVisible()
   const tool = page.locator("#bakim-secimi")
   const storageBefore = await page.evaluate(() => ({ local: { ...localStorage }, session: { ...sessionStorage } }))
+  expect(storageBefore).toEqual({ local: { "yikat:cerez:switch": "true" }, session: {} })
   const writes: string[] = []
   page.on("request", request => { if (["POST", "PUT", "PATCH"].includes(request.method())) writes.push(request.url()) })
   await tool.getByLabel("Malzemesi", { exact: true }).selectOption("suede")

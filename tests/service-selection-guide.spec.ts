@@ -58,7 +58,8 @@ test("service selection guide is discoverable from the guide hub, price guide an
     ["/deri-ayakkabi-bakimi", withCases("2026-10-21")],
     ["", "2026-12-02"],
     ["/urun", "2026-12-02"],
-    ["/teslimat-ve-iade", "2026-12-02"],
+    // Sözleşme Seti v3.0 replaced /teslimat-ve-iade (now a 301 to this page's Bölüm E).
+    ["/on-bilgilendirme-ve-mesafeli-hizmet-sozlesmesi", "2026-12-09"],
     ["/rehber", guideRelease.hubUpdated],
     ["/rehber/ayakkabi-temizleme-fiyati-neye-gore-belirlenir", guideLastmod("ayakkabi-temizleme-fiyati-neye-gore-belirlenir", "2026-10-21")],
   ]) {

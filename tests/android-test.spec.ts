@@ -31,8 +31,9 @@ test("android test page renders without JavaScript with the exact join links", a
     await expect(link, name).toHaveAttribute("target", "_blank")
     await expect(link, name).toHaveAccessibleDescription("Bağlantı yeni sekmede açılır.")
   }
-  await expect(main.getByRole("link", { name: "Gizlilik Politikası", exact: true })).toHaveAttribute("href", "/gizlilik-politikasi")
-  await expect(main.getByRole("link", { name: "KVKK Aydınlatma Metni", exact: true })).toHaveAttribute("href", "/kvkk")
+  // Sözleşme Seti v3.0 (2026-12-09): both are Bölüm of Metin 3.
+  await expect(main.getByRole("link", { name: "Gizlilik Politikası", exact: true })).toHaveAttribute("href", "/gizlilik-ve-kvkk#bolum-a")
+  await expect(main.getByRole("link", { name: "KVKK Aydınlatma Metni", exact: true })).toHaveAttribute("href", "/gizlilik-ve-kvkk#bolum-b")
   expect(await main.getByRole("link", { name: "E-postayla yaz", exact: true }).getAttribute("href")).toBe(`mailto:${androidTest.feedbackEmail}?subject=${encodeURIComponent("Android testi")}`)
   // The shop WhatsApp line is answered by the AI assistant, which knows nothing about the test: feedback goes by e-mail or Play.
   await expect(main.locator(`a[href^="${siteConfig.whatsappHref}"]`)).toHaveCount(0)

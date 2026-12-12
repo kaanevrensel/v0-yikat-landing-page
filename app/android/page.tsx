@@ -83,7 +83,7 @@ export default async function AndroidTestPage() {
     <section className="discovery-narrow android-test-section" aria-labelledby="gizlilik">
       <h2 id="gizlilik">Gizlilik</h2>
       <p>Gruba katıldığında Google hesabındaki adın ve e-posta adresin, grubu yöneten Yıkat ekibine görünür; diğer testçiler göremez. Bu bilgileri yalnızca testi yürütmek için kullanırız, kimseyle paylaşmayız. Grup Google’ın altyapısında çalışır. Gruptan istediğin zaman çıkabilirsin.</p>
-      <p>Kişisel verilerinle ilgili hakların ve başvuru yolu <Link href="/kvkk">KVKK Aydınlatma Metni</Link>’nde. Genel gizlilik politikamız için: <Link href="/gizlilik-politikasi">Gizlilik Politikası</Link>.</p>
+      <p>Kişisel verilerinle ilgili hakların ve başvuru yolu <Link href="/gizlilik-ve-kvkk#bolum-b">KVKK Aydınlatma Metni</Link>’nde. Genel gizlilik politikamız için: <Link href="/gizlilik-ve-kvkk#bolum-a">Gizlilik Politikası</Link>.</p>
     </section>
 
     <section className="discovery-narrow android-test-section" aria-labelledby="iphone">
