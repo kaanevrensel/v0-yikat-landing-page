@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from "next/server";
 import { createHash } from "node:crypto";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
+import { boundedJson, publicProject } from "../../../lib/public-project-server.mjs";
 
 export const runtime = "nodejs";
 const services = new Set([
@@ -36,18 +37,12 @@ export async function POST(request: NextRequest) {
     ? !loopback.includes(origin.hostname) || origin.protocol !== "http:"
     : !productionHosts.has(origin.hostname) || origin.protocol !== "https:"))
     return fail("Başvuru sayfasını yenileyip tekrar dene.", 403);
-  if (Number(request.headers.get("content-length") || 0) > 16000)
-    return fail("Başvuru çok uzun.", 413);
-  let body: Record<string, unknown>;
-  try {
-    const raw = await request.text();
-    if (raw.length > 16000) return fail("Başvuru çok uzun.", 413);
-    body = JSON.parse(raw);
-    if (!body || typeof body !== "object" || Array.isArray(body))
-      return fail("Başvuru bilgilerini kontrol et.");
-  } catch {
-    return fail("Başvuru bilgileri okunamadı.");
-  }
+  const parsed = await boundedJson(request, 16000);
+  if (parsed.status === 413) return fail("Başvuru çok uzun.", 413);
+  if (parsed.status) return fail("Başvuru bilgileri okunamadı.");
+  const body: Record<string, unknown> = parsed.value;
+  if (!body || typeof body !== "object" || Array.isArray(body))
+    return fail("Başvuru bilgilerini kontrol et.");
   const field = (name: string) =>
     typeof body[name] === "string" ? (body[name] as string).trim() : "";
   const requestId = field("requestId");
@@ -95,10 +90,10 @@ export async function POST(request: NextRequest) {
     kvkkConsent: true,
   };
   if (!local) {
-    const endpoint = process.env.YIKAT_PARTNER_SUPABASE_URL;
-    const anonKey = process.env.YIKAT_PARTNER_ANON_KEY;
-    if (!endpoint || !anonKey)
+    const config = publicProject(process.env);
+    if (!config)
       return fail("Başvuru şu anda gönderilemiyor. Lütfen WhatsApp’tan bize ulaş.", 503);
+    const { endpoint, key: anonKey } = config;
     const serviceCodes: Record<string, string> = {
       "Ayakkabı": "SHOES", "Kuru temizleme": "KURU_TEMIZLEME",
       "Çamaşır": "LAUNDRY", "Ütü": "IRONING", "Yorgan & battaniye": "BULKY",
@@ -117,8 +112,8 @@ export async function POST(request: NextRequest) {
       });
       const result = await response.json();
       if (!response.ok) return fail("Başvuru gönderilemedi. Lütfen tekrar dene.", 502);
-      if (!result.ok) return fail(typeof result.error === "string" ? result.error : "Başvuru gönderilemedi.", 409);
-      if (typeof result.applicationId !== "string" || !result.applicationId)
+      if (result?.ok === false) return fail(typeof result.error === "string" ? result.error : "Başvuru gönderilemedi.", 409);
+      if (result?.ok !== true || typeof result.applicationId !== "string" || !result.applicationId.trim())
         return fail("Başvuru sonucu doğrulanamadı. Lütfen bizimle iletişime geç.", 502);
       return NextResponse.json({ ok: true, applicationId: result.applicationId, mode: "submitted" },
         { headers: { "Cache-Control": "no-store" } });
