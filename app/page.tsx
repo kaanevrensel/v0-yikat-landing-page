@@ -10,7 +10,7 @@ export const revalidate = 300;
 export default async function Home() {
   const courier = await getCourierState();
   return (
-    <SiteShell>
+    <SiteShell home>
       <HomePage googleReviewsEnabled={isGoogleReviewsDisplayEnabled()} caseLink={<CaseProofLink />} courier={courier} />
     </SiteShell>
   );

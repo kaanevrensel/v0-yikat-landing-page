@@ -34,7 +34,9 @@ export function useDownload() {
   return useContext(DownloadContext);
 }
 
-export function SiteShell({ children }: { children: ReactNode }) {
+// During background regeneration the pathname can refer to an internal
+// route. The page owns its home-only markup on both server and client.
+export function SiteShell({ children, home = false }: { children: ReactNode; home?: boolean }) {
   const dialog = useRef<HTMLDialogElement>(null);
   const opener = useRef<HTMLElement | null>(null);
   function openDownload() {
@@ -47,9 +49,9 @@ export function SiteShell({ children }: { children: ReactNode }) {
         <a className="skip-link" href="#main">
           İçeriğe geç
         </a>
-        <Navbar />
+        <Navbar home={home} />
         {children}
-        <WebsiteFooter />
+        <WebsiteFooter home={home} />
         <dialog
           ref={dialog}
           className="download-dialog"
@@ -98,8 +100,9 @@ export function SiteShell({ children }: { children: ReactNode }) {
   );
 }
 
-export function Navbar() {
-  const pathname = usePathname();
+export function Navbar({ home = false }: { home?: boolean }) {
+  const currentPath = usePathname();
+  const pathname = home ? "/" : currentPath;
   const [open, setOpen] = useState(false);
   const [hovered, setHovered] = useState<string | null>(null);
   const [scrolled, setScrolled] = useState(false);
@@ -350,8 +353,7 @@ export function CleanSplash({ replay = 0 }: { replay?: number }) {
   );
 }
 
-export function WebsiteFooter() {
-  const pathname = usePathname();
+export function WebsiteFooter({ home = false }: { home?: boolean }) {
   return (
     <footer className="website-footer">
       <div className="wide footer-top">
@@ -396,7 +398,7 @@ export function WebsiteFooter() {
         <PaymentBand tone="light" />
         <div className="copyright">
           <span>© {new Date().getFullYear()} Yıkat. Tüm hakları saklıdır.</span>
-          {pathname === "/" && (
+          {home && (
             <a
               href="https://benian.ai/"
               target="_blank"
