@@ -16,13 +16,16 @@ function request(body: unknown = valid, origin = "https://www.yikat.tech") {
     body: JSON.stringify(body),
   })
 }
+const endpoint = "https://dbannpdbhdvrxxxdbccj.supabase.co"
+const key = (role: string) => `e30.${Buffer.from(JSON.stringify({ role })).toString("base64url")}.test-signature`
 const originalFetch = globalThis.fetch
 let originalEnv: NodeJS.ProcessEnv
 test.beforeEach(() => {
   originalEnv = { ...process.env }
+  globalThis.fetch = async () => { throw new Error("unexpected request") }
   Object.assign(process.env, {
-    NODE_ENV: "production", YIKAT_PARTNER_SUPABASE_URL: "https://intake.example.com",
-    YIKAT_PARTNER_ANON_KEY: "test-anonymous-key",
+    NODE_ENV: "production", VERCEL_ENV: "production", YIKAT_PARTNER_SUPABASE_URL: endpoint,
+    YIKAT_PARTNER_ANON_KEY: key("anon"),
   })
 })
 test.afterEach(() => { globalThis.fetch = originalFetch; process.env = originalEnv })
@@ -30,8 +33,8 @@ test.afterEach(() => { globalThis.fetch = originalFetch; process.env = originalE
 test("published intake maps the five services and acknowledges only a saved application", async () => {
   let outgoing: Record<string, unknown> | undefined
   globalThis.fetch = async (input, init) => {
-    expect(input).toBe("https://intake.example.com/rest/v1/rpc/submit_partner_application")
-    expect(new Headers(init?.headers).get("apikey")).toBe("test-anonymous-key")
+    expect(input).toBe(`${endpoint}/rest/v1/rpc/submit_partner_application`)
+    expect(new Headers(init?.headers).get("apikey")).toBe(key("anon"))
     outgoing = JSON.parse(String(init?.body))
     return Response.json({ ok: true, applicationId: "saved-application" })
   }
@@ -60,7 +63,7 @@ test("intake rejects foreign origins, missing consent, unknown services and hone
 test("intake fails honestly for missing configuration, duplicates and ambiguous upstream results", async () => {
   delete process.env.YIKAT_PARTNER_ANON_KEY
   expect((await POST(request())).status).toBe(503)
-  process.env.YIKAT_PARTNER_ANON_KEY = "test-anonymous-key"
+  process.env.YIKAT_PARTNER_ANON_KEY = key("anon")
   for (const [reply, status] of [
     [{ ok: false, error: "Bu e-posta adresi için bekleyen bir başvuru var." }, 409],
     [{ ok: true }, 502],
@@ -74,4 +77,32 @@ test("intake fails honestly for missing configuration, duplicates and ambiguous 
   const timeout = await POST(request())
   expect(timeout.status).toBe(502)
   expect((await timeout.json()).error).toContain("Başvuru sonucu alınamadı")
+})
+
+test("published intake refuses cross-project and privileged credentials before forwarding contact data", async () => {
+  let calls = 0
+  globalThis.fetch = async () => { calls++; return Response.json({ ok: true, applicationId: "submitted" }) }
+  for (const [environment, database, credential] of [
+    ["preview", endpoint, key("anon")],
+    ["production", "https://lgfadqhnabuzdcwnsltx.supabase.co", key("anon")],
+    ["production", endpoint, key("service_role")],
+    ["production", endpoint, "unknown"],
+  ]) {
+    Object.assign(process.env, { VERCEL_ENV: environment, YIKAT_PARTNER_SUPABASE_URL: database, YIKAT_PARTNER_ANON_KEY: credential })
+    expect((await POST(request())).status).toBe(503)
+  }
+  expect(calls).toBe(0)
+})
+
+test("a positive receipt requires a boolean success and a nonblank id", async () => {
+  for (const reply of [{ ok: "false", applicationId: "maybe" }, { ok: true, applicationId: "  " }, {}]) {
+    globalThis.fetch = async () => Response.json(reply)
+    expect((await POST(request())).status).toBe(502)
+  }
+})
+
+test("the intake body limit counts bytes, even without a content-length header", async () => {
+  const oversized = request({ ...valid, ignored: "ğ".repeat(8100) })
+  expect(oversized.headers.has("content-length")).toBe(false)
+  expect((await POST(oversized)).status).toBe(413)
 })
