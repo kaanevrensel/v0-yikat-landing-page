@@ -1933,6 +1933,10 @@
      "text": "Bu metin Yıkat uygulamasını, www.yikat.tech sitesini, Yıkat'ın WhatsApp, Instagram ve Messenger hesaplarını ve Yıkat dükkânını kapsar."
     },
     {
+     "type": "paragraph",
+     "text": "Yıkat Gitsin Android uygulaması Google Play'de Cognia AI LLC (Google Play'deki geliştirici adı: Emre Benian) tarafından Yıkat adına yayınlanır; hizmeti veren, ödemeyi alan ve kişisel verilerin sorumlusu Yıkat'tır."
+    },
+    {
      "type": "section",
      "id": "bolum-b-2",
      "text": "2. İşlenen kişisel veriler"
@@ -2110,7 +2114,7 @@
       ],
       [
        "Anthropic (Claude), yapay zekâ sağlayıcısı",
-       "Ayakkabı fotoğrafı ve destek yazışması; tür belirleme ve asistan yanıtı için",
+       "Ayakkabı fotoğrafı ve destek yazışması (telefon numaran ve e-posta adresin gizlenerek); tür belirleme ve asistan yanıtı için",
        "ABD"
       ],
       [
@@ -2150,7 +2154,7 @@
       ],
       [
        "Google (Google Workspace)",
-       "Destek e-postalarının içeriği; sipariş, kabul, bitiş ve teslim fotoğraflarının saklanması (Google Drive)",
+       "Destek e-postalarının içeriği; giriş kodu ve bildirim e-postalarının gönderimi (e-posta adresin ve ileti içeriği)",
        "AB ve ABD"
       ],
       [
@@ -2176,7 +2180,7 @@
     },
     {
      "type": "paragraph",
-     "text": "Yukarıdaki tabloda ülkesi Türkiye dışında olan sağlayıcılara aktarım, KVKK'nın 9. maddesi uyarınca, Kişisel Verileri Koruma Kurulu'nun ilan ettiği standart sözleşmeyle ve Kurum'a bildirim yapılarak gerçekleştirilir. [YAYIN ÖNCESİ: bu cümle, standart sözleşmeler imzalanıp Kurum'a bildirildikten sonra kesinleşir.]"
+     "text": "Yurt dışındaki sağlayıcılarla Kişisel Verileri Koruma Kurulu'nun ilan ettiği standart sözleşmenin imzası sürüyor; imzalanan her sözleşme Kurum'a bildirilir ve bu madde güncellenir. Bu sağlayıcılara yalnız hizmet için gereken veri gönderilir: yapay zekâ sağlayıcısına giden yazışmalarda telefon numaran ve e-posta adresin gizlenir, hata kayıtlarına kişisel veri eklenmez."
     },
     {
      "type": "section",

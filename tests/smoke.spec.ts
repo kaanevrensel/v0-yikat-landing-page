@@ -126,7 +126,16 @@ test("hiçbir sayfa app.yikat.tech'e yönlendirmez", async ({ request }) => {
     expect(res.status(), path).toBe(200)
     const html = await res.text()
     expect(html, path).not.toMatch(/href="https?:\/\/app\.yikat\.tech/)
-    expect(html, path).not.toContain("Yıkat Gitsin")
+    // Metin 3 B 1 names the Google Play publisher. Permit precisely that disclosure
+    // on the privacy page (rendered paragraph and React payload), never a CTA.
+    let marketing = html
+    if (path === "/gizlilik-ve-kvkk") {
+      const disclosure = "Yıkat Gitsin Android uygulaması Google Play'de Cognia AI LLC (Google Play'deki geliştirici adı: Emre Benian) tarafından Yıkat adına yayınlanır; hizmeti veren, ödemeyi alan ve kişisel verilerin sorumlusu Yıkat'tır."
+      const paragraph = disclosure.replaceAll("'", "&#x27;")
+      expect(html).toContain(`>${paragraph}</p>`)
+      marketing = html.replace(`>${paragraph}</p>`, "></p>").replace(`["${disclosure}"]`.replaceAll('"', '\\"'), "")
+    }
+    expect(marketing, path).not.toContain("Yıkat Gitsin")
   }
 })
 
