@@ -11,9 +11,11 @@ for (const width of [320, 390, 1440]) {
     await page.emulateMedia({ reducedMotion: "reduce" });
     let requests = 0;
     await page.route("**/api/google-reviews", route => { requests++; return route.fulfill({ json: { status: "ready", reviews, syncedAt: "2026-10-15T12:00:00Z" } }); });
-    await page.goto("/");
+    await page.goto("/dukkanlarimiz");
     expect(requests).toBe(0);
     const panel = page.locator(".google-reviews");
+    await expect(page.getByRole("region", { name: "Bakırköy", exact: true }).locator(".google-reviews")).toHaveCount(1);
+    await expect(page.locator("#caddebostan .google-reviews")).toHaveCount(0);
     await panel.locator("summary").click();
     await expect(panel.getByText("Test author 1", { exact: true })).toBeVisible();
     await expect(panel.locator(".google-review-rating").first()).toContainText("1/5");
@@ -46,7 +48,7 @@ test("empty and failed sync show honest source-linked states without a stale suc
   expect(missing.headers()["cache-control"]).toContain("no-store");
   for (const body of [{ status: "ready", reviews: [], syncedAt: "2026-10-15T12:00:00Z" }, { status: "unavailable" }]) {
     await page.route("**/api/google-reviews", route => route.fulfill({ json: body, status: body.status === "ready" ? 200 : 503 }));
-    await page.goto("/");
+    await page.goto("/dukkanlarimiz");
     const panel = page.locator(".google-reviews");
     await panel.locator("summary").click();
     await expect(panel.getByRole("link", { name: "Google işletme profilinde aç" })).toHaveAttribute("href", "https://www.google.com/maps?cid=11452704591158275657");
@@ -54,4 +56,13 @@ test("empty and failed sync show honest source-linked states without a stale suc
     if (body.status !== "ready") await expect(panel.locator(".google-reviews-synced")).toHaveCount(0);
     await page.unroute("**/api/google-reviews");
   }
+});
+
+test("the brand homepage never loads or attributes a branch's reviews", async ({ page }) => {
+  let requests = 0;
+  await page.route("**/api/google-reviews", route => { requests++; return route.fulfill({ json: { status: "unavailable" } }); });
+  await page.goto("/");
+  await expect(page.locator(".google-reviews")).toHaveCount(0);
+  expect(await page.locator("script[type='application/ld+json']").allTextContents()).not.toContainEqual(expect.stringContaining("AggregateRating"));
+  expect(requests).toBe(0);
 });

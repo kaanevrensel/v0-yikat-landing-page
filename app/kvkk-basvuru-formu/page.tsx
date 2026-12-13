@@ -1,4 +1,4 @@
-import type { Metadata } from "next"
+import { pageMetadata } from "@/lib/discovery"
 
 import { LegalBlocks, type LegalBlock } from "@/components/legal/legal-blocks"
 import { LegalPageShell } from "@/components/legal/legal-page-shell"
@@ -11,11 +11,11 @@ import legal from "@/lib/legal-content.json"
 
 const path = "/kvkk-basvuru-formu"
 
-export const metadata: Metadata = {
-  title: "KVKK Başvuru Formu - Yıkat",
-  description: "KVKK md. 11 kapsamındaki haklarınız için Yıkat ilgili kişi başvuru formu.",
-  alternates: { canonical: `https://www.yikat.tech${path}` },
-}
+export const metadata = pageMetadata(
+  "KVKK Başvuru Formu - Yıkat",
+  "KVKK md. 11 kapsamındaki haklarınız için Yıkat ilgili kişi başvuru formu.",
+  path,
+)
 
 export default function KvkkBasvuruFormuPage() {
   const doc = legal.docs.kvkkBasvuru

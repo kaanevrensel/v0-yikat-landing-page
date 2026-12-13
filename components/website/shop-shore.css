@@ -1,0 +1,101 @@
+.shops .shop-heading {
+  display: block;
+  text-align: center;
+  margin-block: clamp(8px, 2svh, 28px) clamp(22px, 3vw, 44px);
+}
+.shops .shop-heading h1 { text-align: center; }
+.shops .shop-destination { margin-bottom: 0; }
+
+/* The shore carries through from the shop, keeping the same time of day. */
+.shop-shore {
+  --coast: #66b2ec;
+  --distant: #a1d2f7;
+  --water: #2697ec;
+  --deep-water: #0055bc;
+  --pines: #007a97;
+  --shade: #035074;
+  --trunk: #073557;
+  position: relative;
+  color: #082f57;
+  padding-top: clamp(58px, 6vw, 112px);
+  scroll-margin-top: 90px;
+  background: linear-gradient(transparent, #dff2ff 45%, #f6fcff 82%);
+  overflow: clip;
+}
+.shop-shore::after {
+  content:""; display:block; height:clamp(60px, 7vw, 120px);
+  background:linear-gradient(var(--deep-water), #78b8e9 47%, #e4f3ff 87%, #f3faff);
+}
+.shore-panorama { background:linear-gradient(transparent 89%,var(--deep-water) 98%); }
+.shore-panorama > svg { mask-image:linear-gradient(black 91%,transparent 100%); }
+.shop-shore .shore-note { position: relative; z-index: 1; padding-inline: 16px; }
+.shop-shore .shore-note h2 {
+  font-size: clamp(40px, min(12vw, 6.2vw + 18px), 110px);
+  font-weight: 720;
+  letter-spacing: -.05em;
+  line-height: 1.05;
+  color: inherit;
+  margin: 0;
+}
+.shore-note p {
+  margin: 14px auto 0;
+  font-size: clamp(16px, 1.42vw, 22px);
+  line-height: 1.4;
+  color: inherit;
+  text-wrap: balance;
+  max-width: 42ch;
+}
+.shore-note strong { display: block; color: #0053ae; font-weight: 650; }
+.shore-panorama {
+  display: flex;
+  justify-content: center;
+  margin-top: clamp(-72px, -4vw, -8px);
+}
+.shore-panorama > svg { flex: none; width: 100%; height: auto; }
+.shop-shore[data-night=true] {
+  --coast: #164682;
+  --distant: #335e9d;
+  --water: #0b65c5;
+  --deep-water: #021f54;
+  --pines: #085a83;
+  --shade: #053358;
+  --trunk: #021d45;
+  color: #fff;
+  background: linear-gradient(transparent, #0c386c 47%, #4b8acd 82%);
+}
+.shop-shore[data-night=true] .shore-note strong { color: #b9e5ff; }
+@media (max-width: 960px) {
+  .shore-panorama { margin-top: -6px; }
+  .shore-panorama .shore-wide { display: none; }
+  .shore-panorama > svg { width: min(140vw, 1080px); }
+  .shore-panorama .shore-left { transform: translateX(150px); }
+  .shore-panorama .shore-right { transform: translateX(-150px); }
+}
+@media (max-width: 640px) {
+  .shops .shop-heading { margin-block: 6px 22px; }
+  .shore-note p { max-width: 28ch; }
+  .shore-panorama { margin-top: 16px; }
+  .shore-panorama > svg { width: clamp(720px, 189vw, 900px); }
+  .shore-panorama .shore-left { transform: translateX(237px); }
+  .shore-panorama .shore-right { transform: translateX(-205px); }
+  .shore-panorama .shore-sun { transform: translateX(101px); }
+}
+@media (max-width: 480px) {
+  .shore-panorama .shore-near { display: none; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .shore-sailboat { animation: shore-sail 4.8s cubic-bezier(.1,.51,.38,1) backwards; }
+  .shore-wake { animation: shore-ripple 2.2s ease-in-out 2; }
+  .shore-gulls { animation: shore-glide 4.9s ease-out backwards; }
+  .shore-sun { animation: shore-rise 3.4s ease-out backwards; }
+  .shore-panorama[data-playing="false"] svg * { animation-play-state: paused; }
+}
+@keyframes shore-sail {
+  from { transform: translate(-145px, 4px) rotate(3deg); }
+  50% { transform: translate(-28px, 0) rotate(-1deg); }
+}
+@keyframes shore-ripple {
+  50% { transform: translateX(18px); opacity: .5; }
+}
+@keyframes shore-glide { from { transform: translate(95px, 43px); opacity: .2; } }
+@keyframes shore-rise { from { translate: 0 64px; } }

@@ -9,7 +9,7 @@ type Copy = { on: string | readonly string[]; off: string | readonly string[]; u
 const flat = (value: string | readonly string[]) => (typeof value === "string" ? value : value.join(courierCopy.androidAppLink))
 const pages: Record<string, Copy[]> = {
   "/": [courierCopy.homeShoeNote],
-  "/urun": [courierCopy.productAvailability, courierCopy.productAddressFaq, courierCopy.productBrowseFaq, courierCopy.productTimingFaq, courierCopy.orderDemoNote, courierCopy.trackingNote],
+  "/urun": [courierCopy.productAvailability, courierCopy.productAddressFaq, courierCopy.productBrowseFaq, courierCopy.productTimingFaq],
   "/android": [courierCopy.androidApp],
   "/ayakkabi-temizleme": [courierCopy.shoeHubFaq],
   "/bakirkoy-ayakkabi-temizleme": [courierCopy.bakirkoyFaq, courierCopy.bakirkoyRoute],
@@ -25,6 +25,12 @@ test("courier copy claims neither state when the switch cannot be read, and the 
     await page.goto(path)
     // textContent also covers the closed home service sheet, which is in the server HTML.
     const text = (await page.locator("main").textContent()) ?? ""
+    if (path === "/urun") {
+      expect(text).not.toContain("Örnek sipariş akışı")
+      expect(text).not.toContain("Kuryeli siparişin adımları")
+      await expect(page.locator(".product-examples p.product-demo-note")).toHaveCount(0)
+      await expect(page.locator(".faq-list")).toContainText("Sayfadaki akış, uygulamanın işleyişini anlatan bir örnektir.")
+    }
     for (const copy of copies) {
       expect(text, path).toContain(flat(copy.unknown))
       for (const other of [copy.on, copy.off]) {

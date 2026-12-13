@@ -79,8 +79,10 @@ test("mobile product choices update the example and download restores focus", as
   await page.emulateMedia({ reducedMotion: "reduce" })
   await page.goto("/urun")
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("Yıkat uygulaması")
+  await expect(page.getByRole("button", { name: "Çamaşır", exact: true })).toHaveAccessibleDescription("Yakında")
   await page.getByRole("button", { name: "Çamaşır", exact: true }).click()
   await page.getByRole("button", { name: "Nereden alalım?" }).click()
+  await expect(page.getByRole("button", { name: /Ne yıkatalım/ })).toContainText("Yakında")
   await page.getByRole("button", { name: "İş adresim", exact: true }).click()
   await page.getByRole("button", { name: "Ne zaman alalım?" }).click()
   await page.getByRole("button", { name: "13.00 – 17.00", exact: true }).click()
@@ -105,7 +107,7 @@ test("shop photos switch and the route video loads only when requested", async (
   page.on("request", request => {
     if (request.url().includes("/videos/shop/bakirkoy-walk.mp4")) mediaRequests.push(request.url())
   })
-  await page.goto("/")
+  await page.goto("/dukkanlarimiz")
   const photos = page.getByRole("group", { name: "Dükkân fotoğrafını seç" })
   const night = photos.getByRole("button", { name: "Akşam", exact: true })
   await night.click()
@@ -156,11 +158,13 @@ test("partner service and status choices update the sample order", async ({ page
   await expect(laundry).toHaveAttribute("aria-pressed", "true")
   const order = page.locator(".partner-live-order")
   await expect(order).toContainText("Çamaşır")
+  await expect(order.locator("img")).toHaveAttribute("src", "/images/services/hero-v2/kiloyla.webp")
   const ready = page.getByRole("button", { name: "Hazır", exact: true })
   await ready.focus()
   await ready.press("Enter")
   await expect(ready).toHaveAttribute("aria-pressed", "true")
   await expect(order).toContainText("Teslime hazır")
+  await expect(page.locator(".workshop-caption")).toContainText("Teslimatı ayrıca başlat.")
   const readyBox = await ready.boundingBox()
   const orderBox = await order.boundingBox()
   expect(Math.abs(readyBox!.x - orderBox!.x)).toBeLessThan(5)
@@ -193,7 +197,7 @@ test("four-step care starts with the order and yields to manual navigation", asy
   await expect(scene.getByRole("heading", { name: "4 Adımda Yıkat" })).toBeVisible()
   await expect(scene.locator(".care-stage")).toHaveAttribute("aria-label", "Sipariş alındı")
   const steps = scene.getByRole("group", { name: "Siparişin dört adımı" })
-  // The whole story now takes six seconds, rather than sixteen-plus.
+  // All four stops take five seconds.
   for (const name of ["Kapından alalım", "Temizleniyor", "Kapına bırakalım", "Sipariş ver"]) {
     await expect(steps.getByRole("button", { name, exact: true })).toHaveAttribute("aria-pressed", "true", { timeout: 2800 })
   }
@@ -242,7 +246,7 @@ test("care process: one tab per service, keyboard operable, shoes keep the shop 
   await expect(tablist.getByRole("tab", { name: "Yorgan & battaniye", exact: true })).toHaveAttribute("aria-selected", "true")
   await page.keyboard.press("Home")
   await expect(page.locator(".washing-film video")).toBeAttached()
-  // The pill row scrolls inside itself on a phone; the page never scrolls sideways.
+  // Every choice fits on a phone, including the final tab.
   await page.setViewportSize({ width: 320, height: 700 })
   await tablist.getByRole("tab", { name: "Yorgan & battaniye", exact: true }).click()
   await expect(tablist.getByRole("tab", { name: "Yorgan & battaniye", exact: true })).toBeInViewport()
@@ -279,19 +283,57 @@ test("washing film preserves play intent across scrolling and respects a manual 
   await expect(page.getByRole("button", { name: "Dükkân videosunu oynat" })).toBeVisible()
 })
 
-test("washing film finishes without a hard loop and can be replayed", async ({ page }) => {
+test("the muted shop film starts in view and loops without a click", async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: "no-preference" })
   await page.goto("/")
   const film = page.locator(".washing-film video")
-  await page.getByRole("button", { name: "Dükkân videosunu oynat" }).click()
+  await film.scrollIntoViewIfNeeded()
+  await expect(film).toHaveJSProperty("loop", true)
+  await expect(film).toHaveJSProperty("muted", true)
+  await expect(film).toHaveJSProperty("playsInline", true)
   await expect.poll(() => film.evaluate(node => (node as HTMLVideoElement).currentTime)).toBeGreaterThan(0)
-  await expect(page.getByRole("button", { name: "Dükkân videosunu tekrar oynat" })).toBeVisible({ timeout: 10000 })
-  await expect.poll(() => film.evaluate(node => (node as HTMLVideoElement).ended)).toBe(true)
-  await page.getByRole("button", { name: "Dükkân videosunu tekrar oynat" }).click()
-  await expect.poll(() => film.evaluate(node => !(node as HTMLVideoElement).paused && !(node as HTMLVideoElement).ended)).toBe(true)
+  await film.evaluate(node => {
+    const player = node as HTMLVideoElement
+    player.currentTime = player.duration - .3
+  })
+  await expect.poll(() => film.evaluate(node => (node as HTMLVideoElement).currentTime)).toBeLessThan(2)
+  await expect(film).toHaveJSProperty("ended", false)
+  await expect(film).toHaveJSProperty("paused", false)
+  await page.getByRole("button", { name: "Dükkân videosunu duraklat" }).click()
+  await expect(film).toHaveJSProperty("paused", true)
+  await page.getByRole("button", { name: "Dükkân videosunu oynat" }).click()
+  await expect(film).toHaveJSProperty("paused", false)
   await expect(page.getByRole("link", { name: "İşini büyüt", exact: true })).toHaveAttribute("href", "/partnerler")
 })
 
+test("if automatic playback is blocked, a tap starts the film", async ({ page }) => {
+  await page.addInitScript(() => {
+    // Playwright's scrolling helpers can set navigator.userActivation. Only a
+    // real click on the recovery control should unblock playback in this test.
+    let tapped = false
+    document.addEventListener("click", event => {
+      if (event.isTrusted && event.target instanceof Element && event.target.closest(".washing-play")) tapped = true
+    }, true)
+    const play = HTMLMediaElement.prototype.play
+    HTMLMediaElement.prototype.play = function () {
+      if (this.closest(".shop-film") && !tapped) {
+        this.dataset.blocked = "true"
+        return Promise.reject(new DOMException("Gesture required", "NotAllowedError"))
+      }
+      return play.call(this)
+    }
+  })
+  await page.goto("/")
+  const film = page.locator(".washing-film video")
+  await film.scrollIntoViewIfNeeded()
+  await expect(film).toHaveAttribute("data-blocked", "true")
+  await expect(film).toHaveJSProperty("paused", true)
+  await page.getByRole("button", { name: "Dükkân videosunu oynat" }).click()
+  await expect.poll(() => film.evaluate(node => (node as HTMLVideoElement).currentTime)).toBeGreaterThan(0)
+})
+
 test("cancelling a buffering film never starts it later; failed loads can be retried", async ({ page }) => {
+  await page.emulateMedia({ reducedMotion:"reduce" })
   let releaseDownload!: () => void
   const downloadGate = new Promise<void>(resolve => { releaseDownload = resolve })
   await page.route("**/videos/care/*.mp4", async route => {
@@ -300,6 +342,7 @@ test("cancelling a buffering film never starts it later; failed loads can be ret
   })
   await page.goto("/")
   const film = page.locator(".washing-film video")
+  await film.scrollIntoViewIfNeeded()
   await page.getByRole("button", { name: "Dükkân videosunu oynat" }).click()
   const pending = page.getByRole("button", { name: "Dükkân videosunu duraklat" })
   await expect(pending).toHaveAttribute("aria-busy", "true")
@@ -312,6 +355,7 @@ test("cancelling a buffering film never starts it later; failed loads can be ret
   await page.unroute("**/videos/care/*.mp4")
   await page.route("**/videos/care/*.mp4", route => route.abort())
   await page.reload()
+  await film.scrollIntoViewIfNeeded()
   await page.getByRole("button", { name: "Dükkân videosunu oynat" }).click()
   const retry = page.getByRole("button", { name: "Videoyu yeniden dene" })
   await expect(retry).toBeVisible()
@@ -335,4 +379,19 @@ test("four-step care works in a short viewport and stays still for reduced motio
   await expect(scene.locator('.care-stage-layer[data-active="true"] .care-wash-drum')).toHaveCSS("animation-name", "none")
   await page.waitForTimeout(1800)
   await expect(stage).toHaveAttribute("aria-label", "Temizleniyor")
+})
+
+test("sample order advances automatically, can pause, and never promotes unavailable services as live", async ({ page }) => {
+  await page.emulateMedia({ reducedMotion:"no-preference" })
+  await page.goto("/urun")
+  await expect(page.getByText("Hizmetleri keşfet")).toHaveCount(0)
+  const order = page.locator(".sample-order")
+  await order.scrollIntoViewIfNeeded()
+  const choice = order.getByRole("button", {name:"Çamaşır", exact:true})
+  await expect(choice).toContainText("Yakında")
+  await expect(order.getByRole("button", {name:/Nereden alalım/})).toHaveAttribute("aria-pressed", "true", {timeout:5500})
+  await order.getByRole("button", {name:"Adımları duraklat"}).click()
+  await expect(order).toHaveAttribute("data-playing","false")
+  await order.getByRole("button", {name:"Adımları oynat"}).click()
+  await expect(order.getByRole("button", {name:/Ne zaman alalım/})).toHaveAttribute("aria-pressed","true",{timeout:5500})
 })

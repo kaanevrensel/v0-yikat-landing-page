@@ -2,6 +2,7 @@ import type { Metadata } from "next"
 
 import { LegalBlocks, type LegalBlock } from "@/components/legal/legal-blocks"
 import { LegalPageShell } from "@/components/legal/legal-page-shell"
+import { pageMetadata } from "@/lib/discovery"
 import legal from "@/lib/legal-content.json"
 
 // Sözleşme Seti v3.0 (9 Aralık 2026): one page per text. The words come from
@@ -12,11 +13,7 @@ import legal from "@/lib/legal-content.json"
 export type LegalTextSlug = keyof typeof legal.texts
 
 export function legalTextMetadata(slug: LegalTextSlug, description: string): Metadata {
-  return {
-    title: `${legal.texts[slug].heading} - Yıkat`,
-    description,
-    alternates: { canonical: `https://www.yikat.tech/${slug}` },
-  }
+  return pageMetadata(`${legal.texts[slug].heading} - Yıkat`, description, `/${slug}`)
 }
 
 export function LegalTextPage({ slug }: { slug: LegalTextSlug }) {

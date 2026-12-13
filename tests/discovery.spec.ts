@@ -3,7 +3,7 @@ import AxeBuilder from "@axe-core/playwright"
 import { careGuides } from "../lib/care-guides"
 import { services } from "../lib/services"
 import { siteConfig } from "../lib/site"
-import { BUSINESS_ID, careSources } from "../lib/discovery"
+import { BUSINESS_ID, ORGANIZATION_ID, careSources } from "../lib/discovery"
 import { guideTopics } from "../lib/guide-topics"
 
 const routes = ["/bakirkoy-ayakkabi-temizleme", "/ayakkabi-temizleme", "/rehber", ...services.map(s => `/${s.slug}`), ...careGuides.map(g => `/rehber/${g.slug}`)]
@@ -56,7 +56,7 @@ for (const { label, paths } of chunks(25)) test(`every discovery URL serves uniq
     expect(html.match(/<title>(.*?)<\/title>/)?.[1], path).toBeTruthy()
     expect(html.match(/<h1(?:\s|>)/g)?.length, path).toBe(1)
     const blocks = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map(m => JSON.parse(m[1]))
-    const business = blocks.find(b => b["@type"] === "DryCleaningOrLaundry")
+    const business = blocks.find(b => b["@type"] === "LocalBusiness")
     expect(business["@id"]).toBe(BUSINESS_ID)
     expect(business.address.streetAddress).toContain("15-B")
     expect(business.openingHoursSpecification).toMatchObject([
@@ -73,6 +73,8 @@ for (const { label, paths } of chunks(25)) test(`every discovery URL serves uniq
     if (path.startsWith("/rehber/")) {
       const guide = careGuides.find(g => path.endsWith(`/${g.slug}`))!
       const article = blocks.find(b => b["@type"] === "Article")
+      expect(article.author["@id"]).toBe(ORGANIZATION_ID)
+      expect(article.publisher["@id"]).toBe(ORGANIZATION_ID)
       expect(article.mainEntityOfPage).toBe(`${siteConfig.url}${path}`)
       expect(article.datePublished).toBe(guide.published ?? "2026-10-10")
       expect(article.citation).toEqual(guide.sourceIds.map(id => careSources[id].url))

@@ -5,8 +5,8 @@ import { courierCopy } from "../lib/courier-copy"
 const origin = "https://www.yikat.tech"
 const store = "https://apps.apple.com/tr/app/id6806875753"
 
-test("search metadata connects the official app and contact page to one shop identity", async ({ request }) => {
-  for (const path of ["/", "/urun", "/iletisim"]) {
+test("the brand publishes the app and the site, with one distinct Bakırköy branch", async ({ request }) => {
+  for (const path of ["/", "/urun", "/iletisim", "/dukkanlarimiz", "/bakirkoy-ayakkabi-temizleme"]) {
     const res = await request.get(path)
     expect(res.status()).toBe(200)
     const html = await res.text()
@@ -17,21 +17,68 @@ test("search metadata connects the official app and contact page to one shop ide
     expect(html).toContain(`property="og:title" content="${title}"`)
     expect(html).toContain(`name="twitter:title" content="${title}"`)
     const graph = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map(match => JSON.parse(match[1]))
-    const business = graph.filter(item => item["@type"] === "DryCleaningOrLaundry")
+    const business = graph.filter(item => item["@type"] === "LocalBusiness")
     expect(business).toHaveLength(1)
     expect(business[0].legalName).toBe("Ahmet Kaan Evrensel (şahıs işletmesi)")
+    const organization = graph.filter(item => item["@type"] === "Organization")
+    expect(organization).toHaveLength(1)
+    expect(organization[0]).toMatchObject({
+      "@id": origin + "/#organization", name: "Yıkat", url: origin,
+      legalName: business[0].legalName, sameAs: ["https://www.instagram.com/yikat.app/"],
+    })
+    for (const field of ["hasMap", "geo", "address", "openingHoursSpecification"]) {
+      expect(organization[0]).not.toHaveProperty(field)
+      expect(business[0]).toHaveProperty(field)
+    }
+    expect(business[0]).toMatchObject({
+      "@id": origin + "/#business", parentOrganization: { "@id": organization[0]["@id"] },
+      url: origin + "/bakirkoy-ayakkabi-temizleme", name: "Yıkat Bakırköy",
+      sameAs: ["https://www.google.com/maps?cid=11452704591158275657"],
+    })
+    expect(graph.some(item => item["@type"] === "DryCleaningOrLaundry")).toBe(false)
     const website = graph.filter(item => item["@type"] === "WebSite")
     expect(website).toHaveLength(1)
     expect(website[0].alternateName).toContain("yikat.tech")
-    expect(website[0].publisher["@id"]).toBe(business[0]["@id"])
+    expect(website[0].publisher["@id"]).toBe(organization[0]["@id"])
+    if (path === "/dukkanlarimiz") {
+      const directory = graph.find(item => item["@type"] === "CollectionPage")
+      expect(directory.publisher["@id"]).toBe(organization[0]["@id"])
+      expect(directory.mainEntity).toEqual({
+        "@type": "ItemList", numberOfItems: 1,
+        itemListElement: [{ "@type": "ListItem", position: 1, item: { "@id": business[0]["@id"] } }],
+      })
+      expect(JSON.stringify(graph)).not.toContain("Caddebostan")
+    }
+    if (path === "/bakirkoy-ayakkabi-temizleme") {
+      const page = graph.find(item => item["@type"] === "WebPage")
+      expect(page.mainEntity["@id"]).toBe(business[0]["@id"])
+      expect(page.publisher["@id"]).toBe(organization[0]["@id"])
+    }
     if (path === "/urun") {
       const product = graph.find(item => item["@type"] === "WebPage")
-      expect(product).toMatchObject({ significantLink: store, publisher: { "@id": business[0]["@id"] }, about: { "@id": business[0]["@id"] } })
+      expect(product).toMatchObject({ significantLink: store, publisher: { "@id": organization[0]["@id"] }, about: { "@id": organization[0]["@id"] } })
       expect(graph.some(item => ["MobileApplication", "SoftwareApplication"].includes(item["@type"]))).toBe(false)
     }
     if (path === "/iletisim") expect(graph.find(item => item["@type"] === "ContactPage").mainEntity["@id"]).toBe(business[0]["@id"])
     expect(html).not.toContain("yikatapp.com")
     expect(html).not.toContain("play.google.com/store")
+  }
+})
+
+test("shop directory, partners and legal pages have route-specific social metadata", async ({ request }) => {
+  for (const path of ["/dukkanlarimiz", "/partnerler", "/hesap-silme", "/kvkk-basvuru-formu",
+    "/gizlilik-ve-kvkk", "/kullanim-kosullari", "/on-bilgilendirme-ve-mesafeli-hizmet-sozlesmesi"]) {
+    const response = await request.get(path)
+    expect(response.status(), path).toBe(200)
+    const html = await response.text()
+    const title = html.match(/<title>(.*?)<\/title>/)![1]
+    const description = html.match(/name="description" content="([^"]+)"/)![1]
+    expect(html, path).toContain(`rel="canonical" href="${origin + path}"`)
+    expect(html, path).toContain(`property="og:url" content="${origin + path}"`)
+    expect(html, path).toContain(`property="og:title" content="${title}"`)
+    expect(html, path).toContain(`property="og:description" content="${description}"`)
+    expect(html, path).toContain(`name="twitter:title" content="${title}"`)
+    expect(html, path).toContain(`name="twitter:description" content="${description}"`)
   }
 })
 
@@ -67,4 +114,19 @@ test("updated app and contact content remains accessible on desktop and mobile",
       if (path === "/urun") await page.locator(".faq-section").screenshot({ path: `test-results/brand-app-faq-${width}.png` })
     }
   }
+})
+
+test("visitors reach the operating shop from home and the locator without JavaScript", async ({ browser, baseURL }) => {
+  const context = await browser.newContext({ javaScriptEnabled: false, baseURL })
+  const page = await context.newPage()
+  for (const path of ["/", "/dukkanlarimiz"]) {
+    await page.goto(path)
+    const shop = page.locator("main a[href='/bakirkoy-ayakkabi-temizleme']").first()
+    await expect(shop).toBeVisible()
+    await expect(shop).toContainText("Bakırköy")
+    await shop.click()
+    await expect(page.locator(".discovery-local-hero .discovery-answer")).toContainText("Sakızağacı Mahallesi İskele Caddesi No:15-B")
+    await expect(page.locator(".discovery-local-hero .discovery-answer")).toContainText("randevusuz")
+  }
+  await context.close()
 })

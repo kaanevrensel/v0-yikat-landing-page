@@ -6,7 +6,7 @@ export const CONTACT_SCHEMA = 1
 // Only published route names are sent. An arbitrary 404 path could contain PII.
 export function contactPagePaths(guideSlugs: string[], livePaths: string[] = []) {
   return [
-    "/", "/urun", "/partnerler", "/ayakkabi-temizleme", "/bakirkoy-ayakkabi-temizleme",
+    "/", "/urun", "/dukkanlarimiz", "/partnerler", "/ayakkabi-temizleme", "/bakirkoy-ayakkabi-temizleme",
     "/rehber", "/sneaker-yikama", "/suet-nubuk-temizleme", "/deri-ayakkabi-bakimi",
     "/kullanim-kosullari", "/on-bilgilendirme-ve-mesafeli-hizmet-sozlesmesi", "/gizlilik-ve-kvkk",
     "/kvkk-basvuru-formu", "/hesap-silme", "/iletisim",

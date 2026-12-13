@@ -1,3 +1,4 @@
+import { CarePrint } from "@/components/discovery/care-print"
 import Link from "next/link"
 import { siteConfig } from "@/lib/site"
 import { services, type Service } from "@/lib/services"
@@ -19,7 +20,10 @@ export function ServicePageView({ service }: { service: Service }) {
   const caseGroup = caseGroups.find(group => group.id === service.caseGroup)!
   return <DiscoveryShell crumbs={[{ name: "Ayakkabı temizleme", path: "/ayakkabi-temizleme" }, { name: service.nav, path: `/${service.slug}` }]}>
     <JsonLd data={serviceJsonLd(service)[0]}/>
-    <header className="discovery-heading"><h1>{service.h1}</h1><p className="discovery-answer">{service.intro}</p><ShopActions/></header>
+    <header className="discovery-heading care-cover">
+      <div><h1>{service.h1}</h1><p className="discovery-answer">{service.intro}</p><ShopActions/></div>
+      <CarePrint photo={service.heroImg}/>
+    </header>
     <section className="discovery-materials"><h2>İşleme başlamadan önce.</h2><dl>{service.risks.map(r => <div key={r.title}><dt>{r.title}</dt><dd>{r.text}</dd></div>)}</dl></section>
     <section className="discovery-prose discovery-narrow"><h2>Fotoğraf gönderirken neyi göstermeli?</h2><p>{service.beforeVisit}</p><p>Bir karede çiftin tamamını, diğerinde sorunlu bölgeyi göster. Filtre kullanma; varsa model etiketi de yardımcı olur. Fotoğraf ön değerlendirme içindir; işlem uygunluğu ve son kapsam fiziksel kabulde netleşir.</p><PhotoEnquiryLink className="discovery-inline-link">Ayakkabının fotoğrafıyla sor</PhotoEnquiryLink></section>
     <div className="discovery-service-layout"><section className="discovery-prose"><h2>Dükkânda nasıl ilerliyor?</h2><ol className="discovery-steps">{service.steps.map(s => <li key={s.title}><h3>{s.title}</h3><p>{s.text}</p></li>)}</ol><h2>Sonuçtan ne beklemelisin?</h2>{service.notes.map(n => <p key={n}>{n}</p>)}<p>Ayakkabının tamamını, sorunlu bölgesini ve varsa bakım etiketini paylaşabilirsin. Fotoğraf ön değerlendirmeye yardımcı olur; fiziksel inceleme gerektiğinde bunu belirtiriz.</p></section><aside className="discovery-shop-note"><h2>İskele Caddesi<br/>No:15-B</h2><p>{siteConfig.address.full}</p><p><strong>{siteConfig.hours.label}</strong></p><p>Güncel ücret ve teslim zamanı, ayakkabı ve işlem ihtiyacı değerlendirilerek netleşir.</p><Link href="/bakirkoy-ayakkabi-temizleme">Dükkân ve yol tarifi →</Link><Link href="/ayakkabi-temizleme#fiyat">Ücret için gereken bilgiler →</Link></aside></div>

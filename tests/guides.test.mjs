@@ -157,3 +157,25 @@ test("hand-written links into the guides resolve", () => {
   }
   for (const slug of ["ayakkabi-makinede-yikanir-mi", "ayakkabi-kuru-temizlemeye-verilir-mi"]) assert.ok(slugs.has(slug), `home and /bakirkoy-ayakkabi-temizleme link ${slug}`)
 })
+
+test("shoe care answers include evidence, contextual reading and a route to the drying example", () => {
+  const decisionPoints = {
+    "ayakkabi-nasil-kurutulur": "kagit-mi-fan-mi",
+    "yagmurda-islanan-ayakkabi-bakimi": "yagmurdan-sonra",
+    "ayakkabidaki-leke-nasil-cikar": "izi-tani",
+    "ayakkabidaki-yag-lekesi-nasil-cikar": "iki-yuzey",
+    "file-orgu-ayakkabi-temizligi": "yuzey",
+    "ayakkabi-tabanligi-nasil-temizlenir": "turu",
+    "new-balance-nasil-temizlenir": "modeller",
+  }
+  for (const [slug, id] of Object.entries(decisionPoints)) {
+    const guide = guideBySlug(slug)
+    const section = guide.sections.find(item => item.id === id)
+    assert.ok(section?.sourceIds?.length, slug)
+    assert.ok(guideLinks(guide).length, slug)
+  }
+  const drying = guideBySlug("ayakkabi-nasil-kurutulur")
+  assert.ok(drying.sections.some(section => section.links?.some(link => link.href === "/ayakkabi-temizleme#kurutma")))
+  assert.ok(sectionSources(guideBySlug("new-balance-nasil-temizlenir")).includes("newBalance574Core"))
+  assert.match(careSources.newBalance574Core.url, /^https:\/\/www\.newbalance\.com\/pd\/574-core\/ML574EVG/)
+})

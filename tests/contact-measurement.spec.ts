@@ -77,6 +77,21 @@ test("homepage pointer and keyboard contacts emit one event each without changin
   expect(JSON.stringify(await events(page))).not.toContain("synthetic-private")
 })
 
+test("locator directions and map clicks each send the exact public page to Vercel", async ({ page }) => {
+  await captureLocally(page)
+  await ready(page, "/dukkanlarimiz?synthetic-private=value")
+  const action = { name: "contact_intent", data: { schema: 1, action: "directions", page: "/dukkanlarimiz", referrer: "direct_or_unknown" } }
+  const directions = page.locator(".shop-welcome .destination-link")
+  const map = page.locator(".shop-folded-map")
+  const href = await directions.getAttribute("href")
+  expect([siteConfig.directionsUrl, siteConfig.appleDirectionsUrl]).toContain(href)
+  await directions.click()
+  await expect.poll(() => events(page)).toEqual([action])
+  await expect(map).toHaveAttribute("href", href!)
+  await map.click()
+  await expect.poll(() => events(page)).toEqual([action, action])
+})
+
 test("discovery contacts do not also emit legacy events and SPA navigation updates the page", async ({ page }) => {
   await captureLocally(page)
   await ready(page, "/ayakkabi-temizleme")

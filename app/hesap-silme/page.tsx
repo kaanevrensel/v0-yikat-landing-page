@@ -1,16 +1,14 @@
-import type { Metadata } from "next"
+import { pageMetadata } from "@/lib/discovery"
 import Link from "next/link"
 import { Mail } from "lucide-react"
 
 import { LegalPageShell } from "@/components/legal/legal-page-shell"
-import { siteConfig } from "@/lib/site"
 
-export const metadata: Metadata = {
-  title: "Hesap Silme - Yıkat",
-  description:
-    "Yıkat müşteri hesabınızı ve kişisel verilerinizi silmek için uygulamayı yüklemeden talep gönderin. Silinen veriler ve saklama süreleri.",
-  alternates: { canonical: `${siteConfig.url}/hesap-silme` },
-}
+export const metadata = pageMetadata(
+  "Hesap Silme - Yıkat",
+  "Yıkat müşteri hesabınızı ve kişisel verilerinizi silmek için uygulamayı yüklemeden talep gönderin. Silinen veriler ve saklama süreleri.",
+  "/hesap-silme",
+)
 
 const supportEmail = "destek@yikat.tech"
 const deletionSubject = "Yıkat hesap silme talebi"

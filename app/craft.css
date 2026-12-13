@@ -17,9 +17,9 @@ svg.service-art { padding: 0; }
 .product-service-strip a:focus-visible { outline: 3px solid #1a68c1; outline-offset: 4px; }
 /* Contact actions have a tangible face and a short press, not just an underline. */
 .object-quick-actions { gap: 14px; }
-.object-quick-actions .contact-action { gap: 12px; min-height: 64px; padding: 8px 22px 8px 10px; border: 1px solid #aacdeb; border-radius: 18px; color: #174f7c; background: #fff; box-shadow: 0 4px 0 #c1daee, 0 9px 19px #174f7c0c; font-size: 16px; font-weight: 600; transition: transform .16s ease, box-shadow .16s ease, background-color .16s ease; }
-.object-quick-actions .contact-primary { color: #fff; border-color: #1763ad; background: #1a68bd; box-shadow: 0 4px 0 #124882, 0 9px 19px #174f7c15; }
-.contact-mark { display: grid; place-items: center; width: 44px; height: 44px; flex: none; background: #edf7ff; border: 1px solid #cce5f7; border-radius: 12px; }
+.object-quick-actions .contact-action { gap: 10px; min-height: 56px; padding: 6px 22px 6px 8px; border: 1px solid #dceeff; border-radius: 40px; color: #174f7c; background: #fff; box-shadow: 0 4px 0 #c1daee, 0 9px 19px #174f7c0c; font-size: 16px; font-weight: 600; transition: transform .16s ease, box-shadow .16s ease, background-color .16s ease; }
+.object-quick-actions .contact-primary { color: #fff; border-color: #1763ad; background: #0951a7; box-shadow: 0 3px 0 #063d81, 0 9px 19px #174f7c15; }
+.contact-mark { display: grid; place-items: center; width: 42px; height: 42px; flex:none; background:#edf7ff; border-radius:50%; }
 .contact-primary .contact-mark { background: #f2faff; border-color: #fff; }
 .object-quick-actions .care-glyph { width: 40px; height: 40px; }
 .object-quick-actions .contact-action:active { transform: translateY(4px); box-shadow: 0 0 0 #c1daee; }
@@ -127,7 +127,7 @@ svg.service-art { padding: 0; }
   .product-service-strip a > span { font-size: 11px; gap: 2px; line-height: 1.25; text-align: center; }
   .product-service-strip a > span svg { width: 13px; }
   .object-quick-actions { gap: 10px; width: 100%; }
-  .object-quick-actions .contact-action { min-height: 56px; font-size: 13px; gap: 6px; padding: 7px 11px 7px 7px; border-radius: 14px; white-space: nowrap; }
+  .object-quick-actions .contact-action { min-height: 56px; font-size: 13px; gap: 6px; padding: 7px 11px 7px 7px; white-space: nowrap; }
   .contact-mark { width: 33px; height: 37px; border-radius: 9px; }
   .object-quick-actions .care-glyph { width: 32px; height: 32px; }
   .shop-destination { grid-template-columns: 1fr; padding: 20px 16px 0; gap: 25px; width: 100%; margin-top: 0; }

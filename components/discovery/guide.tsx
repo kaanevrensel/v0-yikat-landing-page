@@ -1,6 +1,7 @@
+import { CarePrint } from "@/components/discovery/care-print"
 import Link from "next/link"
 import { DiscoveryShell, FaqList, GuideLinks, JsonLd, RelatedLinks, ShopInvitation, SourceList, ScrollableTable } from "./shared"
-import { BUSINESS_ID, WEBSITE_ID, careSources, formatContentDate, guideModified, guidePublished, type CareGuide, type CareSectionLink } from "@/lib/discovery"
+import { ORGANIZATION_ID, WEBSITE_ID, careSources, formatContentDate, guideModified, guidePublished, type CareGuide, type CareSectionLink } from "@/lib/discovery"
 import { guideBySlug } from "@/lib/care-guides"
 import { siteConfig } from "@/lib/site"
 import { DiscoveryLink, PhotoEnquiryLink } from "./actions"
@@ -27,9 +28,12 @@ export function GuideView({ guide }: { guide: CareGuide }) {
   const modified = guideModified(guide)
   const related = guide.related.flatMap(slug => guideBySlug(slug) ?? []).map(g => ({ href: `/rehber/${g.slug}`, title: g.title }))
   return <DiscoveryShell crumbs={[{ name: "Bakım rehberi", path: "/rehber" }, { name: guide.title, path }]}>
-    <JsonLd data={{ "@context": "https://schema.org", "@type": "Article", "@id": `${siteConfig.url}${path}#article`, headline: guide.title, description: guide.description, mainEntityOfPage: `${siteConfig.url}${path}`, url: `${siteConfig.url}${path}`, inLanguage: "tr-TR", articleSection: guide.category, datePublished: published, dateModified: modified, author: { "@id": BUSINESS_ID, name: "Yıkat", url: `${siteConfig.url}/iletisim` }, publisher: { "@id": BUSINESS_ID }, isPartOf: { "@id": WEBSITE_ID }, citation: guide.sourceIds.map(id => careSources[id].url) }}/>
+    <JsonLd data={{ "@context": "https://schema.org", "@type": "Article", "@id": `${siteConfig.url}${path}#article`, headline: guide.title, description: guide.description, mainEntityOfPage: `${siteConfig.url}${path}`, url: `${siteConfig.url}${path}`, inLanguage: "tr-TR", articleSection: guide.category, datePublished: published, dateModified: modified, author: { "@id": ORGANIZATION_ID, "@type": "Organization", name: siteConfig.name, url: siteConfig.url }, publisher: { "@id": ORGANIZATION_ID }, isPartOf: { "@id": WEBSITE_ID }, citation: guide.sourceIds.map(id => careSources[id].url) }}/>
     <article>
-      <header className="discovery-heading guide-heading"><h1>{guide.title}</h1><p className="discovery-answer">{guide.answer}</p><p className="discovery-byline"><Link href="/iletisim">Yıkat</Link> · <time dateTime={published}>{formatContentDate(published)}</time>{guide.updated && <> · Güncellendi: <time dateTime={guide.updated}>{formatContentDate(guide.updated)}</time></>} · <a href="#kaynaklar">Kaynaklar</a></p>{guide.service && <DiscoveryLink action="service" className="discovery-service-link" href={guide.service.href}>{guide.service.label} →</DiscoveryLink>}</header>
+      <header className="discovery-heading care-cover guide-heading">
+        <div><h1>{guide.title}</h1><p className="discovery-answer">{guide.answer}</p><p className="discovery-byline"><Link href="/iletisim">Yıkat</Link> · <time dateTime={published}>{formatContentDate(published)}</time>{guide.updated && <> · Güncellendi: <time dateTime={guide.updated}>{formatContentDate(guide.updated)}</time></>} · <a href="#kaynaklar">Kaynaklar</a></p>{guide.service && <DiscoveryLink action="service" className="discovery-service-link" href={guide.service.href}>{guide.service.label} →</DiscoveryLink>}</div>
+        <CarePrint guide={guide}/>
+      </header>
       <div className="discovery-reading-layout">
         <aside className="discovery-toc"><nav aria-label="Bu rehberde"><p>Bu rehberde</p><ol>{guide.sections.map(s => <li key={s.id}><a href={`#${s.id}`}>{s.title}</a></li>)}</ol></nav></aside>
         <div className="discovery-prose">

@@ -100,6 +100,20 @@ export function SiteShell({ children, home = false }: { children: ReactNode; hom
   );
 }
 
+// Support light dismissal alongside the native Escape key and close button.
+export function useSheet() {
+  const ref = useRef<HTMLDialogElement>(null);
+  useEffect(() => {
+    const dialog = ref.current;
+    function dismiss(event: Event) {
+      if (event.target === dialog) dialog?.close();
+    }
+    dialog?.addEventListener("click", dismiss);
+    return () => dialog?.removeEventListener("click", dismiss);
+  }, []);
+  return ref;
+}
+
 export function Navbar({ home = false }: { home?: boolean }) {
   const currentPath = usePathname();
   const pathname = home ? "/" : currentPath;
@@ -116,6 +130,7 @@ export function Navbar({ home = false }: { home?: boolean }) {
   const links = [
     { href: "/", label: "Ana sayfa" },
     { href: "/urun", label: "Ürün" },
+    { href: "/dukkanlarimiz", label: "Dükkânlarımız" },
     { href: "/partnerler", label: "İş ortakları" },
   ];
   const target = hovered ?? pathname;
@@ -204,6 +219,7 @@ export function Navbar({ home = false }: { home?: boolean }) {
           </nav>
           <div className="nav-actions">
             <button type="button" className="nav-download" onClick={download}>
+              <Smartphone size={17} aria-hidden="true" />
               <span className="nav-download-long">Uygulamayı indir</span>
               <span className="nav-download-short">İndir</span>
             </button>
@@ -365,6 +381,7 @@ export function WebsiteFooter({ home = false }: { home?: boolean }) {
         <div className="footer-links">
           <Link href="/">Ana sayfa</Link>
           <Link href="/urun">Ürün</Link>
+          <Link href="/dukkanlarimiz">Dükkânlarımız</Link>
           <Link href="/partnerler">İş ortakları</Link>
           <Link href="/bakirkoy-ayakkabi-temizleme">Bakırköy dükkânı</Link>
           <Link href="/ayakkabi-temizleme">Ayakkabı temizleme</Link>

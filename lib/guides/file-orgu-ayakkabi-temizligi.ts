@@ -5,12 +5,12 @@ import type { CareGuide } from "@/lib/discovery"
 export const fileOrguAyakkabiTemizligi: CareGuide = {
   slug: "file-orgu-ayakkabi-temizligi",
   title: "File ayakkabı nasıl temizlenir? Beyaz file ve örgü",
-  description: "Fileli ve örgü ayakkabıyı elde temizle: serin ya da ılık su, az deterjan, örgü yönünde yumuşak fırça. Sıcak su, çamaşır suyu yok; beyaz filede karbonat macunu.",
+  description: "File spor ayakkabıda gevşek kir, takılan iplik ve süet kenarları nasıl ayırt edersin? Beyaz fileyi örgü yönünde temizle, ne zaman duracağını öğren.",
   category: "Ayakkabı",
   topic: "Malzemeye göre temizlik",
   published: "2026-10-15",
-  updated: "2026-11-02",
-  answer: "File ayakkabı elde temizlenir: bağcıkları çıkarıp kuru kiri yumuşak bir fırçayla temizle, ardından serin ya da ılık suya az sıvı deterjan kat ve fırçayı örgünün yönünde hafifçe gezdir. Köpüğü nemli bir bezle sil, ayakkabıyı beyaz kâğıt havluyla doldur ve gölgede, hava alan bir yerde kurut. Sıcak su, çamaşır suyu ve sert ovma boyaya ve ipliğe zarar verebilir. Beyaz filede Nike, 2 ölçü karbonata 1 ölçü suyla yaptığın macunu 30 dakika bekletmeni öneriyor.",
+  updated: "2026-12-13",
+  answer: "File ayakkabının kuru kirini yumuşak bir fırçayla al. İplikler sağlamsa ve bakım etiketi izin veriyorsa az deterjanlı nemli fırçayı örgü yönünde gezdir. Fırça bir ilmeğe takılırsa dur. Süet kenarlara su taşırma.",
   sections: [
     {
       id: "yuzey",
@@ -20,6 +20,15 @@ export const fileOrguAyakkabiTemizligi: CareGuide = {
         "Aynı ayakkabıda file, deri ve süet yan yana olabilir; her parçaya ayrı bak. Süet ya da nubuk parçayı suya batırma, kuru ve yumuşak bir fırçayla temizle; Skechers süet ve nubuk için bunu öneriyor.",
         "Ayakkabının içinde bakım etiketi varsa önce ona bak; etiketin koyduğu sınır, bu sayfadaki genel önerilerin önüne geçer.",
       ],
+      table: {
+        caption: "File üzerinde fırçayı nereye kadar götürmeli?",
+        headings: ["Yakından bakınca", "Nasıl ilerlemeli?"],
+        rows: [
+          ["İplik aralarında toz var", "Önce kuru ve yumuşak bir fırçayla örgünün yönünde ilerle."],
+          ["Tek bir ilmek dışarı çıkmış", "Bu noktada fırçayı kaldır. İlmeği çekme veya kesme."],
+          ["File süetle birleşiyor", "Süet sınırını kuru tut. Nemli fırçayla iki yüzeyin üzerinden birden geçme."],
+        ],
+      },
       links: [
         { type: "guide", slug: "bez-ayakkabi-nasil-temizlenir", label: "Bez ve kanvas ayakkabı nasıl temizlenir" },
         { type: "guide", slug: "new-balance-nasil-temizlenir", label: "File ve süet karışık New Balance modelleri" },
@@ -88,7 +97,10 @@ export const fileOrguAyakkabiTemizligi: CareGuide = {
         "Örgünün yönünde hafifçe fırçala, sonra temiz suya batırdığın temiz bir bezle deterjanın hepsini al.",
         "Leke açıldıysa bir kez daha dene; kıpırdamıyorsa başka ürün ekleme, dur.",
       ],
-      links: [{ type: "guide", slug: "ayakkabidaki-leke-nasil-cikar", label: "Ayakkabıdaki leke nasıl çıkar" }],
+      links: [
+        { type: "guide", slug: "ayakkabidaki-leke-nasil-cikar", label: "Ayakkabıdaki leke nasıl çıkar" },
+        { type: "guide", slug: "ayakkabidaki-yag-lekesi-nasil-cikar", label: "Yağ süet ve fileye birlikte bulaştıysa" },
+      ],
       sourceIds: ["persilTrainers", "aciSneakers", "nikeMesh"],
     },
     {

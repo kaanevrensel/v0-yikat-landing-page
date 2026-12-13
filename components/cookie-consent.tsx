@@ -78,9 +78,9 @@ export function CookieConsent({ children }: { children: ReactNode }) {
     <>
       {allowed ? children : null}
       {showBar ? (
-        <section aria-label="Çerez tercihleri" data-testid="cookie-bar" className="fixed inset-x-0 bottom-0 z-50 p-3 sm:p-4">
-          <div className="mx-auto max-w-3xl rounded-2xl border border-border bg-background p-4 text-foreground shadow-lg sm:flex sm:items-center sm:gap-6 sm:p-5">
-            <div className="text-sm leading-relaxed">
+        <section aria-label="Çerez tercihleri" data-testid="cookie-bar" className="site-consent fixed inset-x-0 bottom-0 z-50">
+          <div className="mx-auto sm:flex sm:items-center sm:gap-6">
+            <div className="consent-copy">
               <p>{MEASUREMENT_SENTENCE}</p>
               <p className="mt-1 text-muted-foreground">
                 İzin vermesen de site aynı çalışır.{" "}
@@ -88,7 +88,7 @@ export function CookieConsent({ children }: { children: ReactNode }) {
               </p>
             </div>
             {/* Equal visibility: one variant, one size, one width for both answers. */}
-            <div className="mt-3 grid grid-cols-2 gap-2 sm:mt-0 sm:w-64 sm:shrink-0">
+            <div className="mt-2 grid grid-cols-2 gap-2 sm:mt-0 sm:w-56 sm:shrink-0">
               <Button type="button" variant="outline" size="lg" className="min-h-11 w-full text-base" onClick={() => choose(false)}>{REFUSE_LABEL}</Button>
               <Button type="button" variant="outline" size="lg" className="min-h-11 w-full text-base" onClick={() => choose(true)}>{ACCEPT_LABEL}</Button>
             </div>

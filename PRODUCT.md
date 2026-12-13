@@ -18,18 +18,14 @@ No coupon noise, corporate coldness, generic AI dashboard aesthetic, empty steri
 
 ## Principles
 
-- Give customers their day back; explain care through things they recognize.
-- Show a clear route from choosing a service to receiving a clean item.
-- Three primary actions; three navigation destinations.
-- Current launch scope: shoe cleaning at the Bakırköy shop. The four textile services and courier collection are upcoming. iOS is live; Android is coming soon.
-- A website interpretation of the app, with a wider composition and expressive opening.
-- Owner correction, October 15, 2026: one visible local heading, address and hours make the first screen useful to new visitors. The five image controls remain the hero, with honest availability labels. Center marketing copy and use natural Turkish. No forced slogans, eyebrow labels, reassurance checklists or repeated platform badges.
-- Lead with the new hero service sculptures as working buttons. Keep all five choices in the first screen; show next actions only after a choice. Keep home copy sparse; the workshop section briefly explains the three care stages. Raised labels and next-step chevrons make the image controls recognizable. The blue water backdrop flows continuously, without pointer input, on desktop and touch; reduced motion stays still and offscreen rendering pauses.
-- Build variety from the brand's physical objects: original blue care marks, a perforated service ticket, a genuine owner-uploaded shop photograph with a folded map, an enamel time dial and care-stage rail. Partners has a distinct map, workboard and calendar composition. Preserve the shared palette and curved four-point mark without repeating one card or button treatment everywhere.
-- Use the bespoke outlined service family on the Product strip, service ticket, order demo and partner panel; never reuse hero sculptures in those slots. WhatsApp and directions retain their care glyphs inside raised button faces.
-- Preserve the original floating liquid-glass navigation with only the three page destinations.
-- Home is five varied compositions: service selection, a blue app pocket with a published app screenshot, the real workshop process, the shop and map, and a partnership invitation. Desktop choices have generous separation and lower contact actions. Use selected genuine photos/film from the owner's Drive, with optional playback instead of automatically loading large video files.
-- Product and Partners open with visuals and working controls. Keep their headings accessible to screen readers without visible marketing headlines. New care objects have individual motion: an emerging print, turning clock hand, tied tag and hanging service rail. On small screens, feature controls precede the phone they update.
+- Give customers their day back. Explain care through things they recognize and show a clear route from choosing a service to receiving a clean item.
+- The December 13, 2026 brief makes the homepage about Yıkat across Istanbul. Lead with “Yıkattın mı bro?” and keep branch addresses and opening times on Dükkânlarımız. Bakırköy accepts visitors. Present Caddebostan as coming soon without inventing an opening date, address or directions.
+- The floating navigation connects Ana sayfa, Ürün, Dükkânlarımız and İş ortakları. Keep the app download within reach. Use centered Turkish copy without repeated platform badges or unsupported claims.
+- Only shoe care is available. Follow the server-side courier switch for pickup promises. On an unknown result, direct visitors to the app to check availability. Mark each of the other four services as coming soon.
+- Compose the five service objects as one animated washer. Each object opens its own ticket by touch, mouse or keyboard. Give the headline a short entrance and let visitors pause ongoing motion. Stop offscreen and respect reduced motion.
+- Follow the opening with the app, real cleaning stages, approved before-and-after pairs when available, a link to the shops and a partnership invitation. Use approved photos. Play the muted drying-cabinet film inline on a loop when it enters view, respect manual pauses and offer playback on request if autoplay is blocked or reduced motion is enabled.
+- Preserve the palette and curved four-point mark. Use sculptural service artwork in the washer and compact illustrations on tickets and in the sample order. Open the partner page with the illustrated İstanbul waterfront shop and an application link. Keep the interactive order example below the offer.
+- Product controls update the phone preview. Give the sample order and the four-step İstanbul journey separate sections. Advance both in view. Let people stop motion by interacting with the objects, without separate pause icons. Use the guest web capture and real component renders with an explicitly marked sample order. Show partners how incoming orders move from check-in through cleaning and photo approval. Dispatch is a separate action. The partner example advances only in view and holds the selected stage after manual input.
 
 ## Accessibility
 

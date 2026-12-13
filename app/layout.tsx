@@ -8,6 +8,7 @@ import { contactPagePaths } from "@/lib/contact-measurement"
 import { careGuides } from "@/lib/care-guides"
 import { liveCasePaths } from "@/lib/customer-cases"
 import { priceMenu, siteConfig } from "@/lib/site"
+import { BUSINESS_ID, ORGANIZATION_ID, WEBSITE_ID } from "@/lib/discovery"
 import legal from "@/lib/legal-content.json"
 import "./globals.css"
 import "./marketing.css"
@@ -17,6 +18,7 @@ import "./objects.css"
 import "./craft.css"
 import "./experiences.css"
 import "./discovery.css"
+import "./waterline.css"
 
 // Site yüzü: Bricolage Grotesque (SIL OFL 1.1, sahip kararı 2026-07-10 — her yerde).
 // Değişken font: opsz ekseni küçük boyutlarda metin-optik kesim sağlar; latin-ext Türkçe için.
@@ -28,9 +30,9 @@ const bricolage = Bricolage_Grotesque({
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
-  title: "Yıkat | Bakırköy Ayakkabı Temizleme",
+  title: "Yıkat | Ayakkabı temizliği ve bakım",
   description:
-    "Bakırköy’de ayakkabını malzemesine uygun yıkat. Sneaker, deri, süet ve nubuk bakımı; dükkân bilgileri, bakım rehberleri ve Yıkat uygulaması.",
+    "Yıkat’ın ayakkabı temizliği ve bakım hizmetlerini, uygulamasını ve dükkânlarını keşfet. Sneaker, süet, nubuk ve deri ayakkabılar için bakım önerilerine göz at.",
   keywords: [
     "ayakkabı yıkama bakırköy",
     "ayakkabı temizleme",
@@ -64,14 +66,14 @@ export const metadata: Metadata = {
     url: siteConfig.url,
     siteName: "Yıkat",
     locale: "tr_TR",
-    title: "Yıkat | Bakırköy Ayakkabı Temizleme",
-    description: "Bakırköy Sakızağacı’nda ayakkabı temizleme ve bakım. Dükkân, çalışma saatleri ve malzemeye göre bakım rehberleri.",
+    title: "Yıkat | Ayakkabı temizliği ve bakım",
+    description: "Yıkat’ın ayakkabı temizliği ve bakım hizmetlerini, uygulamasını ve dükkânlarını keşfet.",
     images: [{ url: "/images/og.jpg", width: 1200, height: 630, alt: "Yıkat, Ayakkabı Yıkama Bakırköy" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Yıkat | Bakırköy Ayakkabı Temizleme",
-    description: "Bakırköy Sakızağacı’nda ayakkabı temizleme ve bakım. Dükkân, çalışma saatleri ve malzemeye göre bakım rehberleri.",
+    title: "Yıkat | Ayakkabı temizliği ve bakım",
+    description: "Yıkat’ın ayakkabı temizliği ve bakım hizmetlerini, uygulamasını ve dükkânlarını keşfet.",
     images: ["/images/og.jpg"],
   },
 }
@@ -82,17 +84,32 @@ export const viewport: Viewport = {
   initialScale: 1,
 }
 
-const localBusinessJsonLd = {
+// The brand publishes the website and care guides. Only the operating branch
+// owns the map, hours and local services. Keep the original branch ID stable.
+const organizationJsonLd = {
   "@context": "https://schema.org",
-  // En spesifik mevcut alt-tip (Google şartı; ShoeCleaning tipi yok, additionalType desteklenmiyor).
-  "@type": "DryCleaningOrLaundry",
-  name: "Yıkat",
+  "@type": "Organization",
+  "@id": ORGANIZATION_ID,
+  name: siteConfig.name,
   alternateName: ["Yikat", "Yıkat Ayakkabı Yıkama"],
   legalName: legal.company.legalName,
-  description:
-    "Bakırköy Sakızağacı’nda ayakkabı temizleme ve bakım dükkânı. Sneaker, deri, süet, nubuk ve çocuk ayakkabıları için malzemeye göre değerlendirme.",
-  "@id": `${siteConfig.url}/#business`,
   url: siteConfig.url,
+  logo: `${siteConfig.url}/images/yikat-logo-blue.png`,
+  email: siteConfig.email,
+  ...(siteConfig.socialLinks.instagram ? { sameAs: [siteConfig.socialLinks.instagram] } : {}),
+}
+
+const localBusinessJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "@id": BUSINESS_ID,
+  parentOrganization: { "@id": ORGANIZATION_ID },
+  name: `${siteConfig.name} ${siteConfig.address.district}`,
+  alternateName: "Yıkat Ayakkabı Yıkama",
+  legalName: legal.company.legalName,
+  description:
+    "Bakırköy Sakızağacı’nda sneaker, deri, süet ve nubuk ayakkabılar için temizlik ve bakım.",
+  url: `${siteConfig.url}/bakirkoy-ayakkabi-temizleme`,
   telephone: siteConfig.phoneE164,
   email: siteConfig.email,
   image: `${siteConfig.url}/images/shop/bakirkoy-owner-202608.webp`,
@@ -133,14 +150,7 @@ const localBusinessJsonLd = {
       itemOffered: { "@type": "Service", name: `${p.category} Yıkama`, description: p.note },
     })),
   },
-  // sameAs yalnız gerçek profil linkleri girildiğinde üretilir (owner-blockers.md).
-  ...(() => {
-    // as string[]: siteConfig `as const` olduğundan boş alanlar "" literal tipinde kalıyor.
-    const sameAs = (
-      [siteConfig.socialLinks.googleBusinessProfile, siteConfig.socialLinks.instagram] as string[]
-    ).filter(Boolean)
-    return sameAs.length > 0 ? { sameAs } : {}
-  })(),
+  ...(siteConfig.socialLinks.googleBusinessProfile ? { sameAs: [siteConfig.socialLinks.googleBusinessProfile] } : {}),
 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
@@ -149,12 +159,16 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body className={`${bricolage.variable} font-sans antialiased`}>
         <script
           type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd).replace(/</g, "\\u003c") }}
+        />
+        <script
+          type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessJsonLd).replace(/</g, "\\u003c") }}
         />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
-          "@context": "https://schema.org", "@type": "WebSite", "@id": `${siteConfig.url}/#website`,
+          "@context": "https://schema.org", "@type": "WebSite", "@id": WEBSITE_ID,
           name: "Yıkat", alternateName: ["Yikat", "yikat.tech"], url: siteConfig.url, inLanguage: "tr-TR",
-          publisher: { "@id": `${siteConfig.url}/#business` },
+          publisher: { "@id": ORGANIZATION_ID },
         }).replace(/</g, "\\u003c") }} />
         {children}
         {/* Sözleşme Seti v3.0: measurement runs only as the cookie bar allows (as before while legal_v3_enabled is off). */}

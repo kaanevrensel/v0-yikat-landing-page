@@ -9,7 +9,7 @@ import { legalRoutes } from "../lib/legal-routes"
 
 test("ana sayfa: h1 ve ana CTA'lar görünür", async ({ page }) => {
   await page.goto("/")
-  await expect(page.getByRole("heading", { level: 1 })).toContainText("Bakırköy’de ayakkabını yıkat.")
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Yıkattın mı bro?")
   await expect(page.getByRole("heading", { level: 1 })).toBeVisible()
   await expect(page.locator(`a[href='${siteConfig.phoneHref}']`).first()).toBeAttached()
 })
@@ -23,6 +23,8 @@ test("tüm tel: linkleri siteConfig telefonuna gider", async ({ page }) => {
 
 test("yol tarifi CTA'ları Google Maps directions hedefine gider (masaüstü Chrome)", async ({ page }) => {
   await page.goto("/")
+  await page.locator(".shops-invitation").getByRole("link", { name: "Dükkânlarımız", exact: true }).click()
+  await expect(page).toHaveURL(/\/dukkanlarimiz$/)
   const dirHrefs = await page.$$eval("a[target='_blank'][href*='maps']", (as) => as.map((a) => a.getAttribute("href")))
   const directions = dirHrefs.filter((h) => h === siteConfig.directionsUrl)
   expect(directions.length).toBeGreaterThanOrEqual(3)
@@ -152,7 +154,7 @@ test("JSON-LD: business data is preserved without invisible FAQ content", async 
   await page.goto("/")
   const blocks = await page.$$eval("script[type='application/ld+json']", (s) => s.map((x) => x.textContent ?? ""))
   const parsed = blocks.map((b) => JSON.parse(b))
-  const lb = parsed.find((p) => p["@type"] === "DryCleaningOrLaundry")
+  const lb = parsed.find((p) => p["@type"] === "LocalBusiness")
   const faq = parsed.find((p) => p["@type"] === "FAQPage")
   expect(lb?.telephone).toBe(siteConfig.phoneE164)
   expect(lb?.priceRange).toBeUndefined()
@@ -168,7 +170,10 @@ test("JSON-LD: business data is preserved without invisible FAQ content", async 
   expect(JSON.stringify(lb)).not.toContain("aggregateRating")
   expect(JSON.stringify(lb)).not.toContain('"review"')
   expect(faq).toBeUndefined()
-  expect(lb?.sameAs).toContain("https://www.instagram.com/yikat.app/")
+  const brand = parsed.find(p => p["@type"] === "Organization")
+  expect(brand?.sameAs).toContain("https://www.instagram.com/yikat.app/")
+  expect(lb?.parentOrganization).toEqual({ "@id": brand["@id"] })
+  expect(lb?.sameAs).toContain(siteConfig.socialLinks.googleBusinessProfile)
   expect(parsed.find((p) => p["@type"] === "WebSite")).toMatchObject({ name: "Yıkat" })
 })
 
