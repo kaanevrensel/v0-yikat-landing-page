@@ -9,7 +9,7 @@ test("an open review panel releases content after five minutes", async ({ page }
       comment: "Synthetic retention test content.", createdAt: "2026-10-01T10:00:00Z", updatedAt: "2026-10-02T10:00:00Z",
     }],
   } }));
-  await page.goto("/");
+  await page.goto("/dukkanlarimiz");
   const panel = page.locator(".google-reviews");
   await panel.locator("summary").click();
   await expect(panel.getByText("Synthetic test author", { exact: true })).toBeVisible();
