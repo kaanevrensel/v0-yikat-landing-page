@@ -98,67 +98,6 @@
   .partner-pitch p { margin: 12px auto 15px; font-size: 16px; }
 }
 
-/* The selected service starts its own example below the main scene. */
-.workshop-demo {
-  background: linear-gradient(#fff, #f2f9ff);
-  padding: clamp(36px, 5.8vw, 92px) 16px;
-}
-.workshop-choices {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 4px;
-  margin: 24px auto 32px;
-}
-.workshop-choices button {
-  color: #134a7c;
-  font-size: 16px;
-  font-weight: 550;
-  padding-inline: 16px;
-  min-height: 44px;
-  border-radius: 30px;
-  background: #e9f5ff;
-}
-.workshop-choices button[aria-pressed=true] { background: #0963bd; color: white; }
-.workshop-board {
-  position: relative;
-  width: min(100%, 870px);
-  margin: auto;
-  color: #0a335c;
-}
-.workshop-stages {
-  --gutter:12px; --head:44px; --size:clamp(135px,17.5svh,177px);
-  position:relative; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:var(--gutter);
-}
-.workshop-stages::before {
-  content:""; position:absolute; inset:calc(var(--head) / 2) 14% auto;
-  height:2px; background:repeating-linear-gradient(90deg,#88bce6 0 6px,transparent 6px 10px);
-}
-.workshop-stages button {
-  display:grid; grid-template-rows:var(--head) var(--size); gap:8px; border-radius:18px;
-  z-index:0; min-width:0; cursor:pointer;
-}
-.workshop-stages button > span:first-child {
-  display:grid; place-items:center; margin:auto; width:max-content; max-width:96%;
-  min-height:40px; padding:2px 16px; border-radius:26px;
-  font-size:clamp(15px,1.22vw,18px); font-weight:610;
-  line-height:1.14; background:#dfedfa; color:#27527a;
-}
-.workshop-stages button[aria-pressed=true] > span:first-child { background:#075cbb; color:white; }
-.workshop-station { display:grid; place-items:center; }
-.workshop-stages button[aria-pressed=true] .workshop-station { visibility:hidden; }
-.workshop-station .care-glyph { height:auto; width:min(77px,52%); opacity:.65; }
-.workshop-station > svg:not(.care-glyph) { color:#0f8566; }
-.workshop-stages .partner-live-order {
-  width:calc((100% - 2 * var(--gutter))/3); top:calc(var(--head) + 8px);
-  height:var(--size); padding:6px 0 12px; pointer-events:none; border:none; border-radius:21px;
-  background:radial-gradient(closest-side,#e2f5ff 10%,#e2f5ff00 100%); box-shadow:none;
-  transform:translateX(calc(var(--lane) * (100% + var(--gutter))));
-  justify-content:center; transition:none;
-}
-.workshop-stages .partner-live-order :is(.care-glyph,img) { width:78%; height:71%; min-height:0; }
-.workshop-stages .partner-live-order > span { font-size:clamp(14px,1.1vw,17px); margin-top:3px; line-height:1.14; font-weight:580; color:#094d93; }
-.workshop-caption { font-size:clamp(15px,1.18vw,18px); margin:18px 0 0; text-align:center; line-height:1.26; color:#16426a; }
 /* A stitched path through the three drawings. */
 .workshop-benefits {
   position: relative;
@@ -195,7 +134,7 @@
 .workshop-benefit p { font-size: 16px; line-height: 1.5; margin: 10px auto 0; max-width: 32ch; }
 
 /* Let applicants consult the questions while they fill in the form. */
-.partner-contact { background: linear-gradient(#f2f9ff, transparent 14%, transparent 86%, #f3faff), linear-gradient(115deg, #ddf2ff, #f2f9ff); padding: clamp(38px, 6vw, 86px) 24px; }
+.partner-contact { background: linear-gradient(#fff, transparent 14%, transparent 86%, #f3faff), linear-gradient(115deg, #ddf2ff, #f2f9ff); padding: clamp(38px, 6vw, 86px) 24px; }
 .partner-contact-inner {
   max-width: 1140px;
   margin-inline: auto;
@@ -264,14 +203,6 @@
 }
 
 @media (max-width: 700px) {
-  .workshop-demo { padding-inline:12px; }
-  .workshop-choices { margin:18px auto 22px; max-width:312px; }
-  .workshop-choices button { font-size:14px; padding:6px 13px; }
-  .workshop-stages { --gutter:5px; --size:122px; }
-  .workshop-stages button > span:first-child { font-size:clamp(12px,3vw,14px); padding:3px 8px; border-radius:15px; }
-  .workshop-stages .partner-live-order,.workshop-station { border-radius:13px; }
-  .workshop-stages .partner-live-order > span { font-size:12px; min-height:28px; display:grid; align-items:center; padding-inline:3px; }
-  .workshop-caption { margin-top:13px; font-size:14px; min-height:2.52em; text-wrap:balance; }
   .workshop-benefits { width: min(450px, calc(100% - 32px)); flex-direction: column; }
   .workshop-thread { display: none; }
   .workshop-benefit { display: flex; max-width: none; align-items: center; text-align: left; gap: 10px; }
@@ -293,16 +224,12 @@
   .street-ferry { animation: street-cross 4.9s cubic-bezier(.21,.52,.62,1) backwards; }
   .street-shine { animation: street-spark 1s 1.3s var(--y-ease) backwards; transform-origin: center; }
   .partner-street[data-playing="false"] svg * { animation-play-state: paused; }
-  .workshop-stages .partner-live-order { transition: transform .4s var(--y-ease); }
-  .workshop-stages:has(:focus-visible) .partner-live-order { transition: none; }
   .workshop-apply svg { transition: transform .25s var(--y-ease); }
   .workshop-pin { animation: workshop-locate 4.5s var(--y-ease); }
   .workshop-slip { animation: workshop-dispatch 4.5s var(--y-ease); }
   .workshop-day { animation: workshop-schedule 4.5s var(--y-ease); }
   .partners .motion-scene[data-playing="false"] :is(.workshop-pin, .workshop-slip, .workshop-day) { animation-play-state: paused; }
   @media (hover: hover) and (pointer: fine) {
-    .workshop-choices button:hover:not([aria-pressed="true"]),
-    .workshop-stages button:hover:not([aria-pressed="true"]) > span { background-color: #c8e6ff; }
     .workshop-apply:hover svg { transform: translateY(3px); }
   }
 }

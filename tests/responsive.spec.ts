@@ -94,12 +94,17 @@ for (const width of [320, 640, 768]) {
     }
     await expectNoDocumentOverflow(page)
     await page.goto("/partnerler")
-    const partnerControls = page.getByRole("group", { name: "İşletmenin hizmetini seç" })
-    await expectTouchTargets(partnerControls.getByRole("button"))
-    for (const control of await partnerControls.getByRole("button").all()) {
-      await control.click()
-      await expect(page.locator(".partner-live-order strong")).toHaveText((await control.textContent())!)
+    await expect(page.locator(".workshop-demo, .workshop-stages")).toHaveCount(0)
+    const partnerControls = page.getByRole("group", { name: /Hangi hizmetleri veriyorsun/ })
+    const options = partnerControls.getByRole("checkbox")
+    await expect(options).toHaveCount(5)
+    await expectTouchTargets(partnerControls.locator("label"))
+    for (const option of await options.all()) {
+      await option.click()
+      await expect(option).toBeChecked()
+      await expectNoDocumentOverflow(page)
     }
+    await expect(partnerControls.locator("input:checked")).toHaveCount(5)
     await expectNoDocumentOverflow(page)
   })
 }
