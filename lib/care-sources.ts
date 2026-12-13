@@ -960,4 +960,5 @@ export const careSources: Record<string, CareSource> = {
   },
   woolmarkWoolStains: { title: "Woolmark — Removing stains from wool", url: "https://www.woolmark.com/care/removing-stains-from-wool/" },
   woolmarkWoolSweater: { title: "Woolmark — How to wash a wool sweater", url: "https://www.woolmark.com/care/how-to-wash-wool-sweater/" },
+  newBalance574Core: { title: "New Balance — 574 Core, ML574EVG", url: "https://www.newbalance.com/pd/574-core/ML574EVG-D-075.html" },
 }

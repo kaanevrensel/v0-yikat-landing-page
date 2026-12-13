@@ -95,7 +95,7 @@ test("unconfigured reviews endpoint is disabled, uncached and never returns cust
   expect(response.headers()["cache-control"]).toContain("no-store");
   expect(response.headers()["x-robots-tag"]).toBe("noindex, nofollow");
   expect(await response.json()).toEqual({ status: "disabled" });
-  await page.goto("/");
+  await page.goto("/dukkanlarimiz");
   await expect(page.locator(".shop-welcome").getByRole("link", { name: "Google’da yorumları oku" })).toHaveAttribute("href", "https://www.google.com/maps?cid=11452704591158275657");
   await expect(page.locator(".google-reviews")).toHaveCount(0);
 });

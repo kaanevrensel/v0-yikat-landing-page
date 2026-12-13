@@ -5,6 +5,7 @@ import { siteConfig } from "@/lib/site"
 export const CONTENT_DATE = "2026-10-10"
 /** "10 Ekim 2026" for an ISO date; fixed to UTC so server and browser agree. */
 export const formatContentDate = (iso: string) => new Intl.DateTimeFormat("tr-TR", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }).format(new Date(iso))
+export const ORGANIZATION_ID = `${siteConfig.url}/#organization`
 export const BUSINESS_ID = `${siteConfig.url}/#business`
 export const WEBSITE_ID = `${siteConfig.url}/#website`
 
@@ -65,11 +66,16 @@ export const guideModified = (guide: Pick<CareGuide, "published" | "updated">) =
 export { careSources } from "./care-sources"
 
 export function discoveryMetadata(title: string, description: string, path: string, article = false, updated = CONTENT_DATE, published = CONTENT_DATE): Metadata {
+  return pageMetadata(`${title} | Yıkat`, description, path, article, updated, published)
+}
+
+/** Pages with an existing brand suffix must share the full, unmodified page title. */
+export function pageMetadata(title: string, description: string, path: string, article = false, updated = CONTENT_DATE, published = CONTENT_DATE): Metadata {
   const url = `${siteConfig.url}${path}`
   return {
-    title: `${title} | Yıkat`, description, alternates: { canonical: url },
-    openGraph: { title: `${title} | Yıkat`, description, url, type: article ? "article" : "website", locale: "tr_TR", siteName: "Yıkat", images: [{ url: "/images/og.jpg", width: 1200, height: 630, alt: "Yıkat — Bakırköy ayakkabı temizliği ve bakım rehberi" }], ...(article ? { publishedTime: published, modifiedTime: updated } : {}) },
-    twitter: { card: "summary_large_image", title: `${title} | Yıkat`, description, images: ["/images/og.jpg"] },
+    title, description, alternates: { canonical: url },
+    openGraph: { title, description, url, type: article ? "article" : "website", locale: "tr_TR", siteName: "Yıkat", images: [{ url: "/images/og.jpg", width: 1200, height: 630, alt: "Yıkat — Bakırköy ayakkabı temizliği ve bakım rehberi" }], ...(article ? { publishedTime: published, modifiedTime: updated } : {}) },
+    twitter: { card: "summary_large_image", title, description, images: ["/images/og.jpg"] },
   }
 }
 

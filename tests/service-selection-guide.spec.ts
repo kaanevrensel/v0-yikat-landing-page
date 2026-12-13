@@ -52,12 +52,14 @@ test("service selection guide is discoverable from the guide hub, price guide an
   expect(entry).toContain(`<lastmod>${guideLastmod("ayakkabi-kuru-temizlemeye-verilir-mi", "2026-10-25")}T00:00:00.000Z</lastmod>`)
   for (const [changedPath, date] of [
     ["/ayakkabi-temizleme", hubLastmod],
-    ["/bakirkoy-ayakkabi-temizleme", withCases("2026-12-02")],
+    ["/bakirkoy-ayakkabi-temizleme", withCases("2026-12-13")],
     ["/sneaker-yikama", withCases("2026-10-21")],
     ["/suet-nubuk-temizleme", withCases("2026-10-21")],
     ["/deri-ayakkabi-bakimi", withCases("2026-10-21")],
-    ["", "2026-12-02"],
-    ["/urun", "2026-12-02"],
+    ["", "2026-12-13"],
+    ["/dukkanlarimiz", "2026-12-13"],
+    ["/partnerler", "2026-12-13"],
+    ["/urun", "2026-12-13"],
     // Sözleşme Seti v3.0 replaced /teslimat-ve-iade (now a 301 to this page's Bölüm E).
     ["/on-bilgilendirme-ve-mesafeli-hizmet-sozlesmesi", "2026-12-09"],
     ["/rehber", guideRelease.hubUpdated],

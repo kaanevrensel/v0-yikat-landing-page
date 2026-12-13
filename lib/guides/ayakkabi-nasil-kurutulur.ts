@@ -5,12 +5,43 @@ import type { CareGuide } from "@/lib/discovery"
 export const ayakkabiNasilKurutulur: CareGuide = {
   slug: "ayakkabi-nasil-kurutulur",
   title: "Ayakkabı nasıl kurutulur? Kâğıt, fan ve kurutma makinesi",
-  description: "Islak ayakkabının tabanlığını çıkar, içini beyaz kâğıtla doldur, fanla kurut. Kurutma makinesi, kalorifer ve güneş zarar verir; kuruması 1–2 günü bulabilir.",
+  description: "Ayakkabın su içindeyse kâğıt, yalnızca nemliyse fan nasıl kullanılır? Evde kurutma yöntemlerini karşılaştır, tekrar giymeden önce içini kontrol et.",
   category: "Ayakkabı",
   topic: "Yıkama ve kurutma",
-  updated: "2026-11-02",
-  answer: "Ayakkabı ısıya tutulmadan, havayla kurutulur: bağcıkları ve tabanlığı çıkar, fazla suyu havluyla bastırarak al, içini beyaz kâğıt havluyla doldur ve oda sıcaklığında, güneş almayan havadar bir yere koy. Kâğıt ıslandıkça yenisini koy; fan kurumayı hızlandırır. Kurutma makinesi, kalorifer, saç kurutma makinesi ya da güneş yapıştırıcıyı ve malzemeyi bozabilir. Nike çoğu ayakkabı için en az 8 saat diyor; Collonil’e göre ıslak bir çiftin tam kuruması 1–2 günü bulabilir.",
+  updated: "2026-12-13",
+  answer: "Ayakkabının içi su çekmişse önce havluyla fazla suyu al. Burun kısmına beyaz kâğıt havlu yerleştir ve ıslandıkça değiştir. Astar hafif nemliyse bağcıkları gevşetip dili kaldır. Fanın serin havası içeri ulaşsın. Kalorifer ve kurutma makinesi ısısı yapıştırıcıya zarar verebilir.",
   sections: [
+    {
+      id: "kagit-mi-fan-mi",
+      title: "Kâğıt mı, fan mı?",
+      paragraphs: [
+        "Kâğıt suyu emer, fan ise içerideki havayı hareket ettirir. Çok ıslak bir çifte önce kâğıt, ardından fan uygulayabilirsin.",
+      ],
+      table: {
+        caption: "Ayakkabının içini kontrol ederek yöntem seç",
+        headings: ["Durum", "Ne yapmalı?"],
+        rows: [
+          ["Havluya su geçiyor", "Önce havluyla bastır. Buruna gevşekçe koyduğun beyaz kâğıdı nemlenince değiştir."],
+          [
+            "Dış yüzey kuru, astar nemli",
+            "Nemli kâğıdı çıkar. Ayakkabının ağzını açıp serin havanın içeri girmesini sağla.",
+          ],
+          ["Tabanlığın altı nemli", "Çıkabilen tabanlığı ayrı kurut. Sabit tabanlığı çekiştirme."],
+          [
+            "Kuru görünüyor",
+            "Burun ucunu, topuk astarını ve tabanlığın altını yokla. Nem hissediyorsan giymek için bekle.",
+          ],
+        ],
+      },
+      links: [
+        {
+          type: "service",
+          href: "/ayakkabi-temizleme#kurutma",
+          label: "Bakırköy’de kullandığımız kurutma dolabını izle",
+        },
+      ],
+      sourceIds: ["nikeDry", "skechersKidsShoes", "aciSneakers", "skechersCleanGuide"],
+    },
     {
       id: "hazirlik",
       title: "Islak ayakkabıyı kurutmaya nasıl hazırlarsın?",

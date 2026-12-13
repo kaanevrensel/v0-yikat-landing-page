@@ -19,20 +19,22 @@ test("the dated per-pair base menu is readable without JavaScript and keeps exac
   await context.close()
 })
 
-test("workshop evidence is genuine drying footage with optional accessible playback", async ({ page }) => {
+test("workshop evidence is genuine drying footage with accessible, muted inline playback", async ({ page }) => {
   await page.goto("/ayakkabi-temizleme")
   const proof = page.locator("#kurutma")
   await expect(proof.locator("figcaption")).toContainText("Kendi dükkân çekimimiz")
   const video = proof.locator("video")
-  await expect(video).toHaveAttribute("controls", "")
+  await expect(video).toHaveAttribute("loop", "")
+  await expect(video).toHaveJSProperty("playsInline", true)
+  await expect(video).toHaveJSProperty("muted", true)
   await expect(video).toHaveAttribute("preload", "none")
-  await expect(video).not.toHaveAttribute("autoplay", "")
+  await video.scrollIntoViewIfNeeded()
+  await expect(video).toHaveJSProperty("autoplay", true)
   await expect(video.locator("source")).toHaveAttribute("src", "/videos/care/drying-cabinet-20261015.mp4")
   await expect(video.locator("track")).toHaveAttribute("src", "/videos/care/drying-cabinet-20261015-tr.vtt")
   await expect(proof).not.toContainText(/dezenfekt|steriliz|yüzde|%|°C|garantili sonuç/i)
-  await video.evaluate(async element => { await (element as HTMLVideoElement).play() })
   await expect.poll(() => video.evaluate(element => (element as HTMLVideoElement).currentTime)).toBeGreaterThan(0)
-  await video.evaluate(element => (element as HTMLVideoElement).pause())
+  await proof.getByRole("button", { name: "Dükkân videosunu duraklat" }).click()
   expect(await video.evaluate(element => (element as HTMLVideoElement).paused)).toBe(true)
 })
 

@@ -1,6 +1,6 @@
 import { SiteShell } from "@/components/website/shared";
 import { ProductPage } from "@/components/website/product";
-import { BUSINESS_ID, WEBSITE_ID, discoveryMetadata } from "@/lib/discovery";
+import { ORGANIZATION_ID, WEBSITE_ID, discoveryMetadata } from "@/lib/discovery";
 import { siteConfig } from "@/lib/site";
 import { getCourierState } from "@/lib/commerce-state";
 
@@ -16,8 +16,8 @@ const pageJsonLd = {
   description,
   inLanguage: "tr-TR",
   isPartOf: { "@id": WEBSITE_ID },
-  publisher: { "@id": BUSINESS_ID },
-  about: { "@id": BUSINESS_ID },
+  publisher: { "@id": ORGANIZATION_ID },
+  about: { "@id": ORGANIZATION_ID },
   significantLink: siteConfig.iosApp.storeUrl,
   // An official link identifies the app without claiming a software rich result
   // (which would require a visible, rights-cleared app review or rating).

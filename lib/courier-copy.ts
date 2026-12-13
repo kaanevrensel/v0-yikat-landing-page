@@ -53,14 +53,14 @@ export const courierCopy = {
     unknown: "Ayakkabını dükkâna bırakıp buradan teslim alabilirsin.",
   } satisfies Variants,
 
-  /** /urun opening line (components/website/app-stage.tsx). */
+  /** /urun phone walkthrough (components/website/app-stage.tsx). */
   productAvailability: {
-    on: "Yıkat iPhone’da yayında. Uygulamadan sipariş verirsin; hizmet verdiğimiz mahallelerde kurye ayakkabılarını kapından alıyor, kapına getiriyor.",
-    off: "Yıkat iPhone’da yayında. Şu an kuryeyle alım ve teslim yapmıyoruz; ayakkabını Bakırköy dükkânına getirebilirsin.",
-    unknown: `Yıkat iPhone’da yayında. ${UNKNOWN} Ayakkabını Bakırköy dükkânına da getirebilirsin.`,
+    on: "Fiyatı gör, alım saatini seç. Hizmet verdiğimiz mahallelerde ayakkabını kapından alıp temizleyelim, yine kapına getirelim.",
+    off: `${OFF} Fiyatları uygulamada inceleyip ayakkabını Bakırköy dükkânına getirebilirsin.`,
+    unknown: "Ayakkabının fiyatını gör, adresine kurye gelip gelmediğini kontrol et. Temizlenince ilk fotoğrafınla karşılaştır.",
   } satisfies Variants,
 
-  /** Home service sheet, the shoe note (components/website/home.tsx). */
+  /** Shoe ticket on the homepage. */
   homeShoeNote: {
     on: "Uygulamadan sipariş verirsen kurye, hizmet verdiğimiz mahallelerde ayakkabını kapından alıp kapına getiriyor. İstersen Bakırköy dükkânına da getirebilirsin.",
     off: `Ayakkabını Bakırköy dükkânına getirebilirsin. ${OFF}`,
@@ -86,19 +86,5 @@ export const courierCopy = {
     on: `Alım gününü ve saat aralığını sipariş verirken uygulamadan seçersin; gün ve saatler adresine göre gösterilir. ${ESTIMATE} Sayfadaki akış, uygulamanın işleyişini anlatan bir örnektir.`,
     off: `${OFF} Ayakkabını Bakırköy dükkânına getirdiğinde teslim zamanını birlikte netleştiririz. Sayfadaki akış, uygulamanın işleyişini anlatan bir örnektir.`,
     unknown: "Kuryeyle alımda gün ve saat aralığını uygulamadan seçersin; dükkâna getirdiğinde teslim zamanını birlikte netleştiririz. Sayfadaki akış, uygulamanın işleyişini anlatan bir örnektir.",
-  } satisfies Variants,
-
-  /** /urun "Nasıl Çalışır?" demo note. */
-  orderDemoNote: {
-    on: "Örnek sipariş akışı. Uygulamada gün ve saatler adresine göre gösterilir.",
-    off: `Örnek sipariş akışı. ${OFF}`,
-    unknown: "Örnek sipariş akışı.",
-  } satisfies Variants,
-
-  /** /urun "4 Adımda Yıkat" note. */
-  trackingNote: {
-    on: "Kuryeli siparişin adımları; hepsini uygulamadan takip edersin.",
-    off: `Kuryeli siparişin adımları. ${OFF}`,
-    unknown: "Kuryeli siparişin adımları.",
   } satisfies Variants,
 }

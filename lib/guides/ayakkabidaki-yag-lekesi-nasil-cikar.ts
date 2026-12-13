@@ -5,11 +5,12 @@ import type { CareGuide } from "@/lib/discovery"
 export const ayakkabidakiYagLekesiNasilCikar: CareGuide = {
   slug: "ayakkabidaki-yag-lekesi-nasil-cikar",
   title: "Ayakkabıdaki yağ lekesi nasıl çıkar? Süet, deri ve bezde",
-  description: "Ayakkabıdaki yağı ovmadan bastırarak al. Süet ve nubukta nişasta ya da talk beklet, deride deri temizleyici, kumaşta az deterjan kullan; benzin, tiner sürme.",
+  description: "Yağ sıçrayan ayakkabıda taze ve beklemiş iz için ilk adımlar. Süetle filenin birleştiği yerde ve düz deride uygulamayı ne zaman bırakmalı?",
   category: "Ayakkabı",
   topic: "Leke ve sararma",
   published: "2026-11-02",
-  answer: "Ayakkabıdaki yağ lekesini çıkarmak için önce yağı ovmadan kâğıt havluyla bastırarak al, sonra malzemeye göre ilerle. Süet ve nubukta lekeye mısır nişastası ya da talk pudrası serp, birkaç saat ya da bir gece beklet, tozu nazikçe al. Düz deride deri temizleyiciyi beze sıkıp sil; kumaşta az sıvı deterjanla çalış, temiz nemli bezle al. Benzin, tiner ve ısı kullanma; her ürünü önce görünmeyen bir yerde dene.",
+  updated: "2026-12-13",
+  answer: "Ayakkabına yağ sıçradıysa temiz kâğıt havluyu lekenin üstüne hafifçe bastırıp kaldır. Süet için emici toz, düz deri için uygun deri temizleyicisi, kumaş için bakım etiketine göre hafif deterjan kullanabilirsin. Leke iki malzemeye yayılmışsa her yüzeyi ayrı ele al.",
   sections: [
     {
       id: "ilk",
@@ -24,6 +25,27 @@ export const ayakkabidakiYagLekesiNasilCikar: CareGuide = {
         { type: "guide", slug: "motor-yagi-lekesi-nasil-cikar", label: "Kıyafetteki motor yağı lekesi nasıl çıkar?" },
       ],
       sourceIds: ["timberlandStains", "persilGeneralStainTips", "persilOilGreaseStain", "collonilLeatherStains"],
+    },
+    {
+      id: "iki-yuzey",
+      title: "Yağ hem süete hem fileye bulaştıysa ne yapmalı?",
+      paragraphs: [
+        "Örneğin yemek yağı spor ayakkabının süet burun parçasıyla file kısmının birleştiği yere sıçradı. Önce iki taraftaki fazla yağı kâğıt havlunun ayrı köşeleriyle al. Böylece silerken yağı temiz tarafa taşımazsın.",
+      ],
+      steps: [
+        "Süet tarafını kuru tut. Ayakkabının bakım talimatına uygunsa lekenin üzerine mısır nişastası serp. Emici tozu süete yedirme.",
+        "File tarafında temiz bir bez kullan. Üretici nemli temizliğe izin veriyorsa az miktarda temizleyiciyi önce görünmeyen bir yerde dene. Nem süete geçiyorsa dur.",
+        "Kuru yüzeyi gün ışığında kontrol et. Renk açılmaya veya doku değişmeye başladıysa işlemi tekrarlama. Beklemiş yağ gölgesi tamamen çıkmayabilir.",
+      ],
+      links: [
+        { type: "guide", slug: "file-orgu-ayakkabi-temizligi", label: "Fileyi iplikleri çekmeden temizle" },
+        {
+          type: "guide",
+          slug: "ayakkabidaki-leke-nasil-cikar",
+          label: "İzin yağdan kaynaklandığından emin değilsen leke türlerine bak",
+        },
+      ],
+      sourceIds: ["nikeSuede", "timberlandStains", "skechersCleanGuide", "persilTrainers"],
     },
     {
       id: "suet",

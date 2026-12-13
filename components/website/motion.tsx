@@ -55,10 +55,12 @@ export function useScenePlayback(threshold = 0.15) {
 export function MotionScene({
   children,
   className = "",
+  paused = false,
   style,
 }: {
   children: ReactNode;
   className?: string;
+  paused?: boolean;
   style?: CSSProperties;
 }) {
   const { ref, playing } = useScenePlayback();
@@ -67,15 +69,15 @@ export function MotionScene({
       ref={ref}
       className={`motion-scene ${className}`}
       style={style}
-      data-playing={playing}
+      data-playing={playing && !paused}
     >
       {children}
     </div>
   );
 }
 /** Begin at step one, advance only in view; an explicit choice takes control. */
-export function useSceneSequence(count: number, intervalMs = 4200) {
-  const { ref, playing } = useScenePlayback(0.5);
+export function useSceneSequence(count: number, intervalMs = 4200, threshold = .5) {
+  const { ref, playing } = useScenePlayback(threshold);
   const [active, setActive] = useState(0);
   const [manual, setManual] = useState(false);
   useEffect(() => {
@@ -87,6 +89,8 @@ export function useSceneSequence(count: number, intervalMs = 4200) {
     ref,
     playing,
     active,
+    manual,
+    toggle: () => setManual(value => !value),
     select: (index: number) => {
       setManual(true);
       setActive(index);

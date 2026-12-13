@@ -1,20 +1,19 @@
 /* Wider compositions, with physical controls and individual motion mechanisms. */
 /* Workshop: real footage in a blue sleeve, with a quiet thread of movement. */
 .washing-process { padding: 100px 32px; background: #fff; overflow: clip; }
-.washing-layout { max-width: 1160px; margin: auto; display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }
+.washing-layout { max-width: 1030px; margin: auto; display: grid; grid-template-columns: 1fr 1fr; gap: clamp(44px, 6vw, 80px); align-items: center; }
 .washing-copy h2 { font-size: clamp(36px,4.5vw,62px); letter-spacing: -.04em; line-height: 1.05; color: #112f44; margin: 0 0 28px; }
 /* Service pills: one highlight slides to the selected service, like the site navigation. */
-.washing-copy { min-width: 0; }
-.washing-tabs { position: relative; display: flex; gap: 2px; width: fit-content; max-width: 100%; padding: 4px; margin: 0 0 18px; border: 1px solid #cce5f5; border-radius: 99px; background: #edf7fe; overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: none; }
-.washing-tabs::-webkit-scrollbar { display: none; }
-.washing-tabs [role="tab"] { position: relative; z-index: 1; flex: none; min-height: 44px; padding: 0 15px; border: 0; border-radius: 99px; background: transparent; color: #236897; font: inherit; font-size: 14px; font-weight: 600; white-space: nowrap; cursor: pointer; transition: color .2s ease, transform .16s cubic-bezier(.23,1,.32,1); }
+.washing-copy { min-width: 0; text-align: center; position: relative; z-index: 1; }
+.washing-tabs { position: relative; display: grid; grid-template-columns: 1fr 1.5fr 1fr .7fr 1.78fr; gap: 3px; width: min(100%, 724px); padding: 5px; margin: 0 auto clamp(30px, 4vw, 60px); border: 1px solid #cce5f5; border-radius: 99px; background: #edf7fe; }
+.washing-tabs [role="tab"] { position: relative; z-index: 1; flex: none; min-height: 44px; padding: 4px; border: 0; border-radius: 99px; background: transparent; color: #236897; font: inherit; font-size: clamp(13px, 1.38vw, 15px); line-height: 1.15; font-weight: 600; cursor: pointer; transition: color .2s ease, transform .16s cubic-bezier(.23,1,.32,1); }
 .washing-tabs [role="tab"][aria-selected="true"] { color: #fff; }
 .washing-tabs [role="tab"]:active { transform: scale(.97); }
 .washing-tabs [role="tab"]:focus-visible { outline: 3px solid #0e3a5c; outline-offset: -3px; }
 .washing-tabs [role="tab"][aria-selected="true"]:focus-visible { outline-color: #fff; outline-offset: -5px; }
 /* Before the highlight is measured (and without JavaScript) the selected pill paints itself. */
 .washing-tabs[data-ready="false"] [role="tab"][aria-selected="true"] { background: #1a68c1; }
-.washing-tab-highlight { position: absolute; top: 4px; bottom: 4px; left: 0; border-radius: 99px; background: #1a68c1; box-shadow: inset 0 -2px 0 #114982; transition: transform .26s cubic-bezier(.23,1,.32,1); }
+.washing-tab-highlight { position: absolute; top: 0; left: 0; border-radius: 99px; background: #1a68c1; box-shadow: inset 0 -2px 0 #114982; transition: transform .26s cubic-bezier(.23,1,.32,1); }
 .washing-steps[data-instant="false"], .washing-media[data-instant="false"] { animation: washing-swap .22s cubic-bezier(.23,1,.32,1); }
 @keyframes washing-swap { from { opacity: 0; transform: translateY(6px); } }
 @media (hover: hover) and (pointer: fine) { .washing-tabs [role="tab"]:not([aria-selected="true"]):hover { color: #0e3a5c; } }
@@ -25,62 +24,42 @@
 .washing-steps p { max-width: 330px; color: #516c7d; font-size: 16px; line-height: 1.55; margin: 0; }
 .washing-guide-links { display: flex; flex-wrap: wrap; gap: 0 20px; margin-top: 8px; }
 .washing-guide-links a { display: inline-flex; align-items: center; min-height: 44px; color: #1f5eb8; font-size: 15px; text-decoration: underline; }
-/* From "how we clean" to the before/after gallery: the clearest published pair, small, and the count. */
-.washing-case-link { display: flex; align-items: center; gap: 14px; margin: 14px 0 6px; padding: 9px 16px 9px 9px; border: 1px solid #dbe9f1; border-radius: 18px; background: #fff; color: #173d56; text-decoration: none; transition: border-color .2s ease; }
-.washing-case-pair { display: flex; flex: none; gap: 3px; }
-.washing-case-pair img { display: block; width: 72px; height: 54px; object-fit: cover; }
-.washing-case-pair img:first-child { border-radius: 11px 3px 3px 11px; }
-.washing-case-pair img:last-child { border-radius: 3px 11px 11px 3px; }
-.washing-case-text { display: grid; flex: 1; gap: 2px; min-width: 0; }
-.washing-case-text strong { font-size: 17px; font-weight: 600; color: #173d56; }
-.washing-case-text span { font-size: 14px; line-height: 1.4; color: #516c7d; }
-.washing-case-link > svg { flex: none; color: #1f5eb8; }
-.washing-case-link:focus-visible { outline: 3px solid #1a68c1; outline-offset: 2px; }
-@media (hover: hover) and (pointer: fine) { .washing-case-link:hover { border-color: #1f5eb8; } }
-.washing-film { position: relative; width: min(400px,100%); margin: 0 auto; }
+.shop-film { position:relative; }
+
+.washing-film { position: relative; isolation: isolate; width: min(400px,100%); margin: 0 auto; }
 .washing-film-frame { position: relative; border: 9px solid #d7eeff; border-radius: 150px 150px 32px 32px; overflow: hidden; background: #e2f3ff; box-shadow: 14px 18px 0 #edf7fe; transform: rotate(3deg); }
 .washing-film video { display: block; width: 100%; aspect-ratio: 9/13; object-fit: cover; object-position: center; }
 .washing-still { display: block; width: 100%; height: auto; aspect-ratio: 9/13; object-fit: contain; padding: 34px 22px 22px; background: linear-gradient(#eef8ff, #d5ecfd); }
-.washing-play { position: absolute; right: 18px; bottom: 18px; display: grid; place-items: center; width: 54px; height: 54px; border: 1px solid #c4def0; border-radius: 50%; background: #fff; color: #175f9c; box-shadow: 0 4px 0 #a1c5e0; cursor: pointer; }
+/* Keep the control clear of the two-line Turkish caption. */
+.washing-play { position: absolute; right: 18px; bottom: clamp(68px, 15%, 90px); display: grid; place-items: center; width: 54px; height: 54px; border: 1px solid #c4def0; border-radius: 50%; background: #fff; color: #175f9c; box-shadow: 0 4px 0 #a1c5e0; cursor: pointer; }
 .washing-play:active { transform: translateY(3px); box-shadow: 0 1px 0 #a1c5e0; }
 .washing-play:focus-visible { outline: 3px solid #1a68c1; outline-offset: -6px; }
 .washing-loading { animation: washing-load .7s linear infinite; }
 @keyframes washing-load { to { transform: rotate(360deg); } }
-.washing-thread { position: absolute; width: 150%; height: 140%; inset: -20% -25%; overflow: visible; stroke: #b9dff7; stroke-width: 1.5; }
+.washing-thread { pointer-events: none; z-index: -1; position: absolute; width: 150%; height: 140%; inset: -20% -25%; overflow: visible; stroke: #b9dff7; stroke-width: 1.5; }
 .washing-thread-glint { stroke: #1d8de6; stroke-dasharray: 90 2100; animation: washing-thread 12s linear infinite; }
 .washing-seal { position: absolute; width: 90px; height: 90px; top: 18px; right: -24px; transform: rotate(14deg); }
 @keyframes washing-thread { to { stroke-dashoffset: -2190; } }
 .motion-scene[data-playing="false"] .washing-thread-glint { animation-play-state: paused; }
+@media (max-width: 680px) {
+  .washing-tabs { width: min(100%, 448px); border-radius: 27px; grid-template-columns: 3fr 4.6fr 3fr; }
+  .washing-tabs [role="tab"] { font-size: clamp(13px, 3.8vw, 15px); }
+  .washing-tabs [role="tab"]:last-child { grid-column: span 2; }
+}
 @media (max-width: 800px) {
   .washing-process { padding: 68px 24px 78px; }
   .washing-layout { gap: 48px; grid-template-columns: 1fr; max-width: 480px; }
   .washing-copy h2 { text-align: center; font-size: 39px; margin-bottom: 24px; }
-  .washing-tabs { margin-inline: auto; margin-bottom: 10px; }
-  .washing-copy h2 br { display: none; }
   .washing-steps li { padding: 19px 0; gap: 15px; }
   .washing-steps h3 { font-size: 20px; }
   .washing-steps p { font-size: 15px; }
-  .washing-case-pair img { width: 56px; height: 42px; }
-  .washing-film { width: min(330px, calc(100% - 24px)); }
+  .washing-film { width: min(310px, calc(100% - 46px), 40svh); }
+  .washing-thread { height: 112%; top: -6%; }
   .washing-seal { width: 70px; height: 70px; right: -20px; }
-}
-/* Narrow phones: smaller photos and no arrow, so both lines stay on one line each. */
-@media (max-width: 400px) {
-  .washing-case-link { padding-right: 14px; }
-  .washing-case-link > svg { display: none; }
-  .washing-case-pair img { width: 50px; height: 38px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .washing-thread-glint, .washing-loading, .washing-steps[data-instant="false"], .washing-media[data-instant="false"] { animation: none; }
   .washing-tab-highlight, .washing-tabs [role="tab"] { transition: none; }
-}
-@media (min-width: 901px) {
-  .object-hero { min-height: clamp(730px, 96svh, 920px); padding: 150px 44px 66px; }
-  .object-choices { width: min(1480px, 100%); gap: clamp(22px, 3.4vw, 64px); margin: 0 auto; }
-  .object-art { height: clamp(215px, 29svh, 292px); }
-  .object-ayakkabi .object-art { transform: scale(1.035); }
-  .object-label { margin-top: 20px; }
-  .object-quick-actions { margin-top: clamp(68px, 10svh, 116px); }
 }
 
 /* Three mechanisms: a print feeds out, a tied tag pivots, a ribbon carries weight. */
@@ -270,7 +249,7 @@
 /* Home's app pocket: one sculptural invitation rather than another demo. */
 .app-invitation { position: relative; overflow: clip; background: var(--home-transition-blue, #2388df); padding: 24px; }
 .app-pocket-scene { width: min(1150px,100%); height: 650px; margin: auto; position: relative; isolation: isolate; }
-.app-pocket-circles { position: absolute; inset: 0; overflow: hidden; pointer-events: none; z-index: -1; }
+.app-pocket-circles { position: absolute; inset: 0; pointer-events: none; z-index: -1; }
 .app-pocket-circles i { position: absolute; width: 740px; height: 570px; left: -25px; top: 80px; border: 1px solid #aee0ff63; border-radius: 50%; transform: rotate(-20deg); background: #75c6ff1c; }
 .app-pocket-circles i:last-child { width: 870px; height: 380px; top: 170px; left: -70px; transform: rotate(27deg); background: transparent; border-color: #bce5ff3d; }
 .app-pocket-phone { position: absolute; width: 302px; height: 622px; top: 29px; left: 17%; transform: rotate(8deg); }
@@ -282,9 +261,6 @@
 .app-pocket-front::after { content:""; position: absolute; inset: 10px; border: 1px dashed #c1e8ff6e; border-radius: 25px 25px 0 0; }
 .app-pocket-front span { position: absolute; width: 9px; height: 9px; top: 15px; border-radius: 50%; background: #b0e0ff; box-shadow: inset 0 1px 1px #206491; }
 .app-pocket-front span:first-child { left: 16px; }.app-pocket-front span:last-child { right: 16px; }
-.app-pocket-action { position: absolute; right: 6%; top: 34%; display: flex; flex-direction: column; align-items: center; gap: 32px; color: #fff; z-index: 3; }
-.app-pocket-action .object-discover { border-color: #bae6ff; box-shadow: 0 5px 0 #135894; }
-.app-pocket-action p { font-size: 12px; margin: 0; color: #061e31; }
 .shop-photo .shop-night-photo { object-position: 50% 64%; }
 .shop-photo-switch { position: absolute; bottom: 16px; left: 50%; transform: translateX(-50%); display: flex; padding: 4px; border-radius: 14px; background: #fff; box-shadow: 0 3px 16px #103c692b; }
 .shop-photo-switch button { min-height: 44px; min-width: 80px; border: 0; border-radius: 10px; background: transparent; color: #245779; font-size: 13px; cursor: pointer; }
@@ -303,10 +279,8 @@
 .shop-photo-switch button:focus-visible,.shop-walk-button:focus-visible { outline: 3px solid #155991; outline-offset: 4px; }
 @media (max-width: 900px) {
  .app-pocket-phone { left: 10%; }
- .app-pocket-action { right: 1%; }
  .app-pocket-camera { left: -5%; }
  .app-pocket-camera .care-object { width: 210px; }
- .app-pocket-action > svg { width: 120px; height: auto; }
 }
 @media (max-width: 600px) {
  .app-invitation { padding: 0 16px; }
@@ -317,9 +291,6 @@
  .app-pocket-camera .care-object { width: 184px; }
  .app-pocket-front { width: calc(100% + 30px); left: -15px; bottom: 188px; height: 83px; border-radius: 23px 23px 0 0; transform: rotate(-5deg); }
  .app-pocket-front::after { border-radius: 14px 14px 0 0; }
- .app-pocket-action { top: auto; bottom: 38px; left: 0; right: 0; gap: 19px; }
- .app-pocket-action > svg { width: 96px; }
- .app-pocket-action p { font-size: 11px; }
  .app-pocket-circles i { width: 430px; height: 390px; left: calc(50% - 215px); top: 65px; }
  .app-pocket-circles i:last-child { width: 520px; height: 280px; left: calc(50% - 260px); top: 160px; }
  .shop-walk-button { margin-top: 25px; min-height: 54px; gap: 11px; font-size: 14px; }
@@ -377,28 +348,10 @@
 .google-review-pages button { border: 1px solid #aacde4; border-radius: 12px; min-height: 44px; padding: 8px 12px; background: #fff; color: #164c78; font: inherit; cursor: pointer; }
 .google-review-pages button:disabled { opacity: .5; cursor: default; }
 .google-reviews :is(summary, a, button, h3):focus-visible { outline: 2px solid #164c78; outline-offset: 4px; }
-.home-shop-intro { text-align: center; position: relative; z-index: 1; margin: 0 auto 20px; }
-.object-hero .home-shop-intro h1 { font-size: clamp(24px, 2.6vw, 36px); line-height: 1.2; letter-spacing: -.025em; font-weight: 600; margin-bottom: 9px; }
-.home-shop-intro > a { color: #164c78; font-size: 15px; text-underline-offset: 4px; }
-.home-shop-intro > a:hover { text-decoration: underline; }
-.home-shop-intro > a:focus-visible { outline: 2px solid #164c78; outline-offset: 4px; }
-.home-shop-intro p { display: flex; justify-content: center; gap: 6px 18px; flex-wrap: wrap; color: #244e6c; font-size: 13px; margin: 7px 0 0; line-height: 1.5; }
-.object-availability { display: block; margin: 9px 0 0; font-size: 12px; font-weight: 600; color: #244e6c; }
 .service-availability-note { max-width: 32ch; color: #355b74; text-align: center; font-size: 14px; line-height: 1.55; margin: 16px auto; }
 .product-availability { color: #244e6c; font-size: 15px; line-height: 1.6; text-align: center; max-width: 54ch; margin: 0 auto 22px; padding-inline: 24px; }
-.product-demo-note { color: #355b74; text-align: center; font-size: 15px; line-height: 1.5; max-width: 48ch; margin: 12px auto 30px; padding-inline: 16px; }
 .washing-coming-soon { color: #355b74; font-size: 14px; line-height: 1.5; margin: 8px 0 20px; }
 .washing-tabs[data-instant="true"] .washing-tab-highlight { transition: none; }
-@media (min-width: 901px) {
-  .object-hero { padding-top: 128px; }
-  .object-quick-actions { margin-top: clamp(34px, 5svh, 64px); }
-}
 @media (max-width: 600px) {
-  .object-hero { padding-top: 105px; }
-  .home-shop-intro { margin-bottom: 0; }
-  .home-shop-intro > a { font-size: 13px; }
-  .home-shop-intro p { font-size: 11px; column-gap: 10px; max-width: 32ch; margin-inline: auto; }
-  .object-availability { margin-top: 6px; font-size: 11px; }
-  .object-choices { margin-top: 16px; }
   .product-availability { font-size: 14px; }
 }

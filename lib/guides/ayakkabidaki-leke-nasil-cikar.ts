@@ -5,12 +5,39 @@ import type { CareGuide } from "@/lib/discovery"
 export const ayakkabidakiLekeNasilCikar: CareGuide = {
   slug: "ayakkabidaki-leke-nasil-cikar",
   title: "Ayakkabıdaki leke nasıl çıkar? Çimen, mürekkep, kahve",
-  description: "Ayakkabıdaki lekeyi ovmadan bastırarak al, malzemeye göre çalış: kumaşta az deterjan, deride sirke ya da temizleyici, süette bant ve silgi; kanda soğuk su.",
+  description: "Ayakkabıya dökülen sıvı, yağ, çamur ve beyaz iz için ilk adımlar. Kumaş, süet ve deride lekeyi yaymadan önce neye bakacağını öğren.",
   category: "Ayakkabı",
   topic: "Leke ve sararma",
   published: "2026-11-02",
-  answer: "Ayakkabıdaki lekeyi çıkarmak için önce ovmadan, kuru bir bezle bastırarak al; sonra malzemeye göre çalış: kumaşta az sıvı deterjan, düz deride deri temizleyici, süet ve nubukta fırça ve silgi. Beyaz deri spor ayakkabıdaki çimen için Nike, beyaz sirkeyi 30 dakika bekletip diş fırçasıyla ovmayı öneriyor. Kanda soğuk su kullan; her ürünü önce görünmeyen bir yerde dene, ayakkabıyı ısıdan ve güneşten uzakta kurut.",
+  updated: "2026-12-13",
+  answer: "Ayakkabındaki taze sıvıyı temiz bir bezle bastırarak al. Çamuru ıslakken yayma, kuruyunca fırçala. Ne bulaştığını bilmiyorsan lekenin renginden yola çıkarak ürün seçme. Önce izin hangi yüzeyde olduğunu kontrol et.",
   sections: [
+    {
+      id: "izi-tani",
+      title: "Leke nasıl oluştu?",
+      table: {
+        caption: "Lekenin kaynağına göre ilk adım",
+        headings: ["Ne oldu?", "İlk adım"],
+        rows: [
+          ["Kahve veya çay döküldü", "Temiz bir bezle sıvıyı emdir. Bez renk aldıkça temiz tarafına geç."],
+          ["Yağ sıçradı", "Kâğıt havluyu bastırıp kaldır. Özellikle süet ve nubukta sabunlu suyla başlama."],
+          [
+            "Yağmurdan sonra bir halka kaldı",
+            "Ayakkabının tamamen kuruduğundan emin ol. Halkanın sınırını sertçe fırçalama.",
+          ],
+          ["Çamur sıçradı", "Çamur kuruyunca gevşek parçaları yumuşak bir fırçayla al."],
+          [
+            "Nedenini bilmiyorsun",
+            "İzin genel ve yakın plan fotoğrafını çek. Renk kaybı veya aşınma da leke gibi görünebilir.",
+          ],
+        ],
+      },
+      links: [
+        { type: "guide", slug: "yagmurda-islanan-ayakkabi-bakimi", label: "Yağmur sonrası su izini değerlendir" },
+        { type: "guide", slug: "ayakkabidaki-yag-lekesi-nasil-cikar", label: "Taze yağ lekesine müdahale et" },
+      ],
+      sourceIds: ["persilGeneralStainTips", "persilCoffeeTeaStain", "nikeSuede", "skechersCleanGuide", "collonilSnowMarks"],
+    },
     {
       id: "genel",
       title: "Ayakkabıya leke bulaşınca ilk ne yapmalı?",
@@ -251,5 +278,6 @@ export const ayakkabidakiLekeNasilCikar: CareGuide = {
     "cciLeather",
     "clarksCare",
     "skechersCleanGuide",
+    "collonilSnowMarks",
   ],
 }

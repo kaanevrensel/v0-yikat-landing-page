@@ -1,3 +1,5 @@
+import { ShopFilm } from "@/components/website/shop-film"
+import { CarePrint } from "@/components/discovery/care-print"
 import Link from "next/link"
 import { services } from "@/lib/services"
 import { priceMenu, priceMenuVerifiedAt, siteConfig } from "@/lib/site"
@@ -30,7 +32,10 @@ export default async function Page() {
   const courier = await getCourierState()
   return <DiscoveryShell crumbs={[{ name: "Ayakkabı temizleme", path: "/ayakkabi-temizleme" }]}>
     <JsonLd data={{ "@context": "https://schema.org", "@type": "Service", "@id": `${siteConfig.url}/ayakkabi-temizleme#service`, name: "Ayakkabı temizleme ve bakım", serviceType: "Ayakkabı temizleme", url: `${siteConfig.url}/ayakkabi-temizleme`, provider: { "@id": BUSINESS_ID }, availableChannel: { "@type": "ServiceChannel", serviceLocation: { "@id": BUSINESS_ID } } }}/>
-    <header className="discovery-heading"><h1>Malzemeye göre<br/>ayakkabı temizleme.</h1><p className="discovery-answer">Ayakkabı yıkamada yöntem, yalnız lekeye değil malzemeye ve ayakkabının mevcut durumuna göre seçilir. Sneaker, deri, süet ve nubuk için seçenekleri incele; Bakırköy dükkânına gelmeden önce aklındakini sor.</p><ShopActions/></header>
+    <header className="discovery-heading care-cover">
+      <div><h1>Malzemeye göre<br/>ayakkabı temizleme.</h1><p className="discovery-answer">Ayakkabı yıkamada yöntem, yalnız lekeye değil malzemeye ve ayakkabının mevcut durumuna göre seçilir. Sneaker, deri, süet ve nubuk için seçenekleri incele; Bakırköy dükkânına gelmeden önce aklındakini sor.</p><ShopActions/></div>
+      <CarePrint/>
+    </header>
     <CareAssessment/>
     <RelatedLinks title="Malzemene göre devam et" links={services.map(s => ({ href: `/${s.slug}`, title: s.nav, text: s.intro }))}/>
     <section className="discovery-prose discovery-narrow" id="kapsam"><h2>Bir çiftte neleri birlikte değerlendiriyoruz?</h2><p>Üst yüzey, dış taban ve iç yüzey aynı ihtiyaçta olmayabilir. Genel kirin yanında özellikle çıkmasını istediğin bir lekeyi belirt; bağcık, çıkarılabilir tabanlık ve özel aksesuarların işlem kapsamını kabulde konuşalım. Biz yalnızca ayakkabı temizliği ve bakımı yapıyoruz; lostra, boyama veya onarım hizmeti vermiyoruz.</p><ScrollableTable label="Ayakkabı temizliğinde değerlendirme kapsamı"><table data-columns="2"><caption>Temizliği planlamadan önce ayırdığımız konular</caption><thead><tr><th scope="col">Gördüğün durum</th><th scope="col">Birlikte netleştirelim</th></tr></thead><tbody><tr><th scope="row">Üst yüzeyde kir veya leke</th><td>Hangi malzemede? Tek bir bölge mi, tüm çift mi? Önceden ürün sürüldü mü?</td></tr><tr><th scope="row">Tabanda koyuluk veya sararma</th><td>Yüzey kiri ile aşınma ve malzemedeki renk farkını ayıralım. Her renk farkı temizlenebilir bir leke değildir.</td></tr><tr><th scope="row">İç kısımda koku veya nem</th><td>Tabanlık çıkıyor mu, ayakkabı en son nasıl kurutuldu? İç yüzeyin durumunu ayrıca değerlendirelim.</td></tr><tr><th scope="row">Çatlak, soyulma veya açılma</th><td>Mevcut hasarı işlemden önce göster; temizlik bu hasarı gidermez.</td></tr></tbody></table></ScrollableTable><Link href="/rehber/ayakkabi-bakimi-mi-onarim-mi" className="discovery-inline-link">Temizlik, bakım ve onarımın farkı</Link></section>
@@ -39,14 +44,11 @@ export default async function Page() {
         <h2>Dükkânımızdan<br/>kurutma aşaması.</h2>
         <p>Bu kısa görüntü Bakırköy dükkânımızdaki ayakkabı kurutma dolabına ait. Temizliğin ardından kurutma ve teslim öncesi kontrol gelir; hazır olma zamanını malzeme, mevcut durum ve kuruma ihtiyacıyla birlikte değerlendirelim.</p>
         <p>Kabulde konuştuğumuz bölgelere teslimde yeniden bakalım. Kalan iz veya sonraki bakım hakkında sorunu paylaş; aşınma ve renk kaybı, temizlenebilir kirle aynı şey değildir.</p>
-        <p>Ayakkabını evde çamaşır veya kurutma makinesine atma; nedenlerini “<Link href="/rehber/ayakkabi-makinede-yikanir-mi">{machineGuide.title}</Link>” rehberinde anlattık.</p>
+        <p>Ayakkabını evde çamaşır veya kurutma makinesine atma. <Link href="/rehber/ayakkabi-nasil-kurutulur">Kâğıt ve fanla kurutmayı karşılaştır</Link> ya da <Link href="/rehber/ayakkabi-makinede-yikanir-mi">{machineGuide.title}</Link> rehberini oku.</p>
         <Link href="/bakirkoy-ayakkabi-temizleme" className="discovery-inline-link">Dükkânı ve ulaşımı incele →</Link>
       </div>
       <figure>
-        <video controls playsInline muted preload="none" poster="/images/care/drying-cabinet-20261015.webp" width={720} height={1280} aria-label="Bakırköy dükkânındaki ayakkabı kurutma dolabı">
-          <source src="/videos/care/drying-cabinet-20261015.mp4" type="video/mp4"/>
-          <track kind="captions" src="/videos/care/drying-cabinet-20261015-tr.vtt" srcLang="tr" label="Türkçe" default/>
-        </video>
+        <ShopFilm/>
         <figcaption>Bakırköy’deki kurutma dolabımız. Kendi dükkân çekimimiz.</figcaption>
       </figure>
     </section>

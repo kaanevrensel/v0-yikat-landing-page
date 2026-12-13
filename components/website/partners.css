@@ -1,0 +1,339 @@
+/* A curved waterfront below the pitch with a shop at its centre. */
+.partners { --pavement:#b0daf7; }
+.partner-workshop {
+  display: grid;
+  grid-template-columns: minmax(0,1fr);
+  align-content: end;
+  overflow: clip;
+  padding-top: clamp(116px, 15svh, 166px);
+  min-height: min(96svh, 980px);
+  background: radial-gradient(ellipse at 50% 18%, #fff 0%, transparent 75%),
+    linear-gradient(#ebf8ff 0%, #b2e1ff 56%, #74c8ff 84%);
+}
+
+/* The last stripe of the pavement continues under the scooter. */
+.partner-workshop::after {
+  content: "";
+  height: clamp(40px, 4vw, 70px);
+  background: linear-gradient(var(--pavement), #eaf7ff 62%, #fff);
+}
+.partner-pitch {
+  position: relative;
+  z-index: 1;
+  padding: 0 18px;
+  color: #072f59;
+}
+
+.partner-pitch h1 {
+  font-size: clamp(50px, min(7vw, 10.5svh), 110px);
+  font-weight: 720;
+  line-height: 1.02;
+  letter-spacing: -.054em;
+}
+.partner-pitch h1 span { color: #086ad3; white-space: nowrap; }
+.partner-pitch p {
+  font-size: clamp(18px, 1.6vw, 24px);
+  color: #214d70;
+  line-height: 1.4;
+  max-width: 48ch;
+  margin: .8em auto 1.1em;
+  text-wrap: balance;
+}
+.partner-street {
+  margin-top: clamp(5px, 1.5svh, 24px);
+  display: flex;
+  justify-content: center;
+  align-items: end;
+  min-width: 0;
+  overflow: clip;
+}
+.partner-street > svg {
+  flex: none;
+  width: max(100vw, 1010px);
+  height: auto;
+  max-height: max(368px, 52svh);
+  overflow: visible;
+}
+.partner-workshop .workshop-apply {
+  position: relative;
+  color: white;
+  background: linear-gradient(#187ee6, #0654b1);
+  gap: 22px;
+  font-size: 19px;
+  font-weight: 650;
+  padding: 11px 14px 11px 26px;
+  box-shadow: inset 0 1px 3px #cbf2ff91, 0 3px 0 #06438c, 0 10px 24px #01428c26;
+}
+.workshop-apply svg {
+  width: 32px;
+  height: 32px;
+  padding: 6px;
+  background: white;
+  color: #1265bd;
+  border-radius: 50%;
+}
+.workshop-apply:focus-visible { outline-color: #082744; }
+
+@media (max-width: 1040px), (max-aspect-ratio: 5/4) {
+  .partner-workshop { grid-template-rows: auto 1fr auto; min-height: min(84svh, 800px); padding-top: clamp(110px, 16svh, 176px); }
+  .partner-pitch h1 { font-size: clamp(46px, 8.4vw, 83px); }
+  .partner-pitch p { font-size: clamp(17px, 2.3vw, 21px); }
+  .partner-street > svg { width: max(1010px, 132vw); max-height: none; }
+  .street-galata { transform: translate(115px, 0); }
+  .street-bridge { transform: translate(-100px, 0); }
+}
+@media (max-width: 700px) {
+  .partner-workshop { min-height: min(86svh, 775px); padding-top: clamp(98px, 15svh, 136px); }
+  .partner-pitch h1 { font-size: clamp(46px, 15.6vw, 80px); line-height: .98; }
+  .partner-pitch h1 span { display: block; }
+  .partner-pitch p { max-width: 33ch; font-size: clamp(16px, 4.6vw, 19px); margin: 1em auto 1.2em; }
+  .partner-workshop .workshop-apply { font-size: 17px; padding: 8px 10px 8px 22px; }
+  .partner-street > svg { width: min(213vw, 1080px); }
+  .street-galata { transform: translate(224px, 21px) scale(.81, 1.03); }
+  .street-bridge { transform: translate(106px, -7px) scale(.785, 1.07); }
+}
+@media (max-height: 680px) and (max-width: 700px) {
+  .partner-workshop { padding-top: 93px; }
+  .partner-pitch h1 { font-size: min(14vw, 52px); }
+  .partner-pitch p { margin: 12px auto 15px; font-size: 16px; }
+}
+
+/* The selected service starts its own example below the main scene. */
+.workshop-demo {
+  background: linear-gradient(#fff, #f2f9ff);
+  padding: clamp(36px, 5.8vw, 92px) 16px;
+}
+.workshop-choices {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 4px;
+  margin: 24px auto 32px;
+}
+.workshop-choices button {
+  color: #134a7c;
+  font-size: 16px;
+  font-weight: 550;
+  padding-inline: 16px;
+  min-height: 44px;
+  border-radius: 30px;
+  background: #e9f5ff;
+}
+.workshop-choices button[aria-pressed=true] { background: #0963bd; color: white; }
+.workshop-board {
+  position: relative;
+  width: min(100%, 870px);
+  margin: auto;
+  color: #0a335c;
+}
+.workshop-stages {
+  --gutter:12px; --head:44px; --size:clamp(135px,17.5svh,177px);
+  position:relative; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:var(--gutter);
+}
+.workshop-stages::before {
+  content:""; position:absolute; inset:calc(var(--head) / 2) 14% auto;
+  height:2px; background:repeating-linear-gradient(90deg,#88bce6 0 6px,transparent 6px 10px);
+}
+.workshop-stages button {
+  display:grid; grid-template-rows:var(--head) var(--size); gap:8px; border-radius:18px;
+  z-index:0; min-width:0; cursor:pointer;
+}
+.workshop-stages button > span:first-child {
+  display:grid; place-items:center; margin:auto; width:max-content; max-width:96%;
+  min-height:40px; padding:2px 16px; border-radius:26px;
+  font-size:clamp(15px,1.22vw,18px); font-weight:610;
+  line-height:1.14; background:#dfedfa; color:#27527a;
+}
+.workshop-stages button[aria-pressed=true] > span:first-child { background:#075cbb; color:white; }
+.workshop-station { display:grid; place-items:center; }
+.workshop-stages button[aria-pressed=true] .workshop-station { visibility:hidden; }
+.workshop-station .care-glyph { height:auto; width:min(77px,52%); opacity:.65; }
+.workshop-station > svg:not(.care-glyph) { color:#0f8566; }
+.workshop-stages .partner-live-order {
+  width:calc((100% - 2 * var(--gutter))/3); top:calc(var(--head) + 8px);
+  height:var(--size); padding:6px 0 12px; pointer-events:none; border:none; border-radius:21px;
+  background:radial-gradient(closest-side,#e2f5ff 10%,#e2f5ff00 100%); box-shadow:none;
+  transform:translateX(calc(var(--lane) * (100% + var(--gutter))));
+  justify-content:center; transition:none;
+}
+.workshop-stages .partner-live-order :is(.care-glyph,img) { width:78%; height:71%; min-height:0; }
+.workshop-stages .partner-live-order > span { font-size:clamp(14px,1.1vw,17px); margin-top:3px; line-height:1.14; font-weight:580; color:#094d93; }
+.workshop-caption { font-size:clamp(15px,1.18vw,18px); margin:18px 0 0; text-align:center; line-height:1.26; color:#16426a; }
+/* A stitched path through the three drawings. */
+.workshop-benefits {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  width: min(1200px, calc(100% - 56px));
+  margin: auto;
+  padding: clamp(40px, 6vw, 84px) 0;
+  gap: 28px;
+}
+
+.workshop-thread {
+  position: absolute;
+  width: 100%;
+  height: 56%;
+  z-index: -1;
+  color: #85c6f9;
+}
+
+.workshop-benefit {
+  flex: 1;
+  max-width: 350px;
+}
+
+.workshop-benefit .partner-art {
+  width: 100%;
+  height: auto;
+  filter: drop-shadow(0 10px 15px #14497613);
+}
+
+.workshop-benefit h3 { font-size: clamp(22px, 2.2vw, 31px); font-weight: 650; line-height: 1.15; }
+.workshop-benefit p { font-size: 16px; line-height: 1.5; margin: 10px auto 0; max-width: 32ch; }
+
+/* Let applicants consult the questions while they fill in the form. */
+.partner-contact { background: linear-gradient(#f2f9ff, transparent 14%, transparent 86%, #f3faff), linear-gradient(115deg, #ddf2ff, #f2f9ff); padding: clamp(38px, 6vw, 86px) 24px; }
+.partner-contact-inner {
+  max-width: 1140px;
+  margin-inline: auto;
+  display: grid;
+  grid-template-columns: 1.35fr 1fr;
+  align-items: center;
+  gap: clamp(38px, 6vw, 84px);
+  scroll-margin-top: 100px;
+}
+
+.partner-contact .partner-form, .partner-contact .application-success {
+  width: 100%;
+  padding: clamp(22px, 3vw, 42px);
+  border-radius: 34px;
+  box-shadow: 0 4px 0 #c6dff3, 0 20px 45px #15538414;
+}
+
+.partner-contact .partner-form .form-heading h2, .partner-contact .partner-questions h2 {
+  font-size: clamp(32px, 3vw, 42px);
+  font-weight: 650;
+  margin: 0 0 20px;
+  letter-spacing: -.035em;
+}
+
+.partner-contact .form-grid > label,
+.partner-contact .service-checkboxes legend { font-size: 14px; font-weight: 600; }
+.partner-contact .form-grid input { background: #f7fbff; font-size: 16px; border-radius: 14px; }
+.partner-contact .form-grid input::placeholder { color: #50667a; }
+.partner-contact .service-checkboxes legend span { font-size: 13px; color: #405f78; }
+.partner-contact .service-checkboxes label > span { font-size: 14px; font-weight: 500; border-radius: 24px; padding-inline: 16px; }
+.partner-contact .service-checkboxes input:checked + span { padding-inline: 8px 5px; background: var(--y-action); color: #fff; }
+.partner-contact .consent-label { color: #355977; font-size: 14px; line-height: 1.45; }
+.partner-contact .form-submit { justify-content: center; border-radius: 32px; font-size: 17px; font-weight: 600; }
+.partner-contact .form-footnote { font-size: 13px; line-height: 1.45; color: #47637b; }
+.partner-questions .storefront-art { width: 270px; max-width: 90%; margin: -20px auto 12px; }
+.partner-questions .faq-list summary {
+  font-size: 16px;
+  font-weight: 550;
+  padding: 16px 34px 16px 0;
+  min-height: 60px;
+  text-align: left;
+  justify-content: flex-start;
+}
+
+.partner-questions .faq-list details { border-color: #b8d9ef; }
+.partner-questions .faq-list details > p { text-align: left; padding: 0 0 20px; color: #345876; line-height: 1.5; }
+.partner-questions .partner-question {
+  background: white;
+  color: #125caa;
+  font-weight: 600;
+  font-size: 16px;
+  padding: 8px 20px 8px 12px;
+  box-shadow: 0 3px 0 #c1dff7;
+}
+
+.partner-question .care-glyph { width: 38px; height: 38px; }
+
+@media (max-width: 1040px) {
+  .partner-contact-inner { grid-template-columns: 1.2fr 1fr; }
+}
+
+@media (max-width: 850px) {
+  .partner-contact-inner { grid-template-columns: minmax(0, 1fr); max-width: 640px; }
+  .partner-questions .storefront-art { width: 220px; }
+  .workshop-benefit p { font-size: 15px; }
+}
+
+@media (max-width: 700px) {
+  .workshop-demo { padding-inline:12px; }
+  .workshop-choices { margin:18px auto 22px; max-width:312px; }
+  .workshop-choices button { font-size:14px; padding:6px 13px; }
+  .workshop-stages { --gutter:5px; --size:122px; }
+  .workshop-stages button > span:first-child { font-size:clamp(12px,3vw,14px); padding:3px 8px; border-radius:15px; }
+  .workshop-stages .partner-live-order,.workshop-station { border-radius:13px; }
+  .workshop-stages .partner-live-order > span { font-size:12px; min-height:28px; display:grid; align-items:center; padding-inline:3px; }
+  .workshop-caption { margin-top:13px; font-size:14px; min-height:2.52em; text-wrap:balance; }
+  .workshop-benefits { width: min(450px, calc(100% - 32px)); flex-direction: column; }
+  .workshop-thread { display: none; }
+  .workshop-benefit { display: flex; max-width: none; align-items: center; text-align: left; gap: 10px; }
+  .workshop-benefit .partner-art { width: 39%; flex: none; }
+  .workshop-benefit h3 { font-size: 21px; }
+  .workshop-benefit p { font-size: 14px; margin-top: 6px; }
+  .partner-contact { padding-inline: 12px; }
+  .partner-contact .partner-form, .partner-contact .application-success { border-radius: 24px; padding: 24px 16px; }
+  .partner-contact .service-checkboxes { margin-block: 18px; }
+  .partner-contact .service-checkboxes label > span { font-size: 13px; }
+  .partner-questions { padding-inline: 10px; }
+  .partner-questions .partner-question { font-size: 15px; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .street-scooter { animation: street-arrival 1.7s .32s cubic-bezier(.22,.84,.34,1) backwards; }
+  .street-gulls { animation: street-flight 4.7s cubic-bezier(.22,.68,.54,1) backwards; }
+  .street-drum { animation: street-spin 1.6s .1s ease-in-out 3; transform-origin:31px 57px; }
+  .street-ferry { animation: street-cross 4.9s cubic-bezier(.21,.52,.62,1) backwards; }
+  .street-shine { animation: street-spark 1s 1.3s var(--y-ease) backwards; transform-origin: center; }
+  .partner-street[data-playing="false"] svg * { animation-play-state: paused; }
+  .workshop-stages .partner-live-order { transition: transform .4s var(--y-ease); }
+  .workshop-stages:has(:focus-visible) .partner-live-order { transition: none; }
+  .workshop-apply svg { transition: transform .25s var(--y-ease); }
+  .workshop-pin { animation: workshop-locate 4.5s var(--y-ease); }
+  .workshop-slip { animation: workshop-dispatch 4.5s var(--y-ease); }
+  .workshop-day { animation: workshop-schedule 4.5s var(--y-ease); }
+  .partners .motion-scene[data-playing="false"] :is(.workshop-pin, .workshop-slip, .workshop-day) { animation-play-state: paused; }
+  @media (hover: hover) and (pointer: fine) {
+    .workshop-choices button:hover:not([aria-pressed="true"]),
+    .workshop-stages button:hover:not([aria-pressed="true"]) > span { background-color: #c8e6ff; }
+    .workshop-apply:hover svg { transform: translateY(3px); }
+  }
+}
+
+@keyframes street-arrival {
+  from { transform: translateX(-500px); }
+  75% { transform: translateX(4px); }
+}
+@keyframes street-flight {
+  from { transform: translate(-66px, 30px); opacity: 0; }
+  20% { opacity: 1; }
+}
+@keyframes street-spin { to { transform: rotate(360deg); } }
+@keyframes street-cross { from { transform: translateX(-130px); } }
+@keyframes street-spark {
+  from { opacity: 0; transform: scale(.9); }
+  40% { opacity: 1; transform: scale(1.06); }
+}
+
+@keyframes workshop-locate {
+  0%, 58%, 100% { transform: translateY(0); }
+  80% { transform: translateY(-12px); }
+}
+
+@keyframes workshop-dispatch {
+  0%, 20%, 100% { transform: translateX(-68px); }
+  28%, 52% { transform: translateX(0); }
+  60%, 84% { transform: translateX(68px); }
+}
+
+@keyframes workshop-schedule {
+  0%, 45%, 100% { transform: translateY(0); }
+  56%, 88% { transform: translateY(29px); }
+}

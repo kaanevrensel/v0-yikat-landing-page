@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { counterPayload } from '../lib/contact-counter.mjs';
+import { counterPayload, validCounterPayload } from '../lib/contact-counter.mjs';
 import { handleContactCounter } from '../lib/contact-counter-server.mjs';
 
 const anon = `e30.${Buffer.from(JSON.stringify({ role: 'anon' })).toString('base64url')}.test-signature`;
@@ -13,6 +13,14 @@ test('payload buckets approved guides but removes arbitrary paths and extra prop
   assert.deepEqual(counterPayload({ schema: 1, action: 'whatsapp', page: '/rehber/ayakkabi-nasil-kurutulur', referrer: 'google', email: 'not-retained' }), { schema: 2, action: 'whatsapp', page: '/rehber/*', referrer: 'google' });
   assert.equal(counterPayload({ action: 'call', page: '/customer@example.test', referrer: 'other' }).page, 'other');
   assert.equal(counterPayload({ action: 'directions', page: '/rehber?private=query', referrer: 'other' }).page, 'other');
+});
+test('locator directions preserve the schema 2 fallback until SQL 182 and the RPC allow a dedicated page', () => {
+  const locator = { schema: 1, action: 'directions', page: '/dukkanlarimiz', referrer: 'google' };
+  const stored = counterPayload(locator);
+  assert.deepEqual(stored, { schema: 2, action: 'directions', page: 'other', referrer: 'google' });
+  assert.equal(validCounterPayload(stored), true);
+  assert.equal(validCounterPayload({ ...stored, page: locator.page }), false);
+  assert.equal(counterPayload({ ...locator, page: '/bakirkoy-ayakkabi-temizleme' }).page, '/bakirkoy-ayakkabi-temizleme');
 });
 test('valid same-origin activation emits only approved RPC arguments, no forwarded headers', async () => {
   const transport = recorded();

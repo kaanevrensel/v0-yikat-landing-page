@@ -5,13 +5,48 @@ import type { CareGuide } from "@/lib/discovery"
 export const yagmurdaIslananAyakkabiBakimi: CareGuide = {
   slug: "yagmurda-islanan-ayakkabi-bakimi",
   title: "Yağmurda ıslanan ayakkabıya ne yapılır? Süet, deri ve koku",
-  description: "Ayakkabın yağmurda ıslandıysa tabanlığı çıkar, içini kâğıtla doldur, ısıdan uzakta kurut. Süet, deri ve spor ayakkabıda su izi, koku ve korunma.",
+  description: "Yağmurdan sonra ayakkabıda su halkası, beyaz iz veya koku kaldıysa ne yapmalı? Deri, süet ve filede hangi işaretlere bakacağını öğren.",
   category: "Ayakkabı",
   topic: "Yıkama ve kurutma",
   published: "2026-10-15",
-  updated: "2026-11-02",
-  answer: "Yağmurda ıslanan ayakkabıyı eve girince hemen çıkar, bağcığını gevşet, tabanlığını çıkar ve içini buruşturulmuş kâğıtla burun ucuna kadar doldur. Sonra oda sıcaklığında, güneş almayan havadar bir yerde kurumaya bırak; kâğıt ıslandıkça değiştir. Kalorifer, saç kurutma makinesi ya da güneş kullanma; ısı yapıştırıcıyı ve deriyi bozabilir. Süre için Nike yaklaşık 12 saat diyor, Collonil ise tam kurumanın 1–2 günü bulabileceğini söylüyor.",
+  updated: "2026-12-13",
+  answer: "Yağmurda ıslanan ayakkabının suyunu havluyla al ve oda sıcaklığında kurumasını bekle. Islak süeti ovma. Kuruyunca su halkası, beyaz çizgi ve tabanda açılma olup olmadığına bak. İz için uygulayacağın bakımı ayakkabının malzemesine göre seç.",
   sections: [
+    {
+      id: "yagmurdan-sonra",
+      title: "Yağmurdan sonra hangi iz kaldı?",
+      table: {
+        caption: "Kuruyan ayakkabıda iz, koku ve şekil kontrolü",
+        headings: ["Gördüğün işaret", "İlk kontrol"],
+        rows: [
+          [
+            "Süette koyu bir halka",
+            "Önce tüylerin tamamen kurumasını bekle. Kuru süet fırçasını hafifçe gezdir. İz kalırsa ıslatıp ovalama.",
+          ],
+          [
+            "Tabana yakın beyaz çizgi",
+            "Tuzlanmış bir yoldan geçtiysen tuz izi olabilir. Sadece rengine bakarak karar verme.",
+          ],
+          [
+            "Burunda çökme veya tabanda açıklık",
+            "İki teki yan yana koyup şekillerine ve birleşim yerlerine bak. Taban ayrılmışsa temizlemek açıklığı kapatmaz.",
+          ],
+          [
+            "Giyince geri gelen koku",
+            "Burun içiyle tabanlığın altını kontrol et. Astar hâlâ nemliyse ayakkabıyı kapalı dolaba kaldırma.",
+          ],
+        ],
+      },
+      links: [
+        {
+          type: "guide",
+          slug: "ayakkabi-tabanligi-nasil-temizlenir",
+          label: "Tabanlık çıkmıyorsa ayakkabının içini temizle",
+        },
+        { type: "guide", slug: "file-orgu-ayakkabi-temizligi", label: "Filedeki kurumuş kiri al" },
+      ],
+      sourceIds: ["collonilSnowMarks", "nikeSuede", "collonilWetShoes", "asicsShoeCareTips"],
+    },
     {
       id: "ilk-kontrol",
       title: "Ayakkabın su aldıysa eve girince ilk ne yapmalısın?",

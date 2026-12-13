@@ -5,11 +5,12 @@ import type { CareGuide } from "@/lib/discovery"
 export const newBalanceNasilTemizlenir: CareGuide = {
   slug: "new-balance-nasil-temizlenir",
   title: "New Balance ayakkabı nasıl temizlenir?",
-  description: "New Balance’ı elde temizle: yumuşak fırça, boya içermeyen hafif deterjan, nemli bez. Marka makinede yıkamayı önermiyor; 24 saat oda sıcaklığında kurut.",
+  description: "New Balance 530 ve 574 temizliğinde hangi parçaya nasıl davranmalı? 574 Core örneğinde süet ve fileyi ayır, model koduna göre bakım seç.",
   category: "Ayakkabı",
   topic: "Marka bakımı",
   published: "2026-11-02",
-  answer: "New Balance ayakkabı elde, yumuşak bir fırça ve boya içermeyen hafif bir deterjanla temizlenir. New Balance Türkiye ayakkabıyı fırçayla hafifçe temizleyip nemli bezle silmeni, sonra 24 saat iyice kurumasını beklemeni öneriyor; deterjandan emin değilsen önce küçük bir noktada dene. Marka makinede yıkamayı önermiyor; makinede yıkanan ürün garantinin dışında kalıyor. Süet ve deri parçalarda o malzemenin kendi temizleyicisini kullan.",
+  updated: "2026-12-13",
+  answer: "New Balance ayakkabını temizlemeden önce model koduyla malzemesini kontrol et. Örneğin gri 574 Core (ML574EVG) süet ve fileyi bir arada kullanır. Süeti kuruyken fırçala, fileyi hafif nemli fırçayla ayrı temizle. New Balance Türkiye temizliğin ardından 24 saat kurutma öneriyor.",
   sections: [
     {
       id: "resmi",
@@ -42,9 +43,10 @@ export const newBalanceNasilTemizlenir: CareGuide = {
       id: "modeller",
       title: "New Balance 530 ve 574 nasıl temizlenir?",
       paragraphs: [
-        "New Balance 530’u ya da 574’ü tek karışımla değil, parça parça temizlersin. Model numarası malzemeyi tek başına söylemez; elindeki çifte bak, file, süet ya da nubuk ve deri parçaları ayır.",
+        "Ayakkabının kutusundaki veya dilindeki ürün kodunu markanın ürün sayfasıyla karşılaştır. Örneğin New Balance, gri 574 Core’un ML574EVG kodlu modelinde süet ve file kullanıldığını belirtiyor. Farklı bir 574 ya da 530 için aynı malzemeleri varsayma.",
         "Süet ve file yan yanaysa önce süeti kuruyken fırçala, izleri silgiyle al. Sonra fileyi nemli fırçayla temizle; suyu süetin kenarına taşırma.",
         "Deri parçada New Balance deri temizleyici istiyor; temizleyicinin kendi talimatına uy. Deri gibi görünen parça sentetik olabilir; emin değilsen etikete ya da ürün sayfasına bak. Parça sentetikse New Balance’ın genel yöntemi geçerli: yumuşak fırça, boyasız hafif deterjan.",
+        "Birleşim yerinde kir kaldıysa önce hangi parçanın üzerinde olduğuna bak. Fırçayı fileden süete doğru sürüklemek nemi tüylü yüzeye taşır. İki parçayı ayrı temizleyemiyorsan dikişin üstünü ovalamadan bırak.",
       ],
       table: {
         caption: "New Balance’ta hangi parçaya ne kullanılır",
@@ -80,7 +82,7 @@ export const newBalanceNasilTemizlenir: CareGuide = {
         },
         { type: "guide", slug: "file-orgu-ayakkabi-temizligi", label: "File ayakkabı nasıl temizlenir" },
       ],
-      sourceIds: ["nikeSuede", "newBalanceTrCare", "nikeClean", "nikeMesh"],
+      sourceIds: ["newBalance574Core", "nikeSuede", "newBalanceTrCare", "nikeClean", "nikeMesh"],
     },
     {
       id: "makine",
@@ -89,7 +91,10 @@ export const newBalanceNasilTemizlenir: CareGuide = {
         "Hayır. New Balance, ayakkabılarının çamaşır makinesinde yıkanmasını önermiyor. New Balance Türkiye’ye göre kumaş makinede hasar görebilir ya da rengi değişebilir. Makinede yıkanan ürün de garantinin dışında kalıyor.",
         "New Balance’a göre özellikle yürüyüş ve koşu ayakkabısında makine, tabandaki malzemenin su emmesine ve yastıklama, darbe emme gibi özelliklerini kaybetmesine yol açabilir. Nike da ayakkabıyı makinede yıkamayı önermiyor; kurutma makinesinin ısısının ayakkabının şeklini bozabileceğini söylüyor. Bu yüzden New Balance ayakkabıyı elde yıkarsın: fırçayla hafifçe temizler, nemli bezle silersin.",
       ],
-      links: [{ type: "guide", slug: "ayakkabi-makinede-yikanir-mi", label: "Makine ayakkabıya neden zarar verir" }],
+      links: [
+        { type: "guide", slug: "ayakkabi-makinede-yikanir-mi", label: "Makine ayakkabıya neden zarar verir" },
+        { type: "guide", slug: "ayakkabi-tabanligi-nasil-temizlenir", label: "Tabanlığın çıkıp çıkmadığını kontrol et" },
+      ],
       sourceIds: ["newBalanceTrCare", "nikeClean"],
     },
     {
@@ -147,5 +152,5 @@ export const newBalanceNasilTemizlenir: CareGuide = {
     "skechers-ayakkabi-nasil-yikanir",
   ],
   service: { href: "/sneaker-yikama", label: "Bakırköy’de sneaker ve spor ayakkabı temizleme" },
-  sourceIds: ["newBalanceTrCare", "nikeClean", "nikeSuede", "nikeMesh", "nikeDry"],
+  sourceIds: ["newBalanceTrCare", "nikeClean", "nikeSuede", "nikeMesh", "nikeDry", "newBalance574Core"],
 }

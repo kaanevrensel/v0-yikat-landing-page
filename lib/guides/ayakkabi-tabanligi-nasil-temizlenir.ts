@@ -5,18 +5,23 @@ import type { CareGuide } from "@/lib/discovery"
 export const ayakkabiTabanligiNasilTemizlenir: CareGuide = {
   slug: "ayakkabi-tabanligi-nasil-temizlenir",
   title: "Ayakkabı tabanlığı ve içi nasıl temizlenir?",
-  description: "Tabanlığı çıkar, ılık su ve hafif sabunla elde yıka, ısıdan ve güneşten uzakta tamamen kurut. Yapışıksa sökme; ayakkabının içini nemli bir bezle sil.",
+  description: "Ayakkabı tabanlığı kolayca çıkmıyorsa ne yapmalı? Topuk kenarını kontrol et, sabit ve çıkarılabilir tabanlığın temizliğiyle kurutmasını ayır.",
   category: "Ayakkabı",
   topic: "Koku, tabanlık ve bağcık",
   published: "2026-10-15",
-  updated: "2026-11-02",
-  answer: "Ayakkabı tabanlığı elde, ılık su ve az miktarda hafif sabunla temizlenir: çıkarılabiliyorsa ayakkabıdan al, iki yüzünü yumuşak bir fırçayla ov, durula ve fazla suyu havluyla bastırarak al. Suda bekletme; köpük şeklini kaybedebilir. Tabanlığı ısıdan ve güneşten uzakta, hava alan bir yerde tamamen kurut, sonra geri tak. Yapışık tabanlığı sökme; ayakkabının içini hafif nemli bir bezle sil.",
+  updated: "2026-12-13",
+  answer: "Ayakkabının dilini açıp tabanlığın topuk kenarına bak. Kolayca ayrılıyorsa tabanlığı çıkarıp bakım talimatına göre ayrı temizle. Direnç hissedersen yerinde bırak. Sabit tabanlığın yüzeyini hafif nemli bezle sil, giymeden önce içinin tamamen kurumasını bekle.",
   sections: [
     {
       id: "turu",
       title: "Tabanlığın çıkıyor mu, hangi malzemeden?",
       paragraphs: [
-        "Ayakkabı tabanlığını nasıl temizleyeceğin önce çıkıp çıkmadığına, sonra malzemesine bağlı. Anlamak için tabanlığı topuk tarafından hafifçe kaldırmayı dene. Kolayca kalkıyorsa çıkarılabilir; direnç varsa yapışık olabilir. Zorlama: Skechers, çıkması için yapılmamış yapışık tabanlıkların yerinde kalmasını söylüyor.",
+        "Bazı tabanlıkların yalnızca bir bölümü yapışıktır. Topuk kısmının kalkması, ön tarafın da serbest olduğu anlamına gelmez. Özellikle köpük tabanlıkta üreticinin çıkarma talimatını kontrol et.",
+      ],
+      steps: [
+        "Bağcıkları gevşetip dili öne al. Tabanlıkla topuk astarının birleştiği yere bak.",
+        "Üretici sabit olduğunu belirtiyorsa tabanlığı kaldırma. Ayrı bir kenar görünüyorsa parmağınla hafifçe yokla.",
+        "Kenar kolayca kalksa bile ileride bir direnç hissedersen çekmeyi bırak. Çıkmayan tabanlığı yerinde temizle.",
       ],
       table: {
         caption: "Tabanlık türüne göre temizlik",
@@ -109,6 +114,7 @@ export const ayakkabiTabanligiNasilTemizlenir: CareGuide = {
         "Kuru bir havluyla bastırarak nemi al, içine beyaz kâğıt havlu doldur ve ıslandıkça değiştir.",
         "Gölgede, hava alan bir yerde, içi tamamen kuruyana kadar kurut.",
       ],
+      links: [{ type: "guide", slug: "yagmurda-islanan-ayakkabi-bakimi", label: "Yağmurda su alan ayakkabıda koku kontrolü" }],
       sourceIds: [
         "skechersKidsShoes",
         "skechersCleanGuide",

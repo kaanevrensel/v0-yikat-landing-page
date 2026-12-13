@@ -16,7 +16,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${siteConfig.url}/ayakkabi-temizleme`, lastModified: latest("2026-12-02", casesUpdated) },
     ...(casesUpdated ? [{ url: `${siteConfig.url}${CASE_GALLERY_PATH}`, lastModified: new Date(casesUpdated) }] : []),
     // Pages with a before/after strip move with the latest case approval too.
-    { url: `${siteConfig.url}/bakirkoy-ayakkabi-temizleme`, lastModified: latest("2026-12-02", casesUpdated) },
+    { url: `${siteConfig.url}/bakirkoy-ayakkabi-temizleme`, lastModified: latest("2026-12-13", casesUpdated) },
     // The hub lists every guide of the release: lastmod moves when that list changes (converter).
     { url: `${siteConfig.url}/rehber`, lastModified: new Date(guideRelease.hubUpdated) },
     ...careGuides.map(guide => ({
@@ -25,9 +25,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
       // floor: link-only changes (related guides, guide links, service rows) do not move it.
       lastModified: new Date(guideModified(guide)),
     })),
-    { url: `${siteConfig.url}/urun`, lastModified: new Date("2026-12-02") },
-    { url: `${siteConfig.url}/partnerler`, lastModified: new Date("2026-10-10") },
-    { url: siteConfig.url, lastModified: new Date("2026-12-02") },
+    { url: `${siteConfig.url}/urun`, lastModified: new Date("2026-12-13") },
+    { url: `${siteConfig.url}/dukkanlarimiz`, lastModified: new Date("2026-12-13") },
+    { url: `${siteConfig.url}/partnerler`, lastModified: new Date("2026-12-13") },
+    { url: siteConfig.url, lastModified: new Date("2026-12-13") },
     // Actual service-scope edits in ac6b2d4 (2026-10-21), not this build's date.
     { url: `${siteConfig.url}/sneaker-yikama`, lastModified: latest("2026-10-21", casesUpdated) },
     { url: `${siteConfig.url}/suet-nubuk-temizleme`, lastModified: latest("2026-10-21", casesUpdated) },
