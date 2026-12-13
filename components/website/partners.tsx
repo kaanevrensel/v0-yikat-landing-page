@@ -1,14 +1,11 @@
 "use client";
 
-import { useState, type CSSProperties } from "react";
-import { ArrowDown, ArrowUpRight, Check } from "lucide-react";
+import { ArrowDown, ArrowUpRight } from "lucide-react";
 import { siteConfig } from "@/lib/site";
 import { CareGlyph, StorefrontArt } from "./brand-art";
-import Image from "next/image";
-import { MotionScene, useSceneSequence } from "./motion";
+import { MotionScene } from "./motion";
 import { PartnerArt } from "./partner-art";
 import { PartnerForm } from "./partner-form";
-import { serviceItems } from "./services";
 import { PartnerStreet } from "./partner-street";
 import "./partners.css";
 
@@ -26,7 +23,6 @@ export function PartnersPage() {
         <PartnerStreet />
       </section>
       <PartnerFlow />
-      <PartnerDemo />
       <div className="partner-contact">
         <div id="basvuru" className="partner-contact-inner">
           <PartnerForm />
@@ -34,68 +30,6 @@ export function PartnersPage() {
         </div>
       </div>
     </main>
-  );
-}
-
-const stages = [
-  { name: "Yeni sipariş", glyph: "order", detail: "İşlem için bekliyor" },
-  { name: "Temizlikte", glyph: "wash", detail: "Özenle temizleniyor" },
-  { name: "Hazır", glyph: "ready", detail: "Teslime hazır" },
-] as const;
-
-function PartnerDemo() {
-  const [service, setService] = useState(0);
-  return (
-    <section className="workshop-demo" aria-labelledby="workshop-title">
-      <h2 id="workshop-title">Dükkânda bir sipariş</h2>
-      <div className="workshop-choices" role="group" aria-label="İşletmenin hizmetini seç">
-        {serviceItems.map((item, index) => (
-          <button
-            type="button"
-            key={item.name}
-            aria-pressed={service === index}
-            onClick={() => setService(index)}
-          >
-            {item.name}
-          </button>
-        ))}
-      </div>
-      <PartnerScene key={service} service={service} />
-    </section>
-  );
-}
-
-function PartnerScene({ service }: { service: number }) {
-  const { ref, active, playing, manual, select } = useSceneSequence(stages.length, 4200);
-  const item = serviceItems[service];
-  return (
-    <div ref={ref} data-playing={playing && !manual} className="workshop-board motion-scene">
-      <div className="workshop-stages" role="group" aria-label="Örnek siparişin aşamasını seç">
-        {stages.map(({ name, glyph }, index) => (
-          <button
-            type="button"
-            key={name}
-            aria-pressed={active === index}
-            onClick={() => select(index)}
-          >
-            <span>{name}</span>
-            <span className="workshop-station" aria-hidden="true">
-              {index < active ? <Check size={42} strokeWidth={2.7}/> : <CareGlyph kind={glyph}/>}
-            </span>
-          </button>
-        ))}
-        <div className="partner-live-order" style={{ "--lane": active } as CSSProperties}>
-          {active === 0
-            ? <Image unoptimized src={`/images/services/hero-v2/${item.image}.webp`} alt="" width={140} height={140} />
-            : <CareGlyph kind={stages[active].glyph}/>}
-          <strong className="sr-only">{item.name}</strong>
-          <span>{stages[active].detail}</span>
-        </div>
-      </div>
-      <p className="workshop-caption" key={active}>
-        {["Sipariş paneline gelir. Ürünü kontrol edip teslim al.", "Temizliğe başladığında müşterin durumu görür.", "Hazır fotoğrafını onayla. Teslimatı ayrıca başlat."][active]}
-      </p>
-    </div>
   );
 }
 
