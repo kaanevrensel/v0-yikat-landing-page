@@ -41,7 +41,8 @@ export function ProductPage({ courier = null }: { courier?: CourierState }) {
             <summary>Yıkat uygulamasını nereden indirebilirim?<span><ChevronDown aria-hidden="true" size={20}/></span></summary>
             <p>
               iPhone için <a href={siteConfig.iosApp.storeUrl} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4">Yıkat’ı App Store’dan indir</a>.
-              {" Mağazadaki geliştirici adı "}{siteConfig.iosApp.developerName}{". Uygulama desteği ve işletme bilgileri için "}
+              {" Android için "}<a href={siteConfig.androidApp.storeUrl} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4">Yıkat’ı Google Play’den indir</a>.
+              {" App Store’da geliştirici adı "}{siteConfig.iosApp.developerName}{". Uygulama desteği ve işletme bilgileri için "}
               <Link href="/iletisim" className="underline underline-offset-4">iletişim sayfamıza</Link> göz atabilirsin.
             </p>
           </details>
@@ -61,10 +62,6 @@ export function ProductPage({ courier = null }: { courier?: CourierState }) {
             [
               "Nasıl ödeme yapabilirim?",
               "Bakırköy dükkânında nakit ve kart geçerli. Uygulamanın online kart ödemelerinde iyzico altyapısı kullanılır. Siparişe açık hizmetler ve ödeme seçenekleri uygulamada gösterilir.",
-            ],
-            [
-              "Android uygulaması ne zaman geliyor?",
-              "Android uygulaması için henüz bir yayın tarihi paylaşmadık. Yayına girene kadar WhatsApp’tan bize ulaşabilirsin.",
             ],
           ].map(([q, a]) => (
             <details key={q}>

@@ -1,28 +1,22 @@
 import { test, expect } from "@playwright/test"
 import AxeBuilder from "@axe-core/playwright"
-import { androidTest } from "../lib/android-test"
+import { androidApp } from "../lib/android"
 import { siteConfig } from "../lib/site"
 import { courierCopy } from "../lib/courier-copy"
 
-// /android is the closed-test join page behind the counter card. It must work
-// without JavaScript, point at the exact constants, stay out of search and never
-// promise more than the app does today.
-
-test("android test page renders without JavaScript with the exact join links", async ({ browser, baseURL }) => {
-  const context = await browser.newContext({ javaScriptEnabled: false, baseURL })
+// Printed cards must always reach the public listing, including with JavaScript off.
+test("Android downloads use the live store without requiring tester registration", async ({ browser, baseURL }) => {
+  const context = await browser.newContext({ javaScriptEnabled: false, baseURL, viewport: { width: 320, height: 720 } })
   const page = await context.newPage()
   const res = await page.goto("/android")
   expect(res?.status()).toBe(200)
   const main = page.locator("main")
-  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Android’in varsa bir ricamız var.")
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Android için Yıkat’ı indir")
   const links: [string, string][] = [
-    ["Test grubuna katıl", androidTest.groupUrl],
-    ["Test sayfasını aç", androidTest.optInUrl],
-    ["Google Play’de aç", androidTest.playUrl],
-    ["App Store’da", androidTest.appStoreUrl],
-    ["test sayfasını", androidTest.optInUrl],
-    ["test grubundan", androidTest.groupUrl],
+    ["Google Play’den indir", "https://play.google.com/store/apps/details?id=com.yikat.tech"],
+    ["App Store’dan indir", "https://apps.apple.com/tr/app/id6806875753"],
   ]
+  await expect(main.getByRole("link", { name: links[0][0], exact: true })).toBeInViewport()
   for (const [name, href] of links) {
     const link = main.getByRole("link", { name, exact: true })
     await expect(link, name).toHaveAttribute("href", href)
@@ -34,49 +28,38 @@ test("android test page renders without JavaScript with the exact join links", a
   // Sözleşme Seti v3.0 (2026-12-09): both are Bölüm of Metin 3.
   await expect(main.getByRole("link", { name: "Gizlilik Politikası", exact: true })).toHaveAttribute("href", "/gizlilik-ve-kvkk#bolum-a")
   await expect(main.getByRole("link", { name: "KVKK Aydınlatma Metni", exact: true })).toHaveAttribute("href", "/gizlilik-ve-kvkk#bolum-b")
-  expect(await main.getByRole("link", { name: "E-postayla yaz", exact: true }).getAttribute("href")).toBe(`mailto:${androidTest.feedbackEmail}?subject=${encodeURIComponent("Android testi")}`)
-  // The shop WhatsApp line is answered by the AI assistant, which knows nothing about the test: feedback goes by e-mail or Play.
+  expect(await main.getByRole("link", { name: "E-postayla yaz", exact: true }).getAttribute("href")).toBe(`mailto:${siteConfig.email}?subject=${encodeURIComponent("Android uygulaması")}`)
+  // The direct application support channel stays available.
   await expect(main.locator(`a[href^="${siteConfig.whatsappHref}"]`)).toHaveCount(0)
-  await expect(main.getByRole("link", { name: "Tezgâh için test kartını indir (PDF)" })).toHaveAttribute("download", "")
-  await expect(main.getByRole("link", { name: "Tezgâh için test kartını indir (PDF)" })).toHaveAttribute("href", androidTest.pdf)
-  await expect(main.locator(`img[src="${androidTest.qr}"]`)).toBeVisible()
+  await expect(main.getByRole("link", { name: "Tezgâh için indirme kartını al (PDF)" })).toHaveAttribute("download", "")
+  await expect(main.getByRole("link", { name: "Tezgâh için indirme kartını al (PDF)" })).toHaveAttribute("href", androidApp.pdf)
+  await expect(main.locator(`img[src="${androidApp.qr}"]`)).toBeVisible()
 
-  // Three numbered steps, honest scope, staying until the app is public, the
-  // right to leave at any time, and privacy.
-  await expect(main.locator("ol.discovery-steps > li")).toHaveCount(3)
+  // Active enrollment, all test copy and both historic test targets must be absent.
+  await expect(main.locator("ol.discovery-steps > li")).toHaveCount(0)
   // The courier sentence follows the live switch. The test server has no Supabase
   // configuration, so it shows the wording that claims neither state.
   await expect(main.locator("#neler-var + p")).toHaveText(courierCopy.androidApp.unknown.join(courierCopy.androidAppLink))
   await expect(main.locator("#neler-var + p").getByRole("link", { name: courierCopy.androidAppLink })).toHaveAttribute("href", "/bakirkoy-ayakkabi-temizleme")
-  await expect(main).toContainText("en az 14 gün")
-  await expect(main).toContainText("herkese açılana kadar testte kalman")
-  await expect(main).toContainText("İstediğin zaman")
-  await expect(main).toContainText("Gruptan çıkmak da testten ayrılmak sayılır")
-  await expect(main).toContainText("adın ve e-posta adresin")
-  await expect(main).toContainText("yalnızca testi yürütmek için")
-  await expect(main).toContainText("Gruptan istediğin zaman çıkabilirsin")
-  // No claim that the policy pages describe the test, and no unverified button label quoted as exact.
-  await expect(main).not.toContainText("Ayrıntılar")
-  await expect(main).not.toContainText("Testçi ol")
-  await expect(main).not.toContainText(/ilk sen|herkesten önce|Test bittikten sonra/)
-  await expect(main).not.toContainText(/indirim|kupon|hediye|ödül|bedava|ücretsiz|aynı gün/i)
-  // Every link to the group, opt-in or store is a real link in server HTML.
+  await expect(main).not.toContainText(/14 gün|testçi|test grub|teste katıl|kapalı test|g[rR]up(tan|a)|test programı/i)
+  await expect(main).not.toContainText(/ilk sen|herkesten önce|Test bittikten sonra|indirim|kupon|hediye|ödül|bedava|ücretsiz|aynı gün/i)
   const html = await (await page.request.get("/android")).text()
-  for (const url of [androidTest.groupUrl, androidTest.optInUrl, androidTest.playUrl, androidTest.appStoreUrl]) {
-    expect(html, url).toContain(`href="${url.replace(/&/g, "&amp;")}"`)
-  }
+  for (const [, url] of links) expect(html, url).toContain(`href="${url}"`)
+  expect(html).not.toMatch(/groups\.google\.com|play\.google\.com\/apps\/testing|kapalı test|Android çok yakında/)
+  expect(await page.title()).toContain("Android")
+  await expect(page.locator('meta[name="description"]')).toHaveAttribute('content', /Google Play/)
   await context.close()
 })
 
-test("android test page is noindex, self-canonical and not in the sitemap", async ({ page, request }) => {
+test("Android download page is noindex, self-canonical and not in the sitemap", async ({ page, request }) => {
   await page.goto("/android")
   await expect(page.locator('meta[name="robots"]')).toHaveAttribute("content", "noindex, follow")
-  await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", androidTest.pageUrl)
-  expect(await (await request.get("/sitemap.xml")).text()).not.toContain(androidTest.pageUrl)
+  await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", androidApp.pageUrl)
+  expect(await (await request.get("/sitemap.xml")).text()).not.toContain(androidApp.pageUrl)
 })
 
 test("android counter card PDF and QR SVG are served", async ({ request }) => {
-  const pdf = await request.get(androidTest.pdf)
+  const pdf = await request.get(androidApp.pdf)
   expect(pdf.status()).toBe(200)
   expect(pdf.headers()["content-type"]).toContain("application/pdf")
   const bytes = await pdf.body()
@@ -85,22 +68,23 @@ test("android counter card PDF and QR SVG are served", async ({ request }) => {
   // to the group. This only sees uncompressed objects (annotations, metadata):
   // the printed text sits in Flate-compressed streams with subset-font glyph
   // codes, so the generator's own extract_text self-check covers printed text.
-  expect(bytes.toString("latin1")).toContain(`(${androidTest.pageUrl})`)
+  expect(bytes.toString("latin1")).toContain(`(${androidApp.pageUrl})`)
   expect(bytes.toString("latin1")).not.toContain("groups.google.com")
-  const svg = await request.get(androidTest.qr)
+  expect(bytes.toString("latin1")).not.toContain("/apps/testing/")
+  const svg = await request.get(androidApp.qr)
   expect(svg.status()).toBe(200)
   expect(svg.headers()["content-type"]).toContain("image/svg+xml")
-  expect(await svg.text()).toContain("Yıkat Android test sayfası QR kodu")
+  expect(await svg.text()).toContain("Yıkat Android indirme sayfası QR kodu")
 })
 
-for (const width of [320, 1280]) test(`android test page is accessible without overflow at ${width}px`, async ({ page }) => {
+for (const width of [320, 1280]) test(`Android download page is accessible without overflow at ${width}px`, async ({ page }) => {
   await page.setViewportSize({ width, height: 900 })
   await page.emulateMedia({ reducedMotion: "reduce" })
   await page.goto("/android")
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(width + 1)
   const serious = (await new AxeBuilder({ page }).analyze()).violations.filter(v => v.impact === "serious" || v.impact === "critical")
   expect(serious.map(v => `${v.id}: ${v.nodes.map(n => n.target.join(" ")).join(", ")}`)).toEqual([])
-  const qr = page.locator(`main img[src="${androidTest.qr}"]`)
+  const qr = page.locator(`main img[src="${androidApp.qr}"]`)
   await qr.scrollIntoViewIfNeeded()
   await expect.poll(() => qr.evaluate((img: HTMLImageElement) => img.complete && img.naturalWidth > 0)).toBe(true)
   await page.locator("main").screenshot({ path: test.info().outputPath(`android-${width}.png`) })

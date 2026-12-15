@@ -59,7 +59,8 @@ test("service selection guide is discoverable from the guide hub, price guide an
     ["", "2026-12-13"],
     ["/dukkanlarimiz", "2026-12-13"],
     ["/partnerler", "2026-12-13"],
-    ["/urun", "2026-12-13"],
+    ["/urun", "2026-12-15"],
+    ["/iletisim", "2026-12-15"],
     // Sözleşme Seti v3.0 replaced /teslimat-ve-iade (now a 301 to this page's Bölüm E).
     ["/on-bilgilendirme-ve-mesafeli-hizmet-sozlesmesi", "2026-12-09"],
     ["/rehber", guideRelease.hubUpdated],

@@ -2400,9 +2400,3 @@
 .download-content .app-icon {
   margin-inline: auto;
 }
-.android-note {
-  justify-content: center;
-}
-.android-note > div {
-  text-align: left;
-}

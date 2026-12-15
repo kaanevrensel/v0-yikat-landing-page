@@ -86,20 +86,21 @@
   .review-request { grid-template-columns: 1fr; gap: 24px; }
   .review-request > a { max-width: 240px; }
 }
-/* Android closed-test utility page (/android). Reuses discovery steps and buttons. */
-.android-test-heading { max-width: 820px; }
-.android-test-steps { max-width: 760px; margin: 0 0 var(--discovery-section-gap); }
-.android-test-steps .discovery-steps li { margin-bottom: 36px; }
-.android-test-steps .discovery-actions { margin-top: 14px; }
-.android-test-card { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 40px; max-width: 760px; align-items: center; margin: var(--discovery-section-gap) 0 40px; border-top: 1px solid #d4e1ea; padding-top: 40px; }
-.android-test-qr { border: 1px solid #d4e1ea; border-radius: 20px; padding: 10px; background: #fff; }
-.android-test-qr img { display: block; width: 100%; height: auto; }
-.android-test-card h2 { font-size: clamp(22px, 2.4vw, 30px); }
-.android-test-section p a { color: #1f5eb8; text-decoration: underline; }
-.android-test-section h2 { font-size: clamp(24px, 2.6vw, 32px); }
+/* Printed shop cards resolve here, even without JavaScript. */
+.android-heading { max-width: 820px; }
+.android-get { display: block; width: min(227px, 100%); margin: 28px 0 22px; border-radius: 9px; }
+.android-get img { display: block; width: 100%; height: auto; }
+.android-get:focus-visible { outline: 3px solid #1f5eb8; outline-offset: 5px; }
+.android-heading .android-ios { display: inline-flex; align-items: center; min-height: 44px; color: #1f5eb8; text-decoration: underline; }
+.android-card { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 40px; max-width: 760px; align-items: center; margin: var(--discovery-section-gap) 0 40px; border-top: 1px solid #d4e1ea; padding-top: 40px; }
+.android-qr { border: 1px solid #d4e1ea; border-radius: 20px; padding: 10px; background: #fff; }
+.android-qr img { display: block; width: 100%; height: auto; }
+.android-card h2 { font-size: clamp(22px, 2.4vw, 30px); }
+.android-section p a { color: #1f5eb8; text-decoration: underline; }
+.android-section h2 { font-size: clamp(24px, 2.6vw, 32px); }
 @media (max-width: 680px) {
-  .android-test-card { grid-template-columns: 1fr; gap: 20px; }
-  .android-test-qr { max-width: 180px; }
+  .android-card { grid-template-columns: 1fr; gap: 20px; }
+  .android-qr { max-width: 180px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .case-gallery-jump a { transition: none; }

@@ -8,9 +8,11 @@ The courier went live on 2 Dec 2026: app orders are courier-only, and the Bakır
 
 Read [docs/seo/2026-11-02-rehber-content-batch.md](docs/seo/2026-11-02-rehber-content-batch.md). Guides live one per file in `lib/guides/`, generated with `lib/guides/index.ts` and `lib/care-sources.ts` by the content converter from reviewed JSON; never edit their text by hand. Every guide has a topic; /rehber is one URL with topic sections and anchors, no topic/tag/category URLs, nothing above the H1. Guide lastmod is `updated ?? published`, with no sitewide floor; link-only edits move no dates. `node --test tests/*.test.mjs` checks the guide data without a browser.
 
-## Android closed test, November 2, 2026
+## Android public distribution, December 15, 2026
 
-`/android` is the Google Play closed-test join page; the A5 counter card QR points to it. Read `docs/android/2026-11-02-closed-test-page.md`. Group, opt-in and store URLs live only in `lib/android-test.ts`; check the group URL live before release. Never offer doorstep pickup, discounts or rewards as a reason to test; the page's courier sentence follows the live switch (`lib/courier-copy.ts`).
+Google Play now serves the public Android app. Use siteConfig.androidApp.storeUrl for the unmodified com.yikat.tech listing and siteConfig.iosApp.storeUrl for iPhone. The shared download dialog, product FAQ, contact links, social metadata and server-rendered WebPage and ContactPage records must agree. Preserve both direct destinations without JavaScript on the help and product pages. The site does not link to the customer web app.
+
+Keep /android as a direct Google Play download page for the QR cards in circulation. The permanent address and historical asset paths are in lib/android.ts. The printed code points to the site. Do not add group registration or opt-in back. The page stays noindex because /urun is the indexed product page. The courier sentence remains linked to the public switch. The website serves the unmodified Turkish digital badge from Google's Partner Marketing Hub, asset 781efdeb-ebfc-4eb2-ad84-49c87180e9f5.
 
 ## Search growth, October 15 2026
 

@@ -22,6 +22,7 @@ test("first visit leaves both contact actions uncovered on a phone", async ({ pa
   await download.click()
   const modal = page.getByRole("dialog", { name: "Uygulamayı indir" })
   await expect(modal.getByRole("link", { name: "App Store’dan indir" })).toBeVisible()
+  await expect(modal.getByRole("link", { name: "Google Play’den indir" })).toBeVisible()
   await page.keyboard.press("Escape")
   await expect(download).toBeFocused()
 })

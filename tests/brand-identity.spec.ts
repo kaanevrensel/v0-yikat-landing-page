@@ -3,6 +3,7 @@ import AxeBuilder from "@axe-core/playwright"
 import { courierCopy } from "../lib/courier-copy"
 
 const origin = "https://www.yikat.tech"
+const play = "https://play.google.com/store/apps/details?id=com.yikat.tech"
 const store = "https://apps.apple.com/tr/app/id6806875753"
 
 test("the brand publishes the app and the site, with one distinct Bakırköy branch", async ({ request }) => {
@@ -54,14 +55,19 @@ test("the brand publishes the app and the site, with one distinct Bakırköy bra
       expect(page.mainEntity["@id"]).toBe(business[0]["@id"])
       expect(page.publisher["@id"]).toBe(organization[0]["@id"])
     }
+    if (path === "/iletisim") expect(graph.find(item => item["@type"] === "ContactPage").significantLink).toEqual([store, play])
     if (path === "/urun") {
       const product = graph.find(item => item["@type"] === "WebPage")
-      expect(product).toMatchObject({ significantLink: store, publisher: { "@id": organization[0]["@id"] }, about: { "@id": organization[0]["@id"] } })
+      expect(product).toMatchObject({ significantLink: [store, play], publisher: { "@id": organization[0]["@id"] }, about: { "@id": organization[0]["@id"] } })
       expect(graph.some(item => ["MobileApplication", "SoftwareApplication"].includes(item["@type"]))).toBe(false)
     }
     if (path === "/iletisim") expect(graph.find(item => item["@type"] === "ContactPage").mainEntity["@id"]).toBe(business[0]["@id"])
     expect(html).not.toContain("yikatapp.com")
-    expect(html).not.toContain("play.google.com/store")
+    // Distribution is public. Allow only the exact listing, never a test or other package.
+    const destinations = [...html.matchAll(/href="(https:\/\/play\.google\.com[^"]*)"/g)].map(m => m[1])
+    expect(destinations.every(href => href === play), path).toBe(true)
+    expect(destinations, path).toContain(play)
+    expect(html, path).not.toMatch(/play\.google\.com\/apps\/testing|groups\.google\.com|Android çok yakında|Android uygulaması henüz genel kullanıma açılmadı/)
   }
 })
 
@@ -90,10 +96,14 @@ test("official app links and honest availability work on a small screen without 
   await expect(page.locator(".product-availability")).toHaveText(courierCopy.productAvailability.unknown)
   await page.locator("summary").filter({ hasText: "Yıkat uygulamasını nereden indirebilirim?" }).click()
   await expect(page.locator("main").getByRole("link", { name: "Yıkat’ı App Store’dan indir" })).toHaveAttribute("href", store)
+  await expect(page.locator("main").getByRole("link", { name: "Yıkat’ı Google Play’den indir" })).toHaveAttribute("href", play)
+  await expect(page.locator(".faq-list")).not.toContainText("henüz bir yayın tarihi")
   await expect(page.locator(".faq-list")).toContainText("AHMET KAAN EVRENSEL")
   await page.getByRole("link", { name: "iletişim sayfamıza" }).click()
   await expect(page).toHaveURL(/\/iletisim$/)
-  await expect(page.locator("main")).toContainText("Android uygulaması henüz genel kullanıma açılmadı")
+  await expect(page.locator("main")).toContainText("Google Play")
+  await expect(page.locator("main")).not.toContainText("henüz genel kullanıma açılmadı")
+  await expect(page.locator("main").getByRole("link", { name: "Yıkat’ı Google Play’den indir" })).toHaveAttribute("href", play)
   await expect(page.locator("main").getByRole("link", { name: "Yıkat’ı App Store’dan indir" })).toBeVisible()
   await expect(page.getByRole("link", { name: "Instagram: @yikat.app" })).toHaveAttribute("href", "https://www.instagram.com/yikat.app/")
   const width = await page.evaluate(() => ({ document: document.documentElement.scrollWidth, viewport: innerWidth }))
