@@ -24,6 +24,7 @@ export default function IletisimPage() {
         "@context": "https://schema.org", "@type": "ContactPage", "@id": `${siteConfig.url}/iletisim#webpage`,
         url: `${siteConfig.url}/iletisim`, name: "Yıkat İletişim ve İşletme Bilgileri", inLanguage: "tr-TR",
         isPartOf: { "@id": WEBSITE_ID }, mainEntity: { "@id": BUSINESS_ID },
+        significantLink: [siteConfig.iosApp.storeUrl, siteConfig.androidApp.storeUrl],
       }).replace(/</g, "\\u003c") }} />
       <div className="mt-2 space-y-4">
         <p className="flex items-start gap-3">
@@ -102,11 +103,12 @@ export default function IletisimPage() {
       <h2 className="mt-12 text-xl font-semibold text-foreground sm:text-2xl">{"Uygulama ve resmi hesaplar"}</h2>
       <p className="mt-4">
         Yıkat’ın resmi web sitesi yikat.tech, Instagram hesabı @yikat.app’tir.
-        {" iPhone uygulamasının App Store’daki geliştirici adı "}{siteConfig.iosApp.developerName}{". Android uygulaması henüz genel kullanıma açılmadı."}
+        {" iPhone uygulamasının App Store’daki geliştirici adı "}{siteConfig.iosApp.developerName}{". Android uygulamasını Google Play’den indirebilirsin."}
       </p>
       <ul className="mt-3 space-y-1">
-        <li><Link href="/urun" className="inline-flex min-h-11 items-center font-medium text-foreground underline underline-offset-4">Uygulama ve yayın durumu</Link></li>
+        <li><Link href="/urun" className="inline-flex min-h-11 items-center font-medium text-foreground underline underline-offset-4">Uygulamayı keşfet</Link></li>
         <li><a href={siteConfig.iosApp.storeUrl} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center font-medium text-foreground underline underline-offset-4">Yıkat’ı App Store’dan indir</a></li>
+        <li><a href={siteConfig.androidApp.storeUrl} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center font-medium text-foreground underline underline-offset-4">Yıkat’ı Google Play’den indir</a></li>
         <li><a href={siteConfig.socialLinks.instagram} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center font-medium text-foreground underline underline-offset-4">Instagram: @yikat.app</a></li>
       </ul>
 

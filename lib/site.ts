@@ -2,6 +2,8 @@
 // Spec: docs/superpowers/specs/2026-07-05-ayakkabi-pivot-design.md
 // Kural: Çekmeköy/eski döneme ait hiçbir veri ve rakam kullanılmaz (spec §2).
 
+import { androidApp } from "./android"
+
 export const siteConfig = {
   name: "Yıkat",
   url: "https://www.yikat.tech",
@@ -11,6 +13,7 @@ export const siteConfig = {
   email: "destek@yikat.tech",
   // Public Apple lookup verified 2026-10-16: id, bundle and seller website all
   // identify this app. Keep store identity separate from the shop's sameAs links.
+  androidApp,
   iosApp: {
     storeUrl: "https://apps.apple.com/tr/app/id6806875753",
     developerName: "AHMET KAAN EVRENSEL",

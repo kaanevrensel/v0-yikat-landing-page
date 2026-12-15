@@ -25,7 +25,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       // floor: link-only changes (related guides, guide links, service rows) do not move it.
       lastModified: new Date(guideModified(guide)),
     })),
-    { url: `${siteConfig.url}/urun`, lastModified: new Date("2026-12-13") },
+    { url: `${siteConfig.url}/urun`, lastModified: new Date("2026-12-15") },
     { url: `${siteConfig.url}/dukkanlarimiz`, lastModified: new Date("2026-12-13") },
     { url: `${siteConfig.url}/partnerler`, lastModified: new Date("2026-12-13") },
     { url: siteConfig.url, lastModified: new Date("2026-12-13") },
@@ -37,6 +37,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...["/kullanim-kosullari", "/on-bilgilendirme-ve-mesafeli-hizmet-sozlesmesi", "/gizlilik-ve-kvkk"].map(path => ({ url: `${siteConfig.url}${path}`, lastModified: new Date("2026-12-09") })),
     { url: `${siteConfig.url}/kvkk-basvuru-formu`, lastModified: new Date("2026-10-15") },
     { url: `${siteConfig.url}/hesap-silme`, lastModified: new Date("2026-10-15") },
-    { url: `${siteConfig.url}/iletisim`, lastModified: new Date("2026-10-16") },
+    { url: `${siteConfig.url}/iletisim`, lastModified: new Date("2026-12-15") },
   ]
 }

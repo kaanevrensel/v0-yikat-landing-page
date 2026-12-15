@@ -309,10 +309,10 @@
 .care-tracking [data-playing="false"] .care-wash-drum, .care-tracking [data-instant="true"] .care-wash-drum { animation-play-state: paused; }
 @keyframes care-drum-turn { to { transform: rotate(360deg); } }
 .care-tracking [data-instant="true"] .care-stage-layer, .care-tracking [data-instant="true"] .care-track-progress { transition: none; }
-.download-content .app-store-badge { display: block; width: min(227px,100%); margin: 32px auto 18px; border-radius: 9px; }
+.download-stores { display: grid; gap: 18px; width: min(227px, 100%); margin: 28px auto 20px; }
+.download-content .app-store-badge { display: block; border-radius: 9px; }
 .app-store-badge img { display: block; width: 100%; height: auto; }
-.app-store-badge:focus-visible { outline: 3px solid #269aff; outline-offset: 7px; }
-.download-content .android-note { justify-content: center; }
+.app-store-badge:focus-visible { outline: 3px solid #1f5eb8; outline-offset: 5px; }
 @media(max-width:600px) {
   .experience-heading { margin-bottom: 28px; }
   .care-stage-layer > .care-glyph { width: 177px; height: 177px; }

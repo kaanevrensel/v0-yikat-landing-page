@@ -71,19 +71,13 @@ export function SiteShell({ children, home = false }: { children: ReactNode; hom
               <Logo width={66} />
             </div>
             <h2 id="download-title" className="sr-only">Uygulamayı indir</h2>
-            <a
-              className="app-store-badge"
-              href={APP_STORE_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <Image unoptimized src="/images/app/app-store-tr.svg" alt="App Store’dan indir" width={227} height={60}/>
-            </a>
-            <div className="android-note">
-              <Smartphone size={23} />
-              <div>
-                <strong>Android çok yakında</strong>
-              </div>
+            <div className="download-stores">
+              <a className="app-store-badge" href={APP_STORE_URL} target="_blank" rel="noopener noreferrer">
+                <Image unoptimized src="/images/app/app-store-tr.svg" alt="App Store’dan indir" width={227} height={60}/>
+              </a>
+              <a className="app-store-badge" href={siteConfig.androidApp.storeUrl} target="_blank" rel="noopener noreferrer">
+                <Image unoptimized src="/images/app/google-play-tr.svg" alt="Google Play’den indir" width={239} height={71}/>
+              </a>
             </div>
             <a
               className="text-link"

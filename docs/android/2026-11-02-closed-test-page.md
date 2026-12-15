@@ -1,5 +1,7 @@
 # Android closed-test page and counter card (November 2, 2026)
 
+> Historical scope. Google Play production replaced the closed test on 15 December 2026. The original /android QR now leads to a public download, and the download is also linked from the product, contact and site-wide install controls. See CLAUDE.md and lib/android.ts for current details.
+
 Google refused production access for Yıkat Gitsin (`com.yikat.tech`) on October 22, 2026: the 12 closed-test accounts were the team's own. A personal developer account needs at least 12 real testers opted in to a closed test for 14 days in a row. No tester may be simulated, and AI QA is never presented to Google as testing.
 
 ## What ships

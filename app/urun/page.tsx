@@ -4,7 +4,7 @@ import { ORGANIZATION_ID, WEBSITE_ID, discoveryMetadata } from "@/lib/discovery"
 import { siteConfig } from "@/lib/site";
 import { getCourierState } from "@/lib/commerce-state";
 
-const description = "Yıkat’ın resmi iPhone uygulamasını indir. Android yayın durumu, uygulama desteği ve Bakırköy ayakkabı temizleme dükkânı bilgileri.";
+const description = "Yıkat’ı Android için Google Play’den, iPhone için App Store’dan indir. Ayakkabı temizleme hizmetini incele, siparişini uygulamadan takip et.";
 export const metadata = discoveryMetadata("Yıkat Uygulaması: iPhone ve Android", description, "/urun");
 
 const pageJsonLd = {
@@ -18,8 +18,8 @@ const pageJsonLd = {
   isPartOf: { "@id": WEBSITE_ID },
   publisher: { "@id": ORGANIZATION_ID },
   about: { "@id": ORGANIZATION_ID },
-  significantLink: siteConfig.iosApp.storeUrl,
-  // An official link identifies the app without claiming a software rich result
+  significantLink: [siteConfig.iosApp.storeUrl, siteConfig.androidApp.storeUrl],
+  // Official links identify the app without claiming a software rich result
   // (which would require a visible, rights-cleared app review or rating).
 };
 // Static page regenerated every five minutes: courier sentences follow the live switch.
