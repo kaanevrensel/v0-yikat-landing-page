@@ -145,12 +145,12 @@ Next.js 16 App Router + React 19 + TypeScript (strict) + Tailwind CSS v4 + frame
 
 ## Design system
 
-Tokens are in **`app/globals.css`** (Tailwind v4 CSS-first: `@theme inline`, no tailwind.config). The current look is in the stylesheets `app/layout.tsx` imports after it, in that order.
+The live pages use the `--y-*` tokens in **`app/marketing.css`** and the stylesheets `app/layout.tsx` imports after it, in that order. Light-only.
 
-- Brand palette: primary `#4A8CFF`, `navy` token `#2563EB` (a lighter blue than its name), accent `#E6F1FB` with `#042C53` text, muted/band `#F3F4F6`, text `#1F2937`, amber `#BA7517`. Radius base `0.875rem`. Light-only.
+- Palette: blue `#269AFF` (the app's brand blue) for fills and artwork, `#1A68C1` for actions and blue text, ink `#102C42`, muted `#526777`, cloud `#F3F8FF`, line `#DCE7EE`. The guide pages (`app/discovery.css`) set small blue text in `#1F5EB8`.
+- `app/globals.css` (Tailwind v4 CSS-first: `@theme inline`, no tailwind.config) still carries the July palette: primary `#4A8CFF`, a `navy` token that is now `#2563EB`, accent `#E6F1FB`, radius base `0.875rem`. Only the legal pages' shell, the cookie bar, the payment band, the 404 page and `ui/button` still use it. New work takes the `--y-*` tokens.
 - Typography (2026-07-10, sahip kararı): **Bricolage Grotesque** her yerde — `next/font/google` (`latin-ext`), değişken font (opsz/wdth/wght), `--font-bricolage` → `--font-sans`. SIL OFL 1.1 (lisans temiz). Inter kaldırıldı; gövde letter-spacing 0, h1–h4 600/-0.02em.
 - MADE Okine Sans dosyaları SİLİNDİ (2026-07-12 sahip onayı; PERSONAL USE lisanslıydı ve public URL'den erişilebiliyordu — git geçmişinde durur). Site yüzü Bricolage Grotesque.
-- The site's blue is not the app's `#269AFF`. Keep each surface on its own tokens.
 
 ## Known gotchas
 
@@ -174,4 +174,4 @@ Tokens are in **`app/globals.css`** (Tailwind v4 CSS-first: `@theme inline`, no 
 - `images.unoptimized` artık `false`: Next görselleri optimize eder. Onaylı uygulama çizimleri kendi `unoptimized` ayarını korur.
 - `/videos/*` bir yıl önbellekte kalır (`next.config.mjs` `headers()`): video değişirse dosya adı da değişmeli.
 - `components/ui/` içinde yalnız `button` kullanılıyor. Paket yöneticisi yalnız pnpm.
-- Marka mavisi `#4A8CFF` + beyaz, 18px altı metinde WCAG AA'yı geçemez — küçük metinli dolgularda `#1f5eb8` kullanılır (owner-blockers #8'de sistemik karar bekliyor).
+- Mavi dolgu üstünde beyaz (`#269AFF`, eski `#4A8CFF`) 18px altı metinde WCAG AA'yı geçemez: küçük metinli dolgularda `#1A68C1` veya `#1F5EB8` kullanılır (owner-blockers #8'de sistemik karar bekliyor).
