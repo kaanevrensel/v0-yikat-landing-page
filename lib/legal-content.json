@@ -12,8 +12,8 @@
   "web": "www.yikat.tech",
   "webUrl": "https://www.yikat.tech"
  },
- "version": "3.0",
- "date": "9 Aralık 2026",
+ "version": "3.1",
+ "date": "23 Aralık 2026",
  "order": [
   "kullanim-kosullari",
   "on-bilgilendirme-ve-mesafeli-hizmet-sozlesmesi",
@@ -23,9 +23,9 @@
   "kullanim-kosullari": {
    "navTitle": "Kullanım Koşulları",
    "heading": "Kullanım Koşulları",
-   "subtitle": "Sürüm 3.0 · Hazırlanma tarihi: 9 Aralık 2026 · Yürürlük: yayımlandığı gün",
-   "version": "3.0",
-   "date": "9 Aralık 2026",
+   "subtitle": "Sürüm 3.1 · Hazırlanma tarihi: 23 Aralık 2026 · Yürürlük: yayımlandığı gün",
+   "version": "3.1",
+   "date": "23 Aralık 2026",
    "blocks": [
     {
      "type": "paragraph",
@@ -180,7 +180,7 @@
     },
     {
      "type": "paragraph",
-     "text": "10.2. Hesabını uygulamadan ya da destek@yikat.tech adresine yazarak istediğin zaman silebilirsin. Silme talebinden 30 gün sonra verilerin anonim hâle getirilir; yasal olarak saklanması gereken kayıtlar (fatura gibi) süresi boyunca tutulur."
+     "text": "10.2. Hesabını uygulamadan ya da destek@yikat.tech adresine yazarak istediğin zaman silebilirsin. Silme talebinden 30 gün sonra verilerin anonim hâle getirilir; yasal olarak saklanması gereken kayıtlar (fatura gibi) süresi boyunca tutulur. Süren bir siparişin ya da sonuçlanmamış bir iaden, ödemen veya uyuşmazlığın varsa verilerin, o iş sonuçlanınca anonim hâle getirilir."
     },
     {
      "type": "section",
@@ -382,9 +382,9 @@
   "on-bilgilendirme-ve-mesafeli-hizmet-sozlesmesi": {
    "navTitle": "Ön Bilgilendirme ve Mesafeli Hizmet Sözleşmesi",
    "heading": "Ön Bilgilendirme ve Mesafeli Hizmet Sözleşmesi",
-   "subtitle": "Sürüm 3.0 · Hazırlanma tarihi: 9 Aralık 2026 · Yürürlük: yayımlandığı gün",
-   "version": "3.0",
-   "date": "9 Aralık 2026",
+   "subtitle": "Sürüm 3.1 · Hazırlanma tarihi: 23 Aralık 2026 · Yürürlük: yayımlandığı gün",
+   "version": "3.1",
+   "date": "23 Aralık 2026",
    "blocks": [
     {
      "type": "paragraph",
@@ -931,7 +931,7 @@
     },
     {
      "type": "paragraph",
-     "text": "9.4. İade, iptalin ya da caymanın Yıkat'a ulaştığı günden itibaren en geç 14 gün içinde, ödemenin yapıldığı karta ve Müşteri'ye masraf yüklenmeden yapılır. Tutarın karta yansıma süresi bankaya göre değişebilir."
+     "text": "9.4. İade, iptalin ya da caymanın Yıkat'a ulaştığı günden itibaren en geç 14 gün içinde, ödemenin yapıldığı karta ve Müşteri'ye masraf yüklenmeden yapılır. Tutarın karta yansıma süresi bankaya göre değişebilir. Aynı siparişte daha önce reddedilmiş ya da tamamlanmamış bir iade varsa, aynı tutarın iki kez ödenmemesi için iadeyi önce bir Yıkat çalışanı inceler; Müşteri'nin iade hakkı ve 14 günlük süre bundan etkilenmez."
     },
     {
      "type": "section",
@@ -1764,9 +1764,9 @@
   "gizlilik-ve-kvkk": {
    "navTitle": "Gizlilik ve KVKK Aydınlatma Metni",
    "heading": "Gizlilik ve KVKK Aydınlatma Metni",
-   "subtitle": "Sürüm 3.0 · Hazırlanma tarihi: 9 Aralık 2026 · Yürürlük: yayımlandığı gün",
-   "version": "3.0",
-   "date": "9 Aralık 2026",
+   "subtitle": "Sürüm 3.1 · Hazırlanma tarihi: 23 Aralık 2026 · Yürürlük: yayımlandığı gün",
+   "version": "3.1",
+   "date": "23 Aralık 2026",
    "blocks": [
     {
      "type": "paragraph",
@@ -1863,7 +1863,7 @@
     },
     {
      "type": "paragraph",
-     "text": "Ayakkabı fotoğraflarını en az 2 yıl, sipariş kayıtlarını 3 yıl, fatura kayıtlarını 10 yıl saklıyoruz. Hesabını sildiğinde verilerin 30 gün sonra anonim hâle getirilir; yasal olarak saklanması gereken kayıtlar süresi boyunca tutulur."
+     "text": "Ayakkabı fotoğraflarını en az 2 yıl, sipariş kayıtlarını 3 yıl, fatura kayıtlarını 10 yıl saklıyoruz. Hesabını sildiğinde verilerin 30 gün sonra anonim hâle getirilir; yasal olarak saklanması gereken kayıtlar süresi boyunca tutulur. Süren bir siparişin ya da sonuçlanmamış bir iaden, ödemen veya uyuşmazlığın varsa verilerin, o iş sonuçlanınca anonim hâle getirilir. Onayladığın sipariş formu, alım adresinle birlikte 3 yıl saklanır, sonra silinir."
     },
     {
      "type": "section",
@@ -2216,7 +2216,7 @@
       ],
       [
        "Hesap verileri",
-       "Hesap açık olduğu sürece; silme talebinden 30 gün sonra anonim hâle getirilir"
+       "Hesap açık olduğu sürece; silme talebinden 30 gün sonra, süren bir sipariş ya da sonuçlanmamış bir iade, ödeme veya uyuşmazlık varsa o iş sonuçlanınca anonim hâle getirilir"
       ],
       [
        "Sitedeki toplu ölçüm sayımları",

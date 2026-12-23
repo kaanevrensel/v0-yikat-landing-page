@@ -15,12 +15,12 @@ const exists = (href) => {
   return !anchor || anchors(slug).includes(anchor);
 };
 
-test('three v3 texts, version 3.0 and the date on each', () => {
+test('three v3 texts, version 3.1 and the date on each', () => {
   assert.deepEqual(legal.order, ['kullanim-kosullari', 'on-bilgilendirme-ve-mesafeli-hizmet-sozlesmesi', 'gizlilik-ve-kvkk']);
-  assert.equal(legal.version, '3.0');
-  assert.equal(legal.date, '9 Aralık 2026');
+  assert.equal(legal.version, '3.1');
+  assert.equal(legal.date, '23 Aralık 2026');
   for (const slug of legal.order) {
-    assert.equal(legal.texts[slug].subtitle, 'Sürüm 3.0 · Hazırlanma tarihi: 9 Aralık 2026 · Yürürlük: yayımlandığı gün');
+    assert.equal(legal.texts[slug].subtitle, 'Sürüm 3.1 · Hazırlanma tarihi: 23 Aralık 2026 · Yürürlük: yayımlandığı gün');
     assert.deepEqual(legal.texts[slug].parts.map((p) => p.id), anchors(slug).filter((id) => /^bolum-[a-f]$/.test(id)));
   }
   assert.deepEqual(Object.keys(legal.docs), ['kvkkBasvuru']);

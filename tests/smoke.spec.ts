@@ -69,14 +69,14 @@ test("legal + iletişim sayfaları canlı (iyzico eksik-belge listesi)", async (
     expect(res?.status(), path).toBe(200)
     await expect(page.getByRole("heading", { level: 1 })).toBeVisible()
   }
-  // Version 3.0 and the date stand under every title; every Bölüm is an anchored heading.
+  // Version 3.1 and the date stand under every title; every Bölüm is an anchored heading.
   for (const [path, parts] of [
     ["/kullanim-kosullari", ["a", "b"]],
     ["/on-bilgilendirme-ve-mesafeli-hizmet-sozlesmesi", ["a", "b", "c", "d", "e", "f"]],
     ["/gizlilik-ve-kvkk", ["a", "b", "c", "d", "e"]],
   ] as const) {
     await page.goto(path)
-    await expect(page.locator("main"), path).toContainText("Sürüm 3.0 · Hazırlanma tarihi: 9 Aralık 2026")
+    await expect(page.locator("main"), path).toContainText("Sürüm 3.1 · Hazırlanma tarihi: 23 Aralık 2026")
     for (const part of parts) await expect(page.locator(`main h2#bolum-${part}`), `${path}#bolum-${part}`).toContainText(`Bölüm ${part.toUpperCase()}:`)
   }
 })
