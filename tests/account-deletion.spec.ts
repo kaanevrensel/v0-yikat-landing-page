@@ -23,6 +23,9 @@ test("deletion request is public and explains the actual email action", async ({
   await expect(page.getByText("Şifrenizi, doğrulama kodunuzu veya kart bilgilerinizi göndermeyin.")).toBeVisible()
   await expect(page.getByRole("main")).toContainText("yaklaşık 30 günlük bekleme")
   await expect(page.getByRole("main")).toContainText("10 yıla kadar")
+  // Sürüm 3.1 (2026-12-23): what the deletion waits for, and the accepted form that keeps the pickup address.
+  await expect(page.getByRole("main")).toContainText("varsa anonimleştirme, o iş sonuçlanınca yapılır.")
+  await expect(page.getByRole("main")).toContainText("Onayladığınız sipariş formları, alım adresinizle birlikte 3 yıl saklanır, sonra silinir.")
   await expect(page.getByRole("main")).toContainText("Profil → Hesap bilgilerim → Hesabımı sil")
   // Sözleşme Seti v3.0 (2026-12-09): the privacy policy is Metin 3 Bölüm A.
   await expect(page.getByRole("link", { name: "Gizlilik Politikası", exact: true })).toHaveAttribute("href", "/gizlilik-ve-kvkk#bolum-a")

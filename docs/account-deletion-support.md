@@ -32,6 +32,9 @@ The waiting period is approximately 30 days after the request is scheduled.
 Name/contact data and detailed address fields are anonymized; notification
 records and preferences are deleted. Historical orders and legally required
 transaction records remain under the existing retention policy (up to 10 years).
+An order in progress or an unsettled refund, payment or dispute delays the
+anonymization until it is settled (migration 383). The order forms a customer
+accepted keep the pickup address for 3 years and are then deleted.
 The page does not promise immediate erasure of every record.
 
 Source: current yikat-app `account_request_deletion` (migration 54),

@@ -82,6 +82,7 @@ export default function HesapSilmePage() {
             Geçmiş siparişler ile yasal saklama zorunluluğu bulunan işlem kayıtları,
             mevzuatın gerektirdiği süre boyunca (10 yıla kadar) saklanır. Hesap silme, bu kayıtların hemen kaldırılması anlamına gelmez.
           </li>
+          <li>Onayladığınız sipariş formları, alım adresinizle birlikte 3 yıl saklanır, sonra silinir.</li>
         </ul>
       </section>
 
@@ -90,6 +91,8 @@ export default function HesapSilmePage() {
         <p>
           Silme talebi oluşturulduktan sonra yaklaşık 30 günlük bekleme süresinin sonunda
           anonimleştirme yapılır. Bu süre içinde tekrar giriş yaparak silme talebinizi iptal edebilirsiniz.
+          Süren bir siparişiniz ya da sonuçlanmamış bir iadeniz, ödemeniz veya uyuşmazlığınız varsa anonimleştirme, o iş
+          sonuçlanınca yapılır.
           E-posta yoluyla gönderilen taleplerde önce hesap sahipliğiniz doğrulanır.
         </p>
         <p>
