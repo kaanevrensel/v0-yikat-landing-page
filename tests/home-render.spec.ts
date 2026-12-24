@@ -26,3 +26,13 @@ test("home keeps its current link and credit across hydration", async ({ browser
     }
   }
 })
+
+// Files in public/ are checked again on every opening unless next.config.mjs gives them a time.
+test("a second opening does not ask for the pictures again", async ({ request }) => {
+  const html = await (await request.get("/")).text()
+  const pictures = [...new Set(html.match(/\/images\/[\w./-]+\.(?:webp|png|svg)/g))]
+  expect(pictures.length).toBeGreaterThan(5)
+  for (const picture of pictures) {
+    expect((await request.head(picture)).headers()["cache-control"], picture).toBe("public, max-age=86400")
+  }
+})

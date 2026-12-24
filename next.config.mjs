@@ -50,6 +50,12 @@ const nextConfig = {
         source: "/videos/cases/:path*",
         headers: [{ key: "Cache-Control", value: "public, max-age=86400" }],
       },
+      {
+        // Aynı ziyaretçi görselleri her açılışta yeniden sormasın. Yayında görsel adresleri sürüm numarası
+        // taşır (?dpl=…): değişen görsel yeni adresle gelir. Numarasız adresler (film posteri) bir günde yenilenir.
+        source: "/images/:path*",
+        headers: [{ key: "Cache-Control", value: "public, max-age=86400" }],
+      },
     ]
   },
 }
