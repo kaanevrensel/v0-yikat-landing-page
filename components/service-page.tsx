@@ -1,5 +1,5 @@
 import { CarePrint } from "@/components/discovery/care-print"
-import Link from "next/link"
+import Link from "@/components/site-link"
 import { siteConfig } from "@/lib/site"
 import { services, type Service } from "@/lib/services"
 import { guideBySlug } from "@/lib/care-guides"

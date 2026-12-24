@@ -1,4 +1,4 @@
-import Link from "next/link"
+import Link from "@/components/site-link"
 import { FooterDirectionsLink, FooterServiceLinks, FooterWhatsAppLink } from "@/components/footer-directions-link"
 import { PaymentBand } from "@/components/payment-band"
 import { services } from "@/lib/services"

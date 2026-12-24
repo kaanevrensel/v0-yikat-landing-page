@@ -1,6 +1,6 @@
 "use client"
 
-import Link from "next/link"
+import Link from "@/components/site-link"
 import { motion } from "framer-motion"
 import { priceMenu, siteConfig } from "@/lib/site"
 import { services } from "@/lib/services"

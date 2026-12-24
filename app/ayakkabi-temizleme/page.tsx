@@ -1,6 +1,6 @@
 import { ShopFilm } from "@/components/website/shop-film"
 import { CarePrint } from "@/components/discovery/care-print"
-import Link from "next/link"
+import Link from "@/components/site-link"
 import { services } from "@/lib/services"
 import { priceMenu, priceMenuVerifiedAt, siteConfig } from "@/lib/site"
 import { discoveryMetadata, formatContentDate, BUSINESS_ID } from "@/lib/discovery"
@@ -45,7 +45,7 @@ export default async function Page() {
         <p>Bu kısa görüntü Bakırköy dükkânımızdaki ayakkabı kurutma dolabına ait. Temizliğin ardından kurutma ve teslim öncesi kontrol gelir; hazır olma zamanını malzeme, mevcut durum ve kuruma ihtiyacıyla birlikte değerlendirelim.</p>
         <p>Kabulde konuştuğumuz bölgelere teslimde yeniden bakalım. Kalan iz veya sonraki bakım hakkında sorunu paylaş; aşınma ve renk kaybı, temizlenebilir kirle aynı şey değildir.</p>
         <p>Ayakkabını evde çamaşır veya kurutma makinesine atma. <Link href="/rehber/ayakkabi-nasil-kurutulur">Kâğıt ve fanla kurutmayı karşılaştır</Link> ya da <Link href="/rehber/ayakkabi-makinede-yikanir-mi">{machineGuide.title}</Link> rehberini oku.</p>
-        <Link href="/bakirkoy-ayakkabi-temizleme" className="discovery-inline-link">Dükkânı ve ulaşımı incele →</Link>
+        <Link href="/bakirkoy-ayakkabi-temizleme" prefetch="auto" className="discovery-inline-link">Dükkânı ve ulaşımı incele →</Link>
       </div>
       <figure>
         <ShopFilm/>

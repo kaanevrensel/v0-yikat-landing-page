@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/site-link";
 import { GuestScreen } from "./phone";
 import { ArrowRight } from "lucide-react";
 
@@ -18,7 +18,7 @@ export function AppInvitation() {
       <div className="app-pocket-action">
         <h2 id="app-invitation-title">Fotoğrafını çek.<br/>Fiyatı gör.</h2>
         <p>Ayakkabının türünü ve fiyatını kontrol et, siparişini uygulamadan takip et.</p>
-        <Link className="object-discover" href="/urun">Uygulamayı keşfet <ArrowRight size={20} aria-hidden="true"/></Link>
+        <Link className="object-discover" href="/urun" prefetch="auto">Uygulamayı keşfet <ArrowRight size={20} aria-hidden="true"/></Link>
       </div>
     </MotionScene>
   </section>;

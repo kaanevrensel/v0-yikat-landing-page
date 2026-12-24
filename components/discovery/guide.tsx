@@ -1,5 +1,5 @@
 import { CarePrint } from "@/components/discovery/care-print"
-import Link from "next/link"
+import Link from "@/components/site-link"
 import { DiscoveryShell, FaqList, GuideLinks, JsonLd, RelatedLinks, ShopInvitation, SourceList, ScrollableTable } from "./shared"
 import { ORGANIZATION_ID, WEBSITE_ID, careSources, formatContentDate, guideModified, guidePublished, type CareGuide, type CareSectionLink } from "@/lib/discovery"
 import { guideBySlug } from "@/lib/care-guides"
@@ -54,7 +54,7 @@ export function GuideView({ guide }: { guide: CareGuide }) {
         </div>
       </div>
     </article>
-    <RelatedLinks links={related}/>
+    <RelatedLinks links={related} prefetch="auto"/>
     {guide.category === "Ayakkabı" ? <ShopInvitation/> : <section className="discovery-textile-note"><h2>Hizmet uygunluğunu önce kontrol et.</h2><p>Tekstil hizmetlerimiz için hazırlıklarımız sürüyor. Şu an Bakırköy dükkânında ayakkabı temizliği yapıyoruz. Güncel durumu <DiscoveryLink action="whatsapp" href={siteConfig.whatsappHref} target="_blank" rel="noopener noreferrer">WhatsApp’tan sor</DiscoveryLink>. <Link href="/urun">Yıkat uygulamasını keşfet.</Link></p></section>}
   </DiscoveryShell>
 }

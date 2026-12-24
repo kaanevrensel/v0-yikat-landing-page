@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/site-link";
 import { useRef, useState, type CSSProperties, type MouseEvent, type ReactNode } from "react";
 import { ChevronRight, X } from "lucide-react";
 import { ServiceWasher, type Choice, choices } from "./service-washer";
@@ -75,7 +75,7 @@ export function HomePage({ caseLink, courier = null }: { caseLink?: ReactNode; c
         <div>
           <h2 id="shops-title">Bir de yüz yüze tanışalım.</h2>
           <p><Link href="/bakirkoy-ayakkabi-temizleme" className="underline underline-offset-4">Bakırköy’de ayakkabı temizliği</Link><br />Caddebostan yakında.</p>
-          <Link className="object-discover" href="/dukkanlarimiz">Dükkânlarımız <ChevronRight size={19} aria-hidden="true" /></Link>
+          <Link className="object-discover" href="/dukkanlarimiz" prefetch="auto">Dükkânlarımız <ChevronRight size={19} aria-hidden="true" /></Link>
         </div>
       </section>
 

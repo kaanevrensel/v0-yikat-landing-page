@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import Link from "next/link";
+import Link from "@/components/site-link";
 import { useEffect, useRef, useState } from "react";
 import { ChevronRight, Clock3, MapPin, Moon, Navigation, Play, Sun, X } from "lucide-react";
 import { useDirectionsUrl } from "@/hooks/use-directions-url";

@@ -1,4 +1,4 @@
-import Link from "next/link"
+import Link from "@/components/site-link"
 import { MapPin, Clock, Phone, Mail, MessageCircle } from "lucide-react"
 
 import { LegalPageShell } from "@/components/legal/legal-page-shell"

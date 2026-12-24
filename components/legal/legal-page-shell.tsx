@@ -1,5 +1,5 @@
 import type { ReactNode } from "react"
-import Link from "next/link"
+import Link from "@/components/site-link"
 import { ArrowLeft } from "lucide-react"
 import { Logo } from "@/components/logo"
 import { legalRoutes } from "@/lib/legal-routes"

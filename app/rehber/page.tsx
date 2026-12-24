@@ -1,5 +1,5 @@
 import { CarePrint } from "@/components/discovery/care-print"
-import Link from "next/link"
+import Link from "@/components/site-link"
 import { GuideDirectory } from "@/components/discovery/guide-directory"
 import { ServiceArt } from "@/components/website/service-art"
 import { ArrowDown, ArrowUpRight } from "lucide-react"
@@ -35,7 +35,7 @@ export default function Page() {
         {category.topics.map(topic => <section className="guide-collection" id={topic.anchor} key={topic.anchor}>
           <h2>{topic.label}</h2>
           <p className="guide-topic-intro">{topic.intro}</p>
-          <ul>{topic.guides.map(g => <li key={g.slug}><Link href={`/rehber/${g.slug}`} prefetch={false}><div><h3>{g.title}</h3><p>{g.description}</p></div><ArrowUpRight size={24} aria-hidden="true"/></Link></li>)}</ul>
+          <ul>{topic.guides.map(g => <li key={g.slug}><Link href={`/rehber/${g.slug}`}><div><h3>{g.title}</h3><p>{g.description}</p></div><ArrowUpRight size={24} aria-hidden="true"/></Link></li>)}</ul>
         </section>)}
       </div>)}
     </GuideDirectory>

@@ -1,5 +1,5 @@
 import Image from "next/image"
-import Link from "next/link"
+import Link from "@/components/site-link"
 import { siteConfig } from "@/lib/site"
 import { services } from "@/lib/services"
 import { discoveryMetadata, shopFacts, BUSINESS_ID, ORGANIZATION_ID, WEBSITE_ID } from "@/lib/discovery"

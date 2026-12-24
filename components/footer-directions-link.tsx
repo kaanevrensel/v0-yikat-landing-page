@@ -1,7 +1,7 @@
 "use client"
 
 // Footer server component kaldığı için analytics'li linkler bu minik client bileşenlere çıkarıldı.
-import Link from "next/link"
+import Link from "@/components/site-link"
 import { useDirectionsUrl } from "@/hooks/use-directions-url"
 import { siteConfig } from "@/lib/site"
 import { track } from "@/lib/analytics"

@@ -8,7 +8,7 @@ import {
   useState,
   type ReactNode,
 } from "react";
-import Link from "next/link";
+import Link from "@/components/site-link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { ArrowDown, Menu, MoveUpRight, Smartphone, X } from "lucide-react";
@@ -240,6 +240,7 @@ export function Navbar({ home = false }: { home?: boolean }) {
             <Link
               key={link.href}
               href={link.href}
+              prefetch="auto"
               aria-current={pathname === link.href ? "page" : undefined}
               onClick={() => setOpen(false)}
             >

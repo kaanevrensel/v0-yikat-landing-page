@@ -128,6 +128,7 @@ No env vars are needed to run the site locally. Published environments use serve
 Next.js 16 App Router + React 19 + TypeScript (strict) + Tailwind CSS v4 + framer-motion. Path alias `@/*` → repo root.
 
 - **Pages** are composed from `components/website/*` inside `SiteShell` (`components/website/shared.tsx`: navigation, footer, download dialog). Service pages use `components/service-page.tsx` with `lib/services.ts`; guides live in `lib/guides/`; legal pages are generated (see Known gotchas).
+- **Internal links** use `components/site-link.tsx`, never `next/link` itself (`tests/site-link.test.mjs`): a page is fetched when somebody means to open it, not when its link comes into view. Give a page's main buttons `prefetch="auto"`: on a phone their pages are then there before the tap.
 - **Data** comes from `lib/site.ts`. Directions, WhatsApp and phone links are measured through `lib/analytics.ts` and `lib/contact-measurement.ts`. The map image `public/images/map/dukkan-harita.webp` is a render of the real pin: make a new one if the pin moves, and keep its attribution.
 - **API routes**: `/api/partner-applications` (the partner form), `/api/contact-counts` and `/api/legal-state`.
 - **Old addresses** redirect in `next.config.mjs`; the legal ones come from `lib/legal-content.json`.
