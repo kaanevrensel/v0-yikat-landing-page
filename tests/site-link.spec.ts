@@ -24,6 +24,7 @@ test("a page is fetched when somebody means to open it, not when its link comes 
   await page.waitForTimeout(1500)
   expect(asked, "at the end of the page").toEqual([])
 
+  await page.mouse.move(0, 0) // the mouse comes from somewhere
   await footerLink(page, "Bakım rehberi").hover()
   await expect.poll(() => asked).toContain("/rehber")
   await page.waitForTimeout(1000)
@@ -49,6 +50,7 @@ test("a link to the page itself fetches nothing", async ({ page }) => {
   const asked = pageRequests(page)
   await page.setViewportSize({ width: 1440, height: 900 })
   await page.goto("/")
+  await page.mouse.move(0, 0)
   await page.locator(".desktop-nav").getByRole("link", { name: "Ana sayfa", exact: true }).hover()
   await page.waitForTimeout(800)
   expect(asked).toEqual([])
@@ -64,6 +66,8 @@ test("a link that slides under a still mouse fetches nothing", async ({ page }) 
   await page.mouse.move(x, 450)
   await page.mouse.wheel(0, box.y + box.height / 2 - 450)
   await expect.poll(() => card.evaluate(link => link.matches(":hover"))).toBe(true)
+  // Safari reports a move after every scroll step although the mouse is where it was, and a hand on the wheel trembles.
+  for (const off of [0, 1, 2, 0, 2, 1, 0, 2, 0, 1, 2, 0]) await page.mouse.move(x + off, 450)
   await page.waitForTimeout(800)
   expect(asked).toEqual([])
   await expect(async () => {
@@ -71,6 +75,21 @@ test("a link that slides under a still mouse fetches nothing", async ({ page }) 
     await page.mouse.move(x, 450)
     expect(asked).toContain(await card.getAttribute("href"))
   }).toPass()
+})
+
+test("the keyboard passing over links fetches only the one it stops at", async ({ page }) => {
+  const asked = pageRequests(page)
+  await page.setViewportSize({ width: 1440, height: 900 })
+  await page.goto("/rehber")
+  await page.keyboard.press("Tab")
+  const last = await page.locator(".guide-collection a").evaluateAll(links => {
+    const passed = links.slice(0, 10) as HTMLAnchorElement[]
+    passed.forEach(link => link.focus())
+    return passed.at(-1)!.getAttribute("href")
+  })
+  await expect.poll(() => asked).toContain(last)
+  await page.waitForTimeout(500)
+  expect(new Set(asked)).toEqual(new Set([last]))
 })
 
 test("links are plain links in the server's HTML", async ({ request }) => {
