@@ -1764,9 +1764,9 @@
   "gizlilik-ve-kvkk": {
    "navTitle": "Gizlilik ve KVKK Aydınlatma Metni",
    "heading": "Gizlilik ve KVKK Aydınlatma Metni",
-   "subtitle": "Sürüm 3.1 · Hazırlanma tarihi: 23 Aralık 2026 · Yürürlük: yayımlandığı gün",
-   "version": "3.1",
-   "date": "23 Aralık 2026",
+   "subtitle": "Sürüm 3.2 · Hazırlanma tarihi: 26 Aralık 2026 · Yürürlük: yayımlandığı gün",
+   "version": "3.2",
+   "date": "26 Aralık 2026",
    "blocks": [
     {
      "type": "paragraph",
@@ -1845,7 +1845,7 @@
     },
     {
      "type": "paragraph",
-     "text": "Verilerini yalnız hizmeti verebilmek için birlikte çalıştığımız firmalarla paylaşıyoruz: kurye firması (Paket Taxi), ödeme kuruluşu (iyzico), e-fatura sağlayıcısı (Robom), yapay zekâ sağlayıcısı (Anthropic) ve uygulamanın altyapı sağlayıcıları. Tam liste ve hangi verinin kime gittiği Bölüm B'nin 6. maddesindedir. Verilerini satmıyoruz."
+     "text": "Verilerini yalnız hizmeti verebilmek için birlikte çalıştığımız firmalarla paylaşıyoruz: kurye firması (Paket Taxi), ödeme kuruluşu (iyzico), e-fatura sağlayıcısı (Robom), yapay zekâ sağlayıcısı (Anthropic) ve uygulamanın altyapı sağlayıcıları. Tam liste ve hangi verinin kime gittiği Bölüm B'nin 6. maddesindedir. Verilerini satmıyoruz. Bunun dışında, uygulamayı Android telefonuna yeni yüklediysen reklam ölçümü için Meta'ya bilgi gider (Bölüm C, madde 3)."
     },
     {
      "type": "section",
@@ -1879,7 +1879,7 @@
      "items": [
       "Kampanya ve tanıtım iletisi göndermek.",
       "Ayakkabının önce ve sonra fotoğrafını paylaşmak.",
-      "Ölçüm ve reklam izlemesi yapmak.",
+      "Ölçüm ve reklam izlemesi yapmak (yeni yüklenen uygulamanın bildirimi bunun dışındadır: Bölüm C, madde 3).",
       "Kartını sonraki ödemeler için iyzico'da saklamak."
      ]
     },
@@ -1978,11 +1978,11 @@
       ],
       [
        "Güvenlik ve cihaz",
-       "Tek kullanımlık giriş kodu kayıtları, giriş sağlayıcısındaki kullanıcı kimliği, bildirim anahtarı, ödeme sırasında IP adresi, teknik kayıtlar"
+       "Tek kullanımlık giriş kodu kayıtları, giriş sağlayıcısındaki kullanıcı kimliği, bildirim anahtarı, ödeme sırasında IP adresi, teknik kayıtlar; uygulamayı Android telefonuna yeni yüklediysen telefonunun reklam kimliği, telefonunda Facebook varsa onun reklam numarası, Meta ölçüm aracının verdiği rastgele numara, IP adresin, mobil operatörün, cihaz bilgilerin (model, sistem sürümü, dil, saat dilimi, ekran, işlemci, depolama alanı), uygulamayı hangi mağazadan yüklediğin ve hangi reklam bağlantısından geldiğin"
       ],
       [
        "Kullanım ve hata kayıtları",
-       "Takma adlı kullanım olayları, hata izleri, cihaz ve uygulama sürümü"
+       "Takma adlı kullanım olayları, hata izleri, cihaz ve uygulama sürümü; uygulamayı yeni yüklediysen uygulamayı yüklediğin, açtığın, hesap açtığın ve Android'de ne kadar açık tuttuğun"
       ],
       [
        "Dükkân müşterisi",
@@ -2041,6 +2041,10 @@
       [
        "Ölçüm ve reklam izlemesi",
        "Açık rıza (md. 5/1)"
+      ],
+      [
+       "Yeni yüklenen uygulamanın, açılan hesabın ve ödenen siparişin reklam ölçümü için bildirilmesi (Bölüm C, madde 3)",
+       "Meşru menfaat (md. 5/2-f)"
       ],
       [
        "Önce ve sonra fotoğraflarının paylaşılması",
@@ -2119,7 +2123,7 @@
       ],
       [
        "Meta (WhatsApp, Instagram ve Messenger)",
-       "Bu kanallardan yaptığın yazışmalar ve telefon numaran; WhatsApp ile gönderilen giriş kodu; rızan varsa reklam ölçümü için telefonun özet değeri, sipariş numarası, tutar ve zaman",
+       "Bu kanallardan yaptığın yazışmalar ve telefon numaran; WhatsApp ile gönderilen giriş kodu; rızan varsa reklam ölçümü için telefonun özet değeri, sipariş numarası, tutar ve zaman; uygulamayı Android telefonuna yeni yüklediysen reklam ölçümü için, uygulamadaki Meta ölçüm aracıyla (Meta SDK) uygulamayı yüklediğin, açtığın ve ne kadar açık tuttuğun, hesap açtığın, ödediğin siparişin tutarı ve para birimi, bunların zamanı, hangi mağazadan yüklediğin ve hangi reklam bağlantısından geldiğin, telefonunun reklam kimliği, telefonunda Facebook varsa onun reklam numarası, bu aracın verdiği rastgele numara, IP adresin, mobil operatörün, cihaz bilgilerin (model, sistem sürümü, dil, saat dilimi, ekran, işlemci, depolama alanı) ve uygulama sürümün",
        "İrlanda ve ABD"
       ],
       [
@@ -2149,7 +2153,7 @@
       ],
       [
        "Google ve Apple",
-       "Giriş adımında ad, e-posta, kullanıcı kimliği; bildirimlerin telefonuna iletilmesi için bildirim anahtarı ve içeriği; adres formunu konumunla doldurursan konumun adrese çevrilmesi",
+       "Giriş adımında ad, e-posta, kullanıcı kimliği; bildirimlerin telefonuna iletilmesi için bildirim anahtarı ve içeriği; adres formunu konumunla doldurursan konumun adrese çevrilmesi; uygulamayı iPhone'una yeni yüklediysen reklam ölçümü için uygulamanın açıldığı, hesap açıldığı ve sipariş ödendiği, kim olduğun söylenmeden (Apple)",
        "İrlanda ve ABD"
       ],
       [
@@ -2180,7 +2184,7 @@
     },
     {
      "type": "paragraph",
-     "text": "Yurt dışındaki sağlayıcılarla Kişisel Verileri Koruma Kurulu'nun ilan ettiği standart sözleşmenin imzası sürüyor; imzalanan her sözleşme Kurum'a bildirilir ve bu madde güncellenir. Bu sağlayıcılara yalnız hizmet için gereken veri gönderilir: yapay zekâ sağlayıcısına giden yazışmalarda telefon numaran ve e-posta adresin gizlenir, hata kayıtlarına kişisel veri eklenmez."
+     "text": "Yurt dışındaki sağlayıcılarla Kişisel Verileri Koruma Kurulu'nun ilan ettiği standart sözleşmenin imzası sürüyor; imzalanan her sözleşme Kurum'a bildirilir ve bu madde güncellenir. Bu sağlayıcılara yalnız 6. maddede yazan işler için gereken veri gönderilir: yapay zekâ sağlayıcısına giden yazışmalarda telefon numaran ve e-posta adresin gizlenir, hata kayıtlarına kişisel veri eklenmez."
     },
     {
      "type": "section",
@@ -2381,7 +2385,12 @@
      "items": [
       "İzin verirsen: uygulama içi kullanım olayları takma adla ölçülür (PostHog); Meta reklamından gelip sipariş verdiysen telefon numaranın özet değeri, sipariş numarası, tutar ve zaman reklam ölçümü için Meta'ya iletilir. Özet değer, verinin anonim olduğu anlamına gelmez; Meta bu değeri kendi kayıtlarıyla eşleştirebilir.",
       "İzin vermezsen bu ölçümler yapılmaz; uygulama ve site aynı şekilde çalışır.",
-      "Sitede izin, ilk ziyarette çıkan izin çubuğundan; uygulamada ilk açılışta çıkan ekrandan verilir. \"Kabul et\" ve \"Reddet\" seçenekleri aynı görünürlüktedir. Tercihini sonradan sitedeki \"Çerez tercihleri\" bağlantısından ve uygulamadaki \"Gizlilik Tercihleri\"nden değiştirebilirsin."
+      "Uygulamayı yeni yüklediysen bir bildirim daha vardır ve onun için önceden iznin sorulmaz: hangi reklamın işe yaradığını görmek için uygulamayı yüklediğin, hesap açtığın ve sipariş ödediğin bildirilir. Bu, uygulamanın 1.0.7 ve sonraki sürümlerinde, ilk açılıştan sonraki 7 gün içinde yapılır. Uygulamayı yalnız güncellediysen yapılmaz.",
+      "Android'de bildirimi, uygulamayı ilk açtığın andan itibaren Meta'nın ölçüm aracı (Meta SDK) gönderir: uygulamayı yüklediğini, açtığını, ne kadar açık tuttuğunu, hesap açtığını ve ödediğin siparişin tutarını, telefonunun reklam kimliğiyle Meta'ya iletir. Araç kendi ayarlarını da Meta'dan ister. Meta bunları kendi kayıtlarıyla eşleştirebilir. Gönderilen bilgilerin hepsi Bölüm B, madde 6'da yazar. Adın, telefon numaran, e-postan, adresin, sipariş numaran ve ayakkabının bilgileri bu araçla gönderilmez. 7 gün geçince araç, uygulamanın sonraki açılışlarında başlamaz.",
+      "iPhone'da bunun için uygulamadan Meta'ya bilgi gitmez. Uygulama yalnız telefonunun sistemine (iOS) açıldığını, hesap açıldığını ve sipariş ödendiğini bildirir; tutarı bildirmez. Uygulamayı bir reklamdan yüklediysen Apple bunu daha sonra, seni ya da telefonunu tanıtan bir bilgi eklemeden reklamı gösteren şirkete (örneğin Meta'ya) iletir.",
+      "Bu bildirimi uygulamadaki \"Gizlilik Tercihleri\" sayfasında, kutusunun işaretini kaldırarak kapatabilirsin. Sayfa Profil'dedir. Hesabın yoksa ya da giriş yapmadıysan uygulamada bu metnin en altındaki \"Gizlilik Tercihleri\" satırına dokun. Ölçüm iznini orada geri alırsan ya da hesabında \"Reddet\" dediysen de kapanır. Kapattığın andan sonra yeni bildirim gönderilmez; daha önce bildirilen geri alınamaz. Hesabındaki \"Reddet\"i ancak giriş yaptığında ve internet bağlantın varken görebiliriz; bildirim o zaman durur.",
+      "Bu seçim bu telefondaki uygulama içindir. Uygulamayı silip yeniden yüklediğinde ya da yeni bir telefona geçtiğinde uygulamayı yeni yüklemiş sayılmaman için telefonunda küçük bir işaret tutarız; yalnız uygulamanın daha önce yüklendiğini gösterir, seni tanıtmaz. iPhone'da uygulamayı silsen de telefonunda kalabilir, Android'de telefonunun yedeğine girer. İşaret duruyorsa bildirim yapılmaz. Durmuyorsa (örneğin yedekleme kapalıysa ya da uygulamayı 1.0.7 sürümünden önce sildiysen) uygulama yeni yüklenmiş sayılır ve bildirim, daha önce kapattıysan da, yeniden başlar; aynı yerden yine kapatabilirsin.",
+      "Sitede izin, ilk ziyarette çıkan izin çubuğundan verilir; \"Kabul et\" ve \"Reddet\" seçenekleri aynı görünürlüktedir. Uygulamada bu izin sana sorulmaz; istersen \"Gizlilik Tercihleri\"nden verirsin. Tercihini sonradan sitedeki \"Çerez tercihleri\" bağlantısından ve uygulamadaki \"Gizlilik Tercihleri\"nden değiştirebilirsin."
      ]
     },
     {
@@ -2455,7 +2464,7 @@
     },
     {
      "type": "paragraph",
-     "text": "Bu izinleri telefonunun ayarlarından istediğin zaman kapatabilirsin."
+     "text": "Bu izinleri telefonunun ayarlarından istediğin zaman kapatabilirsin. Android'de reklam kimliğini telefonunun ayarlarından silebilirsin."
     },
     {
      "type": "section",
@@ -2464,7 +2473,7 @@
     },
     {
      "type": "paragraph",
-     "text": "Uygulamayı ilk açtığında ve siteyi ilk ziyaret ettiğinde ölçüm ve reklam izlemesi için iznin sorulur. \"Kabul et\" ve \"Reddet\" seçenekleri aynı görünürlüktedir. İzin vermezsen ölçüm yapılmaz; uygulama ve site aynı şekilde çalışır. Ayrıntı Bölüm C'nin 3. maddesindedir."
+     "text": "Siteyi ilk ziyaret ettiğinde ölçüm ve reklam izlemesi için iznin sorulur; \"Kabul et\" ve \"Reddet\" seçenekleri aynı görünürlüktedir. Uygulamada sorulmaz; izni istersen \"Gizlilik Tercihleri\"nden verirsin. İzin vermezsen bu ölçüm yapılmaz; uygulama ve site aynı şekilde çalışır. Yeni yüklenen uygulamanın bildirimi bu izne bağlı değildir. Ayrıntı Bölüm C'nin 3. maddesindedir."
     },
     {
      "type": "section",
