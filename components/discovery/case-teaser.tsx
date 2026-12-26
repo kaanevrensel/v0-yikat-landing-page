@@ -1,5 +1,5 @@
 import Image from "next/image"
-import Link from "next/link"
+import Link from "@/components/site-link"
 import { CASE_GALLERY_PATH, caseGroups, showcaseCases, type CaseGroup } from "@/lib/customer-cases"
 import "@/app/local-growth.css"
 

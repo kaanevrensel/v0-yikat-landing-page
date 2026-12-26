@@ -1,7 +1,7 @@
 "use client"
 
 import { useRef, useState, type ReactNode } from "react"
-import Link from "next/link"
+import Link from "@/components/site-link"
 import { ArrowUpRight, Search, X } from "lucide-react"
 
 type Entry = { title: string; slug: string; topic: string }
@@ -49,7 +49,7 @@ export function GuideDirectory({ entries, intro, art, children }: {
     {results ? <section className="guide-collection guide-results">
       <h2>{results.length ? "Arama sonuçları" : "Eşleşen rehber bulunamadı."}</h2>
       {results.length ? <ul>{results.map(g => <li key={g.slug}>
-        <Link href={`/rehber/${g.slug}`} prefetch={false}>
+        <Link href={`/rehber/${g.slug}`}>
           <div><h3>{g.title}</h3><p>{g.topic}</p></div><ArrowUpRight size={22} aria-hidden="true"/>
         </Link>
       </li>)}</ul> : <button type="button" className="discovery-inline-link" onClick={reset}>Tüm rehberlere dön</button>}

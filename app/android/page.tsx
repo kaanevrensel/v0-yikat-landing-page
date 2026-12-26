@@ -1,5 +1,5 @@
 import type { Metadata } from "next"
-import Link from "next/link"
+import Link from "@/components/site-link"
 import Image from "next/image"
 import { Mail } from "lucide-react"
 import { DiscoveryShell } from "@/components/discovery/shared"

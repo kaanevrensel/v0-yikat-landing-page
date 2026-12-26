@@ -1,4 +1,4 @@
-import Link from "next/link"
+import Link from "@/components/site-link"
 import type { ReactNode } from "react"
 import { ArrowUpRight } from "lucide-react"
 import { SiteShell } from "@/components/website/shared"
@@ -34,11 +34,11 @@ export function SourceList({ ids, updated, published = CONTENT_DATE }: { ids: st
 }
 
 export function ShopInvitation() {
-  return <section className="discovery-invitation"><div><h2>Ayakkabını birlikte değerlendirelim.</h2><p>{siteConfig.hours.label}. Fotoğrafını WhatsApp’tan paylaşabilir veya İskele Caddesi No:15-B’deki dükkâna getirebilirsin.</p><Link className="discovery-inline-link" href="/bakirkoy-ayakkabi-temizleme">Dükkân ve ulaşım bilgileri <ArrowUpRight size={17} aria-hidden="true"/></Link></div><ShopActions/></section>
+  return <section className="discovery-invitation"><div><h2>Ayakkabını birlikte değerlendirelim.</h2><p>{siteConfig.hours.label}. Fotoğrafını WhatsApp’tan paylaşabilir veya İskele Caddesi No:15-B’deki dükkâna getirebilirsin.</p><Link className="discovery-inline-link" href="/bakirkoy-ayakkabi-temizleme" prefetch="auto">Dükkân ve ulaşım bilgileri <ArrowUpRight size={17} aria-hidden="true"/></Link></div><ShopActions/></section>
 }
 
-export function RelatedLinks({ links, title = "Buradan devam et" }: { links: { href: string; title: string; text?: string }[]; title?: string }) {
-  return <section className="discovery-related"><h2>{title}</h2><ul>{links.map(link => <li key={link.href}><Link href={link.href}><span><strong>{link.title}</strong>{link.text && <span>{link.text}</span>}</span><ArrowUpRight size={22} aria-hidden="true"/></Link></li>)}</ul></section>
+export function RelatedLinks({ links, title = "Buradan devam et", prefetch }: { links: { href: string; title: string; text?: string }[]; title?: string; prefetch?: "auto" }) {
+  return <section className="discovery-related"><h2>{title}</h2><ul>{links.map(link => <li key={link.href}><Link href={link.href} prefetch={prefetch}><span><strong>{link.title}</strong>{link.text && <span>{link.text}</span>}</span><ArrowUpRight size={22} aria-hidden="true"/></Link></li>)}</ul></section>
 }
 
 /**
@@ -47,7 +47,7 @@ export function RelatedLinks({ links, title = "Buradan devam et" }: { links: { h
  */
 export function GuideLinks({ links, lead }: { links: { href: string; label: string }[]; lead?: string }) {
   if (!links.length) return null
-  return <div className="discovery-guide-links"><p>{lead ?? (links.length === 1 ? "İlgili rehber:" : "İlgili rehberler:")}</p><ul>{links.map(link => <li key={link.href}><Link href={link.href} prefetch={false}>{link.label}</Link></li>)}</ul></div>
+  return <div className="discovery-guide-links"><p>{lead ?? (links.length === 1 ? "İlgili rehber:" : "İlgili rehberler:")}</p><ul>{links.map(link => <li key={link.href}><Link href={link.href}>{link.label}</Link></li>)}</ul></div>
 }
 
 /** A service page's guide row (lib/service-guide-links.ts): guide titles as anchors, released guides only. */

@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/site-link";
 import { ArrowRight } from "lucide-react";
 import { CareObject } from "./care-objects";
 import { MotionScene } from "./motion";
@@ -13,7 +13,7 @@ export function PartnerInvitation() {
       <CareObject kind="tag" className="invitation-tag"/>
       <div className="invitation-label">
         <h2 id="home-partner-title">İş ortağımız ol.</h2>
-        <Link href="/partnerler" className="object-discover">İşini büyüt <ArrowRight size={20} aria-hidden="true"/></Link>
+        <Link href="/partnerler" prefetch="auto" className="object-discover">İşini büyüt <ArrowRight size={20} aria-hidden="true"/></Link>
       </div>
       <CareObject kind="parcel" className="invitation-parcel"/>
     </MotionScene>

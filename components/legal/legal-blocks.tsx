@@ -1,5 +1,5 @@
 import type { ReactNode } from "react"
-import Link from "next/link"
+import Link from "@/components/site-link"
 import { splitLegalReferences } from "@/lib/legal-routes"
 
 // Yasal metin blokları — lib/legal-content.json'daki (yikat-app docs.ts'ten

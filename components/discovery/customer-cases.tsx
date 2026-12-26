@@ -1,4 +1,4 @@
-import Link from "next/link"
+import Link from "@/components/site-link"
 import { CASE_GALLERY_PATH, caseReel, customerCases, publishableCases, publishableReel } from "@/lib/customer-cases"
 import { CaseArticle, CaseReelFigure } from "@/components/discovery/case-parts"
 

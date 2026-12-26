@@ -1,4 +1,4 @@
-import Link from "next/link"
+import Link from "@/components/site-link"
 import { notFound } from "next/navigation"
 import { siteConfig } from "@/lib/site"
 import { discoveryMetadata, withShareImage, BUSINESS_ID, WEBSITE_ID } from "@/lib/discovery"

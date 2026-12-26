@@ -1,7 +1,7 @@
 "use client"
 
 import { useState, useSyncExternalStore } from "react"
-import Link from "next/link"
+import Link from "@/components/site-link"
 import { assessCare, careConditions, careMaterials } from "@/lib/care-assessment"
 import { careSources } from "@/lib/discovery"
 import { PhotoEnquiryLink } from "./actions"

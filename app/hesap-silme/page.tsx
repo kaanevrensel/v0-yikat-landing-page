@@ -1,5 +1,5 @@
 import { pageMetadata } from "@/lib/discovery"
-import Link from "next/link"
+import Link from "@/components/site-link"
 import { Mail } from "lucide-react"
 
 import { LegalPageShell } from "@/components/legal/legal-page-shell"
