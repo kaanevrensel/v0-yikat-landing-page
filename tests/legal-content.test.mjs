@@ -15,12 +15,12 @@ const exists = (href) => {
   return !anchor || anchors(slug).includes(anchor);
 };
 
-test('only the privacy text moves to 3.2, with its own date', () => {
+test('only the privacy text moves to 3.3, with its own date', () => {
   assert.deepEqual(legal.order, ['kullanim-kosullari', 'on-bilgilendirme-ve-mesafeli-hizmet-sozlesmesi', 'gizlilik-ve-kvkk']);
   assert.equal(legal.version, '3.1');
   assert.equal(legal.date, '23 Aralık 2026');
   for (const slug of legal.order) {
-    const [version, date] = slug === 'gizlilik-ve-kvkk' ? ['3.2', '26 Aralık 2026'] : ['3.1', '23 Aralık 2026'];
+    const [version, date] = slug === 'gizlilik-ve-kvkk' ? ['3.3', '28 Aralık 2026'] : ['3.1', '23 Aralık 2026'];
     assert.equal(legal.texts[slug].version, version);
     assert.equal(legal.texts[slug].date, date);
     assert.equal(legal.texts[slug].subtitle, `Sürüm ${version} · Hazırlanma tarihi: ${date} · Yürürlük: yayımlandığı gün`);

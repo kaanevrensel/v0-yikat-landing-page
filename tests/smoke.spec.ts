@@ -78,11 +78,12 @@ test("legal + iletişim sayfaları canlı (iyzico eksik-belge listesi)", async (
     await page.goto(path)
     await expect(page.locator("main"), path).toContainText(
       path === "/gizlilik-ve-kvkk"
-        ? "Sürüm 3.2 · Hazırlanma tarihi: 26 Aralık 2026"
+        ? "Sürüm 3.3 · Hazırlanma tarihi: 28 Aralık 2026"
         : "Sürüm 3.1 · Hazırlanma tarihi: 23 Aralık 2026",
     )
     if (path === "/gizlilik-ve-kvkk") {
       await expect(page.locator("main")).toContainText("Meta SDK")
+      await expect(page.locator("main")).toContainText("Apple'ın takip penceresi")
       await expect(page.locator("main")).toContainText("Gizlilik Tercihleri")
     }
     for (const part of parts) await expect(page.locator(`main h2#bolum-${part}`), `${path}#bolum-${part}`).toContainText(`Bölüm ${part.toUpperCase()}:`)
